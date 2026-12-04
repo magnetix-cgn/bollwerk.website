@@ -92,3 +92,19 @@ Maps links provide transit planning from the visitor's start and a walking
 route from the reviewed Friesenplatz coordinates. No travel time or accessible
 entrance is asserted without a provider result. External-provider loading and
 route destinations are described beside the controls.
+
+## Google Maps preference — 4 December 2026
+
+The operator explicitly requested Google Maps for the arrival map. The existing
+local map route now wraps the Google-provided embed URL for the unchanged
+reviewed venue coordinates. The map source link and provider notice use Google
+Maps; public-transport and walking route targets remain unchanged. The local
+Leaflet renderer and unused vendor assets are removed. Only the map child
+route permits the exact Google frame host; the parent script policy and KVB
+monitor remain unchanged.
+
+The approved Google hostname returned the concrete embed document. Its resource
+references require maps.googleapis.com and maps.gstatic.com, which were absent
+from the current central whitelist at preparation. External rendering and
+publication remain pending that required domain approval. No unknown provider
+resource was loaded to bypass this restriction.

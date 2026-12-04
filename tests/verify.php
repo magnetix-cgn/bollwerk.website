@@ -64,12 +64,11 @@ verify(str_contains($response->getContent(), 'data-hfs-widget-sq-autorefresh="tr
 verify(!str_contains($response->getContent(), 'data-hfs-widget-sq-date=') && !str_contains($response->getContent(), 'data-hfs-widget-sq-time='), 'Departure monitor must not pin a historic date or time.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "frame-ancestors 'self'"), 'Monitor must permit only same-origin framing.');
 verify($response->headers->get('Cache-Control') === 'no-store, private', 'Monitor response must not be cached as a timetable.');
-foreach (['leaflet.js', 'leaflet.css', 'LICENSE'] as $asset) {
-    verify(is_file(public_path('assets/vendor/leaflet/'.$asset)), 'Required map dependency missing: '.$asset);
-}
 $response = $kernel->handle(Request::create('/anfahrt/karte'));
-verify($response->getStatusCode() === 200 && str_contains($response->getContent(), '/assets/arrival-map.js'), 'Local raster map must load.');
-verify(str_contains($response->headers->get('Content-Security-Policy'), 'https://tile.openstreetmap.org'), 'Map tiles must use the exact approved host.');
+verify($response->getStatusCode() === 200 && str_contains($response->getContent(), 'https://www.google.com/maps/embed?'), 'Google Maps embed must load at the existing map route.');
+verify(str_contains($response->getContent(), '50.9420093,6.9400245'), 'Embedded Google map must target the reviewed club coordinates.');
+verify(str_contains($response->headers->get('Content-Security-Policy'), 'frame-src https://www.google.com;'), 'Map frame must permit only the exact Google host.');
+verify(!str_contains($response->getContent(), 'leaflet') && !str_contains($response->getContent(), 'openstreetmap'), 'Retired map provider must not remain in the active embed.');
 foreach (['/', '/kontakt'] as $path) {
     $response = $kernel->handle(Request::create($path));
     verify(str_contains($response->getContent(), 'src="/fahrplan/friesenplatz"') && str_contains($response->getContent(), 'src="/anfahrt/karte"'), 'Arrival section missing: '.$path);
