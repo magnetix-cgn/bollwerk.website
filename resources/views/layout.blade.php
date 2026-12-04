@@ -24,7 +24,7 @@
     </select><button type="submit">{{ __('Ändern') }}</button>
 </form></div>
 <header class="site-header shell">
-    <a class="brand" href="{{ \App\Support\Language::url('/') }}" aria-label="{{ __('Bollwerk Köln – Startseite') }}"><picture><source srcset="/assets/bollwerk-logo-white.webp" type="image/webp"><img src="/assets/bollwerk-logo-white.png" alt="Bollwerk Cologne" width="400" height="73"></picture></a>
+    <a class="brand" href="{{ \App\Support\Language::url('/') }}" aria-label="{{ __('Bollwerk Köln – Startseite') }}">@include('components.brand-logo', ['priority' => true])</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>{{ __('Menü') }} <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="{{ __('Hauptnavigation') }}">
         @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
@@ -34,7 +34,7 @@
 </header>
 <main id="content">@yield('content')</main>
 <footer class="site-footer shell">
-    <div class="footer-top"><div><picture><source srcset="/assets/bollwerk-logo-white.webp" type="image/webp"><img class="footer-logo" src="/assets/bollwerk-logo-white.png" alt="Bollwerk Cologne" width="400" height="73"></picture><p>{{ __('Club & Kultur am Hohenzollernring.') }}<br>Hohenzollernring 89–93 · 50672 Köln</p></div><a class="text-link" href="{{ \App\Support\Language::url('/programm') }}">{{ __('Deine nächste Nacht im Bollwerk') }}</a></div>
+    <div class="footer-top"><div>@include('components.brand-logo', ['priority' => false])<p>{{ __('Club & Kultur am Hohenzollernring.') }}<br>Hohenzollernring 89–93 · 50672 Köln</p></div><a class="text-link" href="{{ \App\Support\Language::url('/programm') }}">{{ __('Deine nächste Nacht im Bollwerk') }}</a></div>
     <div class="footer-bottom"><span>{{ __('BOLLWERK KÖLN · WEBSEITEN-VORSCHAU') }}</span><div><a class="footer-technical-link" href="{{ url(\App\Support\Language::url('/technik')) }}" aria-label="{{ __('Technische Infrastruktur Bollwerk') }}">{{ url(\App\Support\Language::url('/technik')) }}</a><a href="{{ \App\Support\Language::url('/impressum') }}">{{ __('Impressum') }}</a><a href="{{ \App\Support\Language::url('/datenschutz') }}">{{ __('Datenschutz') }}</a><a href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Kontakt & Anfahrt') }}</a></div></div>
 </footer>
 </body>

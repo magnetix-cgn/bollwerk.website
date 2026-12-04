@@ -1,9 +1,12 @@
-document.querySelectorAll('picture img').forEach((image) => {
-    const useFallback = () => {
-        image.closest('picture').querySelectorAll('source').forEach((source) => source.remove());
+document.querySelectorAll('[data-brand-logo]').forEach((logo) => {
+    const image = logo.querySelector('img');
+    const fallback = logo.querySelector('.brand-logo-fallback');
+    const showFallback = () => {
+        image.hidden = true;
+        fallback.hidden = false;
     };
-    image.addEventListener('error', useFallback, {once: true});
-    if (image.complete && image.naturalWidth === 0) useFallback();
+    image.addEventListener('error', showFallback, {once: true});
+    if (image.complete && image.naturalWidth === 0) showFallback();
 });
 
 const menuButton = document.querySelector('.menu-toggle');

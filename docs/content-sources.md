@@ -22,8 +22,10 @@ Reviewed on 4 December 2026 for repository issue 3.
 The official `BollwerkLogo.PNG` was retrieved through the configured private
 Nextcloud AgentUp. Its original remains in private skill output. The website
 contains white lossless WebP and PNG derivatives for the dark background.
-The original alpha channel and 400 × 73 proportions are retained. The PNG is
-the fallback for unsupported or failed WebP decoding; the original is preserved. No private media URL is
+The original alpha channel and 400 × 73 proportions are retained. Header and footer use the small PNG directly at a content-versioned URL, with
+explicit original dimensions and high fetch priority for the header. If that
+request fails, the existing site script displays a readable brand-name fallback
+instead of a broken image. The WebP derivative and original are preserved. No private media URL is
 stored in this repository.
 
 The located Dirk Auschner photograph has an existing authorization limited to
