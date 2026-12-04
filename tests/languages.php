@@ -12,8 +12,8 @@ foreach (['en', 'ru', 'es', 'ksh'] as $locale) {
     sort($baseKeys);
     verify($localeKeys === $baseKeys, 'Translation keys must cover the same complete source set: '.$locale);
     foreach ($translations as $source => $translated) {
-        preg_match_all('/:(?:count|title|query|checked|updated|date|time|position|total)\b/', $source, $expected);
-        preg_match_all('/:(?:count|title|query|checked|updated|date|time|position|total)\b/', $translated, $actual);
+        preg_match_all('/:(?:count|title|query|checked|updated|date|time|position|total|artists|category)\b/', $source, $expected);
+        preg_match_all('/:(?:count|title|query|checked|updated|date|time|position|total|artists|category)\b/', $translated, $actual);
         sort($expected[0]);
         sort($actual[0]);
         verify($expected[0] === $actual[0] && is_string($translated) && $translated !== '', 'Translation placeholders must be complete: '.$locale.' '.$source);

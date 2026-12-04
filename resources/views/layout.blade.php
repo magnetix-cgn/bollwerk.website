@@ -1,12 +1,33 @@
+@php($seo = \App\Support\Seo::forPage(request(), $event ?? null, $events ?? []))
 <!doctype html>
 <html lang="{{ app()->getLocale() }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow, noarchive">
-    <meta name="description" content="{{ __('Bollwerk Köln: Clubkultur am Hohenzollernring. Entdecke das Programm, den Club und Möglichkeiten für deine Veranstaltung.') }}">
+    <meta name="robots" content="{{ $seo['robots'] }}">
+    <meta name="description" content="{{ $seo['description'] }}">
     <meta name="theme-color" content="#101210">
-    <title>@yield('title', __('Bollwerk Köln · Club & Kultur'))</title>
+    <title>{{ $seo['title'] }}</title>
+    <link rel="canonical" href="{{ $seo['canonical'] }}">
+    @foreach($seo['alternates'] as $locale => $href)<link rel="alternate" hreflang="{{ $locale }}" href="{{ $href }}">
+    @endforeach
+    <link rel="alternate" hreflang="x-default" href="{{ $seo['alternates']['de'] }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bollwerk Köln">
+    <meta property="og:title" content="{{ $seo['title'] }}">
+    <meta property="og:description" content="{{ $seo['description'] }}">
+    <meta property="og:url" content="{{ $seo['canonical'] }}">
+    <meta property="og:image" content="{{ $seo['image'] }}">
+    <meta property="og:image:alt" content="{{ $seo['imageAlt'] }}">
+    <meta property="og:locale" content="{{ ['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'ksh' => 'de_DE'][app()->getLocale()] }}">
+    @foreach(array_diff(['de_DE', 'en_GB', 'ru_RU', 'es_ES'], [['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'ksh' => 'de_DE'][app()->getLocale()]]) as $socialLocale)<meta property="og:locale:alternate" content="{{ $socialLocale }}">
+    @endforeach
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ $seo['title'] }}">
+    <meta name="twitter:description" content="{{ $seo['description'] }}">
+    <meta name="twitter:image" content="{{ $seo['image'] }}">
+    <meta name="twitter:image:alt" content="{{ $seo['imageAlt'] }}">
+    <script type="application/ld+json">{!! $seo['json'] !!}</script>
     <link rel="icon" href="/assets/bollwerk-logo.webp" type="image/webp">
     <link rel="stylesheet" href="/assets/site.css?v={{ substr(hash_file('sha256', public_path('assets/site.css')), 0, 12) }}">
     <script src="/assets/site.js?v={{ substr(hash_file('sha256', public_path('assets/site.js')), 0, 12) }}" defer></script>

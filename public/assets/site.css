@@ -31,3 +31,5 @@
 @media(max-width:800px){.hero-carousel{grid-column:1;grid-row:1}.hero-copy{grid-column:1;grid-row:2}.hero-carousel .art-word{font-size:clamp(4.5rem,20vw,8rem)}}
 
 .brand-logo{display:block;max-width:100%}.brand-logo img{height:auto;max-width:100%}.brand-logo [hidden]{display:none!important}.brand-logo-fallback{display:inline-block;color:var(--ink);font-weight:900;font-size:1.75rem;line-height:1;letter-spacing:.04em}.brand-logo-fallback span{display:block;font-size:.55rem;letter-spacing:.55em;margin-top:8px}.site-footer .brand-logo-fallback{font-size:1.4rem}
+
+.event-lineup-summary{font-size:.875rem;overflow-wrap:anywhere}.event-lineup li{overflow-wrap:anywhere}

@@ -98,7 +98,14 @@
         "alt": "PsyNight",
         "width": 600,
         "height": 130
-      }
+      },
+      "lineup": [
+        "HEARTBEAT-A",
+        "ACID RABBIT",
+        "PAULE",
+        "GOAGAJAH",
+        "TSCHERBOO"
+      ]
     },
     {
       "id": 232,
@@ -181,7 +188,15 @@
         "alt": "Veranstaltungsmotiv: SLUTHOUSE",
         "width": 1080,
         "height": 1350
-      }
+      },
+      "lineup": [
+        "DEVIANZ",
+        "HENDRIK MILAN",
+        "ALEJANDRO",
+        "RICO SALVA",
+        "MARVIN",
+        "EZEKIEL"
+      ]
     },
     {
       "id": 315,
@@ -211,7 +226,12 @@
         "alt": "Veranstaltungsmotiv: Don Latino × Latin Affairs · New Year’s Eve",
         "width": 640,
         "height": 1136
-      }
+      },
+      "lineup": [
+        "KARYO RUN IT",
+        "DJ RUN-IT",
+        "DJ RICKY RICARDO"
+      ]
     },
     {
       "id": 316,
@@ -241,7 +261,15 @@
         "alt": "Veranstaltungsmotiv: Polska Rave Nation · Round 2",
         "width": 900,
         "height": 1600
-      }
+      },
+      "lineup": [
+        "LUCENT b2b MATECH",
+        "KULISCHKIN",
+        "ZUZA",
+        "FLASH FORWARD",
+        "SUNDUSK",
+        "PANO b2b NOIZE"
+      ]
     }
   ]
 }

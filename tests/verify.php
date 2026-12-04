@@ -135,4 +135,5 @@ verify($slides[0]['src'] === config('club_video.src') && $slides[0]['poster'] ==
 verify($slides[1]['src'] === 'https://eventhacker.de/weihnachtskalender/media/4/video' && is_file(public_path(ltrim($slides[1]['poster'], '/'))), 'Drone clip and its local poster must use the reviewed source.');
 
 require __DIR__.'/languages.php';
+require __DIR__.'/seo.php';
 echo $checks." verification checks passed.\n";

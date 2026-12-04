@@ -27,4 +27,18 @@ class PageController
         abort_unless($event, 404);
         return view('event', compact('event') + ['snapshot' => $catalog->snapshot()]);
     }
+    public function sitemap(EventCatalog $catalog)
+    {
+        $paths = ['/', '/programm', '/club', '/mieten', '/kontakt', '/technik', '/brandschutz'];
+        foreach ($catalog->all() as $event) {
+            $paths[] = '/programm/'.$event['id'];
+        }
+        return response()->view('sitemap', compact('paths'))->header('Content-Type', 'application/xml; charset=UTF-8');
+    }
+
+    public function robots()
+    {
+        $rules = config('seo.indexable') ? "User-agent: *\nAllow: /\nSitemap: ".config('seo.base_url')."/sitemap.xml\n" : "User-agent: *\nDisallow: /\n";
+        return response($rules)->header('Content-Type', 'text/plain; charset=UTF-8');
+    }
 }

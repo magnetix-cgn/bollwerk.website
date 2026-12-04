@@ -15,3 +15,6 @@ Route::view('/fahrplan/friesenplatz', 'departures')->name('departures');
 Route::view('/kontakt', 'contact')->name('contact');
 Route::view('/impressum', 'legal', ['privacy' => false])->name('imprint');
 Route::view('/datenschutz', 'legal', ['privacy' => true])->name('privacy');
+
+Route::get('/sitemap.xml', [PageController::class, 'sitemap'])->name('sitemap');
+Route::get('/robots.txt', [PageController::class, 'robots'])->name('robots');
