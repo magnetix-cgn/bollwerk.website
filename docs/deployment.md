@@ -6,13 +6,16 @@ Requested hostname: https://bollwerk.eventhacker.de/
 There is no established Bollwerk website deployment mechanism or application
 directory on the inspected application host. The canonical Rules require
 approval for establishing a new mechanism before changing the target server.
-The host and DNS destination must be explicitly resolved first. Local hostname
+The operator explicitly approved the isolated AI-server installation, dedicated
+Apache host, HTTPS and the exact hostname's DNS correction on 4 December 2026.
+The host and DNS destination were resolved through the designated inventory.
+Local hostname
 resolution currently points at the Bollwerk LAN host; this is not proof of the
 authoritative public DNS record or a working application.
 
 ## Proposed isolated preview
 
-Use the existing application host, a dedicated `/var/www/bollwerk-website`
+Use the approved existing application host, a dedicated `/var/www/bollwerk-website`
 checkout and a dedicated Apache virtual host. Serve only its `public/`
 directory. Preserve every other virtual host and the existing official site.
 Before enabling public access, resolve legal requirements or use the existing
@@ -24,6 +27,24 @@ another application. Add a dedicated database only when an approved feature
 actually needs one. Never copy the Eventhacker `.env` or database.
 
 ## Release sequence after host/mechanism approval
+
+The application bootstrap/update entry point is `scripts/deploy-app.sh`.
+Run it from the clean pushed main checkout with the full approved SHA:
+
+```sh
+XVX_ROOT=/home/magnetix/projects/xvx \
+XVX_GITLEAKS_BIN=/tmp/xvx408_gitleaks/gitleaks \
+bash scripts/deploy-app.sh EXACT_RELEASE_SHA
+```
+
+It uses the existing root SSH route and rechecks the exact release with the
+unchanged published credential guard before any remote operation. A new
+dedicated directory is marked as managed; an existing unmanaged directory is
+refused. Dependencies are locked and Composer plugins/scripts are disabled.
+The dedicated runtime key is independent, file-based content needs no database,
+and the service identity runs application checks and cache compilation. TLS and
+DNS use the separate established hosting skill; the app script does not reload
+Apache, modify DNS or touch another application.
 
 1. Inspect authoritative A/AAAA records and their ownership. Export the existing
    RRsets before any approved change. Change only this exact hostname, if needed.
