@@ -18,7 +18,7 @@
     <a class="brand" href="/" aria-label="Bollwerk Köln – Startseite"><picture><source srcset="/assets/bollwerk-logo-white.webp" type="image/webp"><img src="/assets/bollwerk-logo-white.png" alt="Bollwerk Cologne" width="400" height="73"></picture></a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>Menü <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="Hauptnavigation">
-        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt']] as $name => [$label, $href])
+        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
         <a href="{{ $href }}" @if(request()->routeIs($name, $name === 'events' ? 'event' : $name)) aria-current="page" @endif>{{ $label }}</a>
         @endforeach
     </nav>

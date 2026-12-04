@@ -27,7 +27,7 @@ verify($catalog->find('1')['start']->timezoneName === 'Europe/Berlin', 'Display 
 verify($catalog->find('232') === null, 'Duplicate PsyNight announcement must not become a second event.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
-foreach (['/', '/programm', '/club', '/technik', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
+foreach (['/', '/programm', '/club', '/technik', '/brandschutz', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
     ...array_map(fn ($event) => '/programm/'.$event['id'], $catalog->upcoming())] as $path) {
     $request = Request::create($path);
     $response = $kernel->handle($request);
@@ -102,6 +102,11 @@ foreach (['/club', '/mieten'] as $path) {
     $beforeFooter = explode('<footer', $response->getContent())[0];
     verify(str_contains($beforeFooter, '/technik'), 'Technical overview must be discoverable in page content: '.$path);
 }
+
+$response = $kernel->handle(Request::create('/brandschutz'));
+$fireHtml = $response->getContent();
+verify(preg_match('~href="/brandschutz"\s+aria-current="page"~', $fireHtml) === 1, 'Brandschutz must be a current main navigation entry.');
+verify(str_contains($fireHtml, 'href="https://eventhacker.de/safety/brandschutzunterweisung-rechtliche-anforderungen"') && str_contains($fireHtml, 'href="https://htki.de/presentations/club-fire-safety/?browse=1#01"'), 'Brandschutz must link the exact verified article and presentation.');
 
 $fixture = storage_path('framework/catalog-verification.json');
 $snapshot = $catalog->snapshot();
