@@ -27,7 +27,7 @@ verify($catalog->find('1')['start']->timezoneName === 'Europe/Berlin', 'Display 
 verify($catalog->find('232') === null, 'Duplicate PsyNight announcement must not become a second event.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
-foreach (['/', '/programm', '/club', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
+foreach (['/', '/programm', '/club', '/technik', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
     ...array_map(fn ($event) => '/programm/'.$event['id'], $catalog->upcoming())] as $path) {
     $request = Request::create($path);
     $response = $kernel->handle($request);
@@ -84,6 +84,24 @@ parse_str(parse_url(config('arrival.transit_route'), PHP_URL_QUERY), $route);
 verify($route['destination'] === '50.9420093,6.9400245' && $route['travelmode'] === 'transit', 'Transit route must target the reviewed club coordinates.');
 parse_str(parse_url(config('arrival.walking_route'), PHP_URL_QUERY), $route);
 verify($route['origin'] === '50.940548,6.939951' && $route['travelmode'] === 'walking', 'Walking route must start at verified Friesenplatz.');
+
+$response = $kernel->handle(Request::create('/technik'));
+$technicalHtml = $response->getContent();
+$technical = config('technical_inventory');
+verify(array_map(fn ($section) => array_sum(array_column($section['items'], 'quantity')), $technical['sections']) === [23, 103, 15], 'Reviewed inventory totals must retain audio, lighting and network counts.');
+verify(str_contains($technicalHtml, 'Genauer Modelltyp noch zu bestätigen.') && str_contains($technicalHtml, 'Hersteller noch zu bestätigen.'), 'Unresolved inventory data must remain explicit.');
+$allowedFields = ['quantity', 'manufacturer', 'model', 'type', 'note'];
+foreach ($technical['sections'] as $section) {
+    foreach ($section['items'] as $item) {
+        verify(array_diff(array_keys($item), $allowedFields) === [], 'Public technical snapshot must exclude private asset and network fields.');
+    }
+}
+verify(preg_match('/EH-\d{6}|(?:\d{1,3}\.){3}\d{1,3}|asset_tag|serial_number|management_ip/', $technicalHtml) === 0, 'Public page must not expose inventory identifiers or operational addresses.');
+foreach (['/club', '/mieten'] as $path) {
+    $response = $kernel->handle(Request::create($path));
+    $beforeFooter = explode('<footer', $response->getContent())[0];
+    verify(str_contains($beforeFooter, '/technik'), 'Technical overview must be discoverable in page content: '.$path);
+}
 
 $fixture = storage_path('framework/catalog-verification.json');
 $snapshot = $catalog->snapshot();
