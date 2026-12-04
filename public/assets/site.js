@@ -1,3 +1,11 @@
+document.querySelectorAll('picture img').forEach((image) => {
+    const useFallback = () => {
+        image.closest('picture').querySelectorAll('source').forEach((source) => source.remove());
+    };
+    image.addEventListener('error', useFallback, {once: true});
+    if (image.complete && image.naturalWidth === 0) useFallback();
+});
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
 if (menuButton && navigation) {
