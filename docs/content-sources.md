@@ -92,3 +92,17 @@ Maps links provide transit planning from the visitor's start and a walking
 route from the reviewed Friesenplatz coordinates. No travel time or accessible
 entrance is asserted without a provider result. External-provider loading and
 route destinations are described beside the controls.
+
+## Operator-selected impressions clip — 4 December 2026
+
+The operator supplied the exact private Nextcloud file share for a 44.096-second
+1920 × 1080 impressions clip. The complete original video/audio decode passed.
+The original, web derivative, matching poster and private manifest were preserved
+through AgentUp with full hash/byte readback. The source link and original
+filename remain private. No unverified author name is published.
+
+The web derivative is 1280 × 720, 25 fps, H.264/AAC with MP4 fast-start, 44.08
+seconds and 7,589,421 bytes. No gain or normalization filter was applied. A
+content-addressed same-origin runtime file replaces the prior film in the club
+player. The original source remains unchanged. This media change is independent
+of the still-unapproved Google Maps resource domains.

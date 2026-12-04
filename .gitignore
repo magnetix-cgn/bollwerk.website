@@ -5,3 +5,5 @@
 /bootstrap/cache/*
 !/bootstrap/cache/.gitignore
 /.phpunit.cache/
+
+/public/assets/videos/

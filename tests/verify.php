@@ -57,6 +57,11 @@ $response = $kernel->handle(Request::create('/club'));
 verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');
 
+$clip = config('club_video');
+verify(preg_match('~^/assets/videos/[a-f0-9]{64}\.mp4$~', $clip['src']) === 1 && basename($clip['src'], '.mp4') === $clip['sha256'], 'Selected video URL must be content-addressed.');
+verify(str_contains($response->getContent(), $clip['src']) && str_contains($response->getContent(), $clip['poster']), 'Club player must use the selected video and matching poster.');
+verify(!str_contains($response->getContent(), '/weihnachtskalender/media/4/video'), 'Club player must not retain the previous film URL.');
+
 $response = $kernel->handle(Request::create('/fahrplan/friesenplatz'));
 verify($response->getStatusCode() === 200, 'Verified Friesenplatz frame must load.');
 verify(str_contains($response->getContent(), '@L=900000030@'), 'Departure monitor must use verified Friesenplatz identity.');

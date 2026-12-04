@@ -90,3 +90,19 @@ revert through the same credential guard, then deploy it with the same lock
 and exact-SHA checks. Restore only this site's captured host configuration
 if its initial activation fails. Preserve runtime keys, original media and
 all unrelated server files. No forced reset or direct production source edit.
+
+## Content-addressed club video
+
+The selected video is runtime media and is excluded from Git. Its public hash,
+byte count and same-origin path are pinned in `config/club_video.php`. For the
+first release of that media, set `BOLLWERK_VIDEO_FILE` to the verified local web
+MP4 when invoking the existing exact-release script. The unchanged credential
+guard runs before staging. The existing managed checkout receives a private
+conditional/ignore-existing stage file; mismatches are preserved and rejected.
+Under the deployment lock, the remote release validates its committed manifest
+and existing/staged bytes before touching the application checkout. The exact
+file becomes public atomically before the new player view is activated. Later
+releases can omit the variable while the correct public file remains present.
+Do not commit MP4s, copy originals into the public tree or overwrite mismatches.
+For local browser tests, copy the verified derivative to its configured public
+path after checking its SHA-256. No additional PHP dependency is required.
