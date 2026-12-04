@@ -1,16 +1,45 @@
 # Bollwerk Cologne Website
 
-**Status:** Planned / Codex preflight handover — not deployed.  
+**Status:** Populated local Laravel preview implemented on 4 December 2026; not publicly deployed.  
 **Temporary preview/launch domain:** `https://bollwerk.eventhacker.de/`  
 **Existing production website:** `https://bollwerk.cologne/` (leave unchanged until a separate migration approval).  
 **Stack:** Standalone Laravel application.  
 **Repository:** https://github.com/magnetix-cgn/bollwerk.website
 
+## Current preview
+
+The preview contains a responsive homepage, searchable programme with seven
+unique upcoming events, event detail pages, club introduction, hire information,
+contact/directions and clearly marked pending legal pages. The official logo
+comes from the configured AgentUp. The hero uses original CSS artwork pending
+verification of the old homepage video. No production website has been changed.
+
+```sh
+composer install --no-dev --prefer-dist --no-interaction
+cp .env.example .env
+php artisan key:generate
+php tests/verify.php
+php artisan serve --host=127.0.0.1 --port=8033
+```
+
+Open http://127.0.0.1:8033/ on the same machine. No database or migrations are
+required for this reviewed preview. `resources/content/events.json` is a dated
+public-source snapshot; continuous Eventhacker synchronization is not installed.
+Legal operator, privacy, direct contact information, old WXR import and media
+review remain pending. Do not treat the original MVP checklist as completed.
+
+Source and rights inventory: `docs/content-sources.md`. Proposed isolated
+deployment and rollback: `docs/deployment.md`. Loadsheet:
+`docs/loadsheets/bollwerk-website-3.md`. Public release requires resolution of
+the hosting mechanism, exact DNS destination, legal and preview-access gates.
+
 ## Mission
 
 Build a new, maintainable Bollwerk Cologne website in Laravel, using the **structured content** from the old WordPress export as an input rather than copying the old theme, plugins, database or page builder. Integrate a Bollwerk-only view of the **Eventhacker event calendar**, including the approved current event dates. Preserve the current homepage background video initially, subject to a source and rights check.
 
-This repository was empty at handover. **This README is a project specification, not proof of an installed application, configured host or deployed website.**
+This repository was empty at handover. The original specification below remains
+the full MVP target. The current preview described above implements part of it;
+it is not proof of a configured host or deployed website.
 
 ## Content sources and precedence
 

@@ -1,0 +1,1 @@
+<p class="source-note">Termine aus dem veröffentlichten EventRadar-Programm · Stand {{ \Carbon\CarbonImmutable::parse($snapshot['generated_at'])->timezone('Europe/Berlin')->format('d.m.Y, H:i') }} Uhr. Diese Vorschau zeigt einen geprüften Datenstand. Änderungen bitte beim jeweiligen Veranstalter prüfen.</p>

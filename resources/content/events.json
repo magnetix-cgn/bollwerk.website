@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-04T15:29:41+01:00",
+  "source": "https://eventradar.eventhacker.de/",
+  "sync_mode": "reviewed snapshot; no automatic synchronization",
+  "events": [
+    {
+      "id": 193,
+      "title": "Ü40-Party – Die wilden Jahre sind nicht vorbei",
+      "category": "Ü40 / Party",
+      "starts_at": "2026-12-05T21:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Ü40-Party mit Hits der 80er, 90er und 2000er sowie aktuellen Tracks. Beginn ab 21 Uhr. Einlass laut Veranstalter bereits ab 37 Jahren.",
+      "url": "https://eventradar.eventhacker.de/?event=193",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/94739cb3ae0873cbba2d2216b15bb49a41c47c645c47fb62973330f83cff103b.webp",
+      "source": {
+        "name": "Facebook · Nicky Bollwerk",
+        "url": "https://www.facebook.com/story.php?story_fbid=1130984179995513&id=100092518249036"
+      }
+    },
+    {
+      "id": 34,
+      "title": "Into the Rainbow",
+      "category": "Techno / Trance / Bounce / Hard Techno",
+      "starts_at": "2026-12-10T00:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "day",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Free Rave am 10. Dezember im Bollwerk Köln. DJ-Contest um einen 90-Minuten-Slot; Bewerbung bis 29. November 2026 um 23:59 Uhr. Start- und Endzeit der Veranstaltung sind nicht angegeben.",
+      "url": "https://eventradar.eventhacker.de/?event=34",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/bc4dd21b0c2bf20f5a1ac9acefb92a47d0f0aa9af0e2b40686b6af3e60a5a934.webp",
+      "source": {
+        "name": "Arts and Culture Germany · Instagram",
+        "url": "https://www.instagram.com/into_the_rainbow_rave/reel/Df7TJsusk-u/"
+      }
+    },
+    {
+      "id": 1,
+      "title": "PSYNIGHT VI · Escape to Nowhere",
+      "category": "Psytrance / Hi-Tech",
+      "starts_at": "2026-12-11T23:00:00+01:00",
+      "ends_at": "2026-12-12T06:00:00+01:00",
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "PsyNight VI mit HEARTBEAT-A, ACID RABBIT, PAULE, GOAGAJAH und TSCHERBOO. MiNiart Dekoration, Shwop Bodypainting und Light & Visuals by Eventhacker. Beginn 23 Uhr; Ende 6 Uhr gemäß bestehender bestätigter Edition.",
+      "url": "https://eventradar.eventhacker.de/?event=1",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/b9c3b3bab99a2da73ebef64e322e063efa11869e3e1014ecd925ff42cdcb32c7.webp",
+      "source": {
+        "name": "PsyNight",
+        "url": "https://psynight.cologne/"
+      }
+    },
+    {
+      "id": 232,
+      "title": "PSYNIGHT VI · Escape to Nowhere",
+      "category": "Techno / Psytrance / Progressive",
+      "starts_at": "2026-12-11T23:00:00+01:00",
+      "ends_at": "2026-12-12T06:00:00+01:00",
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Club, Hohenzollernring 89, 50672 Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "What lies beyond the curtain? Es gibt Orte, die auf keiner Karte stehen. Türen, die sich nur für diejenigen öffnen, die bereit sind, ihre Realität hinter sich zu lassen. Am 11. Dezember öffnet sich das Portal erneut. Eine Nacht jenseits des Gewöhnlichen. Zwischen hypnotischen Frequenzen, pulsierenden Bässen und einer Welt aus Licht, Schatten und psychedelischen Visionen. Hier verschwimmen die Grenzen zwischen Realität und Illusion. No rules of reality. No destination. Just the journey. Beginn um 23:00 Uhr im Bollwerk Köln. Light & Visuals by Eventhacker, Dekoration von MiNiart und Bodypainting von Shwop.",
+      "url": "https://eventradar.eventhacker.de/?event=232",
+      "image_url": null,
+      "source": {
+        "name": "Eventhacker",
+        "url": "https://eventhacker.de/events/psynight-vi"
+      }
+    },
+    {
+      "id": 313,
+      "title": "GRLS GRL · 1 Year Anniversary",
+      "category": "Party",
+      "starts_at": "2026-12-18T00:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "day",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Ein Jahr GRLS GRL: Der Kölner Jubiläumstermin findet am 18. Dezember im Bollwerk statt. Eine genaue Start- oder Endzeit ist in der geprüften Ankündigung nicht genannt.",
+      "url": "https://eventradar.eventhacker.de/?event=313",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/faa5ca0332ad05b0bc4a974e5439fa3a4b078bfdb191d567af4434fe7739ae48.webp",
+      "source": {
+        "name": "Bollwerk · Instagram",
+        "url": "https://www.instagram.com/bollwerkclub.cologne/reel/DgJDY1iOkIt/"
+      }
+    },
+    {
+      "id": 314,
+      "title": "SLUTHOUSE",
+      "category": "Techno / Hard Techno",
+      "starts_at": "2026-12-19T00:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "day",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Erste SLUTHOUSE-Ausgabe im Bollwerk Köln am 19. Dezember. Angekündigt sind DEVIANZ, HENDRIK MILAN, ALEJANDRO, RICO SALVA, MARVIN und EZEKIEL. Das Konzept richtet sich laut Veranstalter an Männer. Genaue Start- und Endzeit bleiben offen.",
+      "url": "https://eventradar.eventhacker.de/?event=314",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/c188af96cdf9ccc2e92fde26249e2ff0aa733a9eb362309111b67bccc52bdc3a.webp",
+      "source": {
+        "name": "Bollwerk · Instagram",
+        "url": "https://www.instagram.com/sluthouse.cgn/p/DeM-UU4ubPI/"
+      }
+    },
+    {
+      "id": 315,
+      "title": "Don Latino × Latin Affairs · New Year’s Eve",
+      "category": "Latin / Reggaeton / Dancehall / Baile Funk",
+      "starts_at": "2026-12-31T22:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Silvester im Bollwerk am 31. Dezember 2026 ab 22 Uhr. Special Guest KARYO RUN IT, Live Set DJ RUN-IT und DJ RICKY RICARDO. Don Latino in Zusammenarbeit mit Latin Affairs.",
+      "url": "https://eventradar.eventhacker.de/?event=315",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/e3e1b6811ba82e77cf7091efeeae0f064cf9a84287c72499cabeb4e490e5990f.webp",
+      "source": {
+        "name": "Bollwerk · Instagram",
+        "url": "https://www.instagram.com/donlatinonights/reel/Df79e8nIkVh/"
+      }
+    },
+    {
+      "id": 316,
+      "title": "Polska Rave Nation · Round 2",
+      "category": "Hard Techno / Industrial / Bounce",
+      "starts_at": "2027-02-27T23:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "Polska Rave Nation, Round 2 im Bollwerk Köln am 27. Februar 2027 ab 23 Uhr. Bestätigte Ankündigungen nennen LUCENT b2b MATECH, KULISCHKIN, ZUZA, FLASH FORWARD, SUNDUSK und PANO b2b NOIZE.",
+      "url": "https://eventradar.eventhacker.de/?event=316",
+      "image_url": "https://eventradar.eventhacker.de/radar-images/f07fcc541e0ee40d44622a5c47ea561272aae9c07ff30b44275f7ba8e1381938.webp",
+      "source": {
+        "name": "Bollwerk · Instagram",
+        "url": "https://www.instagram.com/polska.rave/reel/Deua2FVIu7E/"
+      }
+    }
+  ]
+}

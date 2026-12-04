@@ -1,0 +1,6 @@
+@extends('layout')
+@section('title', ($privacy ? 'Datenschutz' : 'Impressum').' · Bollwerk Köln · Vorschau')
+@section('content')
+<section class="page-head shell"><p class="eyebrow">WEBSEITEN-VORSCHAU</p><h1>{{ $privacy ? 'DATENSCHUTZ' : 'IMPRESSUM' }}</h1></section>
+<section class="shell section narrow prose"><h2>Angaben noch in Prüfung.</h2><p>Diese Seite ist Bestandteil eines Entwurfs. Die rechtlich geprüften {{ $privacy ? 'Datenschutzhinweise' : 'Betreiberangaben' }} wurden noch nicht übernommen. Sie werden vor einer regulären Veröffentlichung ergänzt.</p>@if($privacy)<p>Der Entwurf bindet keine externen Schriftarten, Karten, Videos oder Analysewerkzeuge automatisch ein. Externe Angebote öffnen sich erst beim Aufrufen eines Links. Ein Kontaktformular ist in dieser Vorschau nicht aktiv.</p><p>Das ersetzt keine vollständige Datenschutzerklärung. Angaben zum Hosting und zur technischen Protokollierung müssen vor dem öffentlichen Betrieb geprüft werden.</p>@else<p>Betreiber, Vertretungsberechtigte und rechtliche Kontaktdaten sind noch zu bestätigen. Deshalb werden hier keine ungeprüften Angaben veröffentlicht.</p>@endif<a class="button outline" href="/">Zur Startseite</a></section>
+@endsection

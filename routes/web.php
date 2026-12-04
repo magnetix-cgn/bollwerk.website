@@ -1,0 +1,13 @@
+<?php
+
+use App\Http\Controllers\PageController;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', [PageController::class, 'home'])->name('home');
+Route::get('/programm', [PageController::class, 'events'])->name('events');
+Route::get('/programm/{id}', [PageController::class, 'event'])->whereNumber('id')->name('event');
+Route::view('/club', 'club')->name('club');
+Route::view('/mieten', 'hire')->name('hire');
+Route::view('/kontakt', 'contact')->name('contact');
+Route::view('/impressum', 'legal', ['privacy' => false])->name('imprint');
+Route::view('/datenschutz', 'legal', ['privacy' => true])->name('privacy');
