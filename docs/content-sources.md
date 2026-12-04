@@ -50,3 +50,22 @@ the same snapshot envelope. Review date, venue, duplicates and cancellations;
 replace the complete snapshot instead of appending or maintaining another event
 editor. Run `php tests/verify.php`, review changed pages and publish a focused
 release. Do not copy the Eventhacker database or unpublished events.
+
+## Event artwork and existing video follow-up — 4 December 2026
+
+The operator explicitly requested the existing event images/logos. Seven event
+artwork originals were retrieved from AgentUp and matched byte-for-byte to the
+reviewed EventRadar source hashes. Local WebP thumbnails and full posters retain
+the entire artwork without cropping, including their original event branding.
+The separately supplied PsyNight PNG wordmark has a lossless WebP derivative.
+Originals and private transfer receipts remain in skill-local output; no private
+media URL is embedded in the website or this repository.
+
+The club page plays the existing full 58.84-second “Bollwerk Drohne” video by
+MAGNETiX from the already deployed Eventhacker media endpoint. Its existing
+AgentUp source and original local download were verified. The still poster was
+retrieved from that exact AgentUp release. Playback requires an explicit user
+action and retains the original sound; preload is disabled. The media policy
+allows this exact existing HTTPS host. This is not a claim that the old
+homepage video or the newly offered Tom video has been obtained. Tom's file
+has not yet been supplied in this task.

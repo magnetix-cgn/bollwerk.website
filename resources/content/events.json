@@ -25,6 +25,13 @@
       "source": {
         "name": "Facebook · Nicky Bollwerk",
         "url": "https://www.facebook.com/story.php?story_fbid=1130984179995513&id=100092518249036"
+      },
+      "artwork": {
+        "image": "/assets/events/event-193-poster.webp",
+        "thumbnail": "/assets/events/event-193-thumb.webp",
+        "alt": "Veranstaltungsmotiv: Ü40-Party – Die wilden Jahre sind nicht vorbei",
+        "width": 1080,
+        "height": 1334
       }
     },
     {
@@ -48,6 +55,13 @@
       "source": {
         "name": "Arts and Culture Germany · Instagram",
         "url": "https://www.instagram.com/into_the_rainbow_rave/reel/Df7TJsusk-u/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-34-poster.webp",
+        "thumbnail": "/assets/events/event-34-thumb.webp",
+        "alt": "Veranstaltungsmotiv: Into the Rainbow",
+        "width": 720,
+        "height": 1280
       }
     },
     {
@@ -71,6 +85,19 @@
       "source": {
         "name": "PsyNight",
         "url": "https://psynight.cologne/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-1-poster.webp",
+        "thumbnail": "/assets/events/event-1-thumb.webp",
+        "alt": "Veranstaltungsmotiv: PSYNIGHT VI · Escape to Nowhere",
+        "width": 1080,
+        "height": 1441
+      },
+      "brand": {
+        "image": "/assets/events/psynight-wordmark.webp",
+        "alt": "PsyNight",
+        "width": 600,
+        "height": 130
       }
     },
     {
@@ -117,6 +144,13 @@
       "source": {
         "name": "Bollwerk · Instagram",
         "url": "https://www.instagram.com/bollwerkclub.cologne/reel/DgJDY1iOkIt/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-313-poster.webp",
+        "thumbnail": "/assets/events/event-313-thumb.webp",
+        "alt": "Veranstaltungsmotiv: GRLS GRL · 1 Year Anniversary",
+        "width": 900,
+        "height": 1600
       }
     },
     {
@@ -140,6 +174,13 @@
       "source": {
         "name": "Bollwerk · Instagram",
         "url": "https://www.instagram.com/sluthouse.cgn/p/DeM-UU4ubPI/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-314-poster.webp",
+        "thumbnail": "/assets/events/event-314-thumb.webp",
+        "alt": "Veranstaltungsmotiv: SLUTHOUSE",
+        "width": 1080,
+        "height": 1350
       }
     },
     {
@@ -163,6 +204,13 @@
       "source": {
         "name": "Bollwerk · Instagram",
         "url": "https://www.instagram.com/donlatinonights/reel/Df79e8nIkVh/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-315-poster.webp",
+        "thumbnail": "/assets/events/event-315-thumb.webp",
+        "alt": "Veranstaltungsmotiv: Don Latino × Latin Affairs · New Year’s Eve",
+        "width": 640,
+        "height": 1136
       }
     },
     {
@@ -186,6 +234,13 @@
       "source": {
         "name": "Bollwerk · Instagram",
         "url": "https://www.instagram.com/polska.rave/reel/Deua2FVIu7E/"
+      },
+      "artwork": {
+        "image": "/assets/events/event-316-poster.webp",
+        "thumbnail": "/assets/events/event-316-thumb.webp",
+        "alt": "Veranstaltungsmotiv: Polska Rave Nation · Round 2",
+        "width": 900,
+        "height": 1600
       }
     }
   ]

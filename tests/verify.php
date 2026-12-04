@@ -45,6 +45,18 @@ verify(str_contains($response->getContent(), 'Noch keine archivierten Termine'),
 $response = $kernel->handle(Request::create('/programm/999999'));
 verify($response->getStatusCode() === 404, 'Unknown event must return 404.');
 
+foreach ($catalog->upcoming() as $event) {
+    $artwork = $event['artwork'] ?? [];
+    verify(isset($artwork['image'], $artwork['thumbnail'])
+        && is_file(public_path(ltrim($artwork['image'], '/')))
+        && is_file(public_path(ltrim($artwork['thumbnail'], '/'))), 'Missing local artwork: '.$event['id']);
+}
+$response = $kernel->handle(Request::create('/programm'));
+verify(substr_count($response->getContent(), 'class="event-artwork"') === 7, 'Programme must display all seven reviewed artworks.');
+$response = $kernel->handle(Request::create('/club'));
+verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
+verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');
+
 $fixture = storage_path('framework/catalog-verification.json');
 $snapshot = $catalog->snapshot();
 $snapshot['events'][] = array_replace($snapshot['events'][0], ['id' => 999, 'venue' => 'Another Club']);
