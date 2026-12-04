@@ -125,5 +125,14 @@ try {
     unlink($fixture);
     CarbonImmutable::setTestNow();
 }
+$response = $kernel->handle(Request::create('/'));
+$heroHtml = $response->getContent();
+$slides = config('hero_slides');
+verify(array_column($slides, 'id') === ['impressions', 'drone', 'artwork'], 'Homepage slideshow must retain the selected media order.');
+verify(substr_count($heroHtml, 'data-carousel-slide role=') === 3 && substr_count($heroHtml, 'controls playsinline preload="none"') === 2, 'Hero must include both user-controlled clips and the original artwork.');
+verify(!str_contains($heroHtml, ' autoplay') && str_contains($heroHtml, 'data-carousel-prev') && str_contains($heroHtml, 'data-carousel-next'), 'Slideshow must provide manual previous/next controls without autoplay.');
+verify($slides[0]['src'] === config('club_video.src') && $slides[0]['poster'] === config('club_video.poster'), 'Hero impressions clip must match the reviewed club player.');
+verify($slides[1]['src'] === 'https://eventhacker.de/weihnachtskalender/media/4/video' && is_file(public_path(ltrim($slides[1]['poster'], '/'))), 'Drone clip and its local poster must use the reviewed source.');
+
 require __DIR__.'/languages.php';
 echo $checks." verification checks passed.\n";

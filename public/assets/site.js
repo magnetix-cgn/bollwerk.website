@@ -36,3 +36,34 @@ const languageSelect = document.querySelector('.language-selector select');
 if (languageSelect) {
     languageSelect.addEventListener('change', () => languageSelect.form.requestSubmit());
 }
+
+const carousel = document.querySelector('[data-carousel]');
+if (carousel) {
+    const slides = [...carousel.querySelectorAll('[data-carousel-slide]')];
+    const choices = [...carousel.querySelectorAll('[data-carousel-select]')];
+    const status = carousel.querySelector('[data-carousel-status]');
+    let active = -1;
+    const showSlide = (index) => {
+        const next = (index + slides.length) % slides.length;
+        if (next === active) return;
+        slides.forEach((slide, position) => {
+            if (position !== next) slide.querySelectorAll('video').forEach((video) => video.pause());
+            slide.hidden = position !== next;
+        });
+        choices.forEach((choice, position) => choice.setAttribute('aria-pressed', String(position === next)));
+        status.textContent = status.dataset.format.replace(':position', String(next + 1)).replace(':total', String(slides.length));
+        active = next;
+    };
+    choices.forEach((choice, index) => choice.addEventListener('click', () => showSlide(index)));
+    carousel.querySelector('[data-carousel-prev]').addEventListener('click', () => showSlide(active - 1));
+    carousel.querySelector('[data-carousel-next]').addEventListener('click', () => showSlide(active + 1));
+    carousel.addEventListener('keydown', (event) => {
+        if (event.target !== carousel && !event.target.closest('[data-carousel-controls]')) return;
+        const target = {ArrowLeft: active - 1, ArrowRight: active + 1, Home: 0, End: slides.length - 1}[event.key];
+        if (target === undefined) return;
+        event.preventDefault();
+        showSlide(target);
+    });
+    showSlide(0);
+    carousel.querySelectorAll('[data-carousel-controls]').forEach((control) => { control.hidden = false; });
+}

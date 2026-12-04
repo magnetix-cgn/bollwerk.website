@@ -1,8 +1,9 @@
 @extends('layout')
 @section('content')
 <section class="hero shell" aria-labelledby="hero-title">
+    @include('components.hero-carousel')
     <div class="hero-copy"><p class="eyebrow">{{ __('KÖLN · HOHENZOLLERNRING') }}</p><h1 id="hero-title">{{ __('DEINE NACHT.') }}<br>{{ __('DEIN') }} <span class="club-name">BOLLWERK.</span></h1><p class="hero-intro">{{ __('Ein Ort für Musik, Begegnungen und Nächte, die bleiben. Willkommen im Bollwerk Köln.') }}</p><div class="actions"><a class="button primary" href="{{ \App\Support\Language::url('/programm') }}">{{ __('Programm entdecken') }}</a><a class="button outline" href="{{ \App\Support\Language::url('/club') }}">{{ __('Den Club kennenlernen') }}</a><a class="button outline" href="#anfahrt">{{ __('Fahrplan & Anfahrt') }}</a></div><p class="hero-footnote">{{ __('CLUBNÄCHTE · KULTUR · DEINE VERANSTALTUNG') }}</p></div>
-    <div class="hero-art" aria-hidden="true"><div class="art-lines"></div><span class="art-word">BOLL<br>WERK</span><span class="art-city">{{ __('COLOGNE / NACHTKULTUR') }}</span><div class="art-orbit"></div></div>
+
 </section>
 <div class="ticker" aria-hidden="true"><div>{{ __('KÖLN. MUSIK. MENSCHEN. NÄCHTE.') }} <span class="club-name">BOLLWERK.</span> {{ __('KÖLN. MUSIK. MENSCHEN. NÄCHTE.') }} <span class="club-name">BOLLWERK.</span></div></div>
 <section class="section shell" aria-labelledby="next-title">

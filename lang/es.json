@@ -275,5 +275,17 @@
   "Öffnungszeiten, Einlass und Ticketregelungen richten sich nach der Veranstaltung. Bitte prüfe die aktuellen Angaben des jeweiligen Veranstalters vor deinem Besuch.": "Los horarios de apertura, la entrada y las regulaciones de boletos dependen del evento. Por favor, verifica la información actual del respectivo organizador antes de tu visita.",
   "Ü40 / Party": "Ü40 / Fiesta",
   "Ü40-Party mit Hits der 80er, 90er und 2000er sowie aktuellen Tracks. Beginn ab 21 Uhr. Einlass laut Veranstalter bereits ab 37 Jahren.": "Fiesta Ü40 con éxitos de los 80, 90 y 2000, así como temas actuales. Comienza a las 21 Uhr. Entrada según el organizador a partir de 37 años.",
-  "Über die Veranstaltung": "Sobre el evento"
+  "Über die Veranstaltung": "Sobre el evento",
+  "Slideshow": "Presentación de imágenes",
+  "Einblicke ins Bollwerk": "Dentro de Bollwerk",
+  "Motiv auswählen": "Elegir una vista",
+  "Impressionen": "Ambiente",
+  "Goa-Drohne": "Goa: vista de dron",
+  "Bollwerk-Motiv": "Diseño de Bollwerk",
+  "Folie": "Diapositiva",
+  ":position von :total": ":position de :total",
+  "Vorheriges Motiv": "Vista anterior",
+  "Nächstes Motiv": "Vista siguiente",
+  "Zurück": "Atrás",
+  "Weiter": "Siguiente"
 }
