@@ -69,3 +69,26 @@ action and retains the original sound; preload is disabled. The media policy
 allows this exact existing HTTPS host. This is not a claim that the old
 homepage video or the newly offered Tom video has been obtained. Tom's file
 has not yet been supplied in this task.
+
+## Public transport and route planning — 4 December 2026
+
+The operator requested a current timetable and route plan. The homepage and
+contact page show the official KVB departure widget for Friesenplatz, station
+900000030, reusing the already verified Eventhacker station identity. The
+current official KVB stop page confirms the location and provides up-to-date
+printed timetable links. No date or time is pinned; the provider widget
+refreshes automatically. No departure snapshot or invented punctuality is used.
+The old skill QR API returned HTTP 403; it was not bypassed. The official
+supported widget endpoint returned HTTP 200 and is used instead.
+
+The widget runs in a separate local iframe with the existing Eventhacker
+sandbox pattern and a route-specific provider CSP. The main preview keeps its
+script policy restricted to self. A local raster map marks the reviewed club and station coordinates, using the
+existing ecosystem Leaflet 1.9.4 files with their unchanged BSD license.
+OpenStreetMap tile attribution and source links are retained. The official
+OpenStreetMap embed required unavailable WebGL in the test browser, so the
+raster map is used without changing browser security or GPU settings. Google
+Maps links provide transit planning from the visitor's start and a walking
+route from the reviewed Friesenplatz coordinates. No travel time or accessible
+entrance is asserted without a provider result. External-provider loading and
+route destinations are described beside the controls.

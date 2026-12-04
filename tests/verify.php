@@ -57,6 +57,29 @@ $response = $kernel->handle(Request::create('/club'));
 verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');
 
+$response = $kernel->handle(Request::create('/fahrplan/friesenplatz'));
+verify($response->getStatusCode() === 200, 'Verified Friesenplatz frame must load.');
+verify(str_contains($response->getContent(), '@L=900000030@'), 'Departure monitor must use verified Friesenplatz identity.');
+verify(str_contains($response->getContent(), 'data-hfs-widget-sq-autorefresh="true"'), 'Provider must refresh current departures.');
+verify(!str_contains($response->getContent(), 'data-hfs-widget-sq-date=') && !str_contains($response->getContent(), 'data-hfs-widget-sq-time='), 'Departure monitor must not pin a historic date or time.');
+verify(str_contains($response->headers->get('Content-Security-Policy'), "frame-ancestors 'self'"), 'Monitor must permit only same-origin framing.');
+verify($response->headers->get('Cache-Control') === 'no-store, private', 'Monitor response must not be cached as a timetable.');
+foreach (['leaflet.js', 'leaflet.css', 'LICENSE'] as $asset) {
+    verify(is_file(public_path('assets/vendor/leaflet/'.$asset)), 'Required map dependency missing: '.$asset);
+}
+$response = $kernel->handle(Request::create('/anfahrt/karte'));
+verify($response->getStatusCode() === 200 && str_contains($response->getContent(), '/assets/arrival-map.js'), 'Local raster map must load.');
+verify(str_contains($response->headers->get('Content-Security-Policy'), 'https://tile.openstreetmap.org'), 'Map tiles must use the exact approved host.');
+foreach (['/', '/kontakt'] as $path) {
+    $response = $kernel->handle(Request::create($path));
+    verify(str_contains($response->getContent(), 'src="/fahrplan/friesenplatz"') && str_contains($response->getContent(), 'src="/anfahrt/karte"'), 'Arrival section missing: '.$path);
+    verify(!str_contains($response->headers->get('Content-Security-Policy'), "'unsafe-inline'"), 'Main page must retain its restricted script policy.');
+}
+parse_str(parse_url(config('arrival.transit_route'), PHP_URL_QUERY), $route);
+verify($route['destination'] === '50.9420093,6.9400245' && $route['travelmode'] === 'transit', 'Transit route must target the reviewed club coordinates.');
+parse_str(parse_url(config('arrival.walking_route'), PHP_URL_QUERY), $route);
+verify($route['origin'] === '50.940548,6.939951' && $route['travelmode'] === 'walking', 'Walking route must start at verified Friesenplatz.');
+
 $fixture = storage_path('framework/catalog-verification.json');
 $snapshot = $catalog->snapshot();
 $snapshot['events'][] = array_replace($snapshot['events'][0], ['id' => 999, 'venue' => 'Another Club']);

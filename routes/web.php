@@ -8,6 +8,8 @@ Route::get('/programm', [PageController::class, 'events'])->name('events');
 Route::get('/programm/{id}', [PageController::class, 'event'])->whereNumber('id')->name('event');
 Route::view('/club', 'club')->name('club');
 Route::view('/mieten', 'hire')->name('hire');
+Route::view('/anfahrt/karte', 'arrival-map')->name('arrival-map');
+Route::view('/fahrplan/friesenplatz', 'departures')->name('departures');
 Route::view('/kontakt', 'contact')->name('contact');
 Route::view('/impressum', 'legal', ['privacy' => false])->name('imprint');
 Route::view('/datenschutz', 'legal', ['privacy' => true])->name('privacy');
