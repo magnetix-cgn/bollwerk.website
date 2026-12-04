@@ -38,14 +38,16 @@ class EventCatalog
             }
             $seen[$identity] = true;
             $event['slug'] = (string) $event['id'];
+            $event['description'] = __($event['description']);
+            $event['category'] = __($event['category']);
             $event['start'] = $start;
             $event['end'] = !empty($event['ends_at']) ? CarbonImmutable::parse($event['ends_at'])->timezone('Europe/Berlin') : null;
-            $event['date'] = $start->locale('de')->translatedFormat('D, d. F Y');
-            $event['time'] = ($event['date_precision'] ?? 'day') === 'time' ? $start->format('H:i').' Uhr' : 'Uhrzeit folgt';
+            $event['date'] = $start->locale(\App\Support\Language::dateLocale())->isoFormat('ddd, D MMMM YYYY');
+            $event['time'] = ($event['date_precision'] ?? 'day') === 'time' ? __('Uhrzeit: :time', ['time' => $start->format('H:i')]) : __('Uhrzeit folgt');
             $event['past'] = ($event['end'] ?? $start->endOfDay())->isPast();
-            $event['month'] = $start->locale('de')->translatedFormat('M');
+            $event['month'] = $start->locale(\App\Support\Language::dateLocale())->translatedFormat('M');
             $event['status_label'] = match ($event['status']) {
-                'cancelled' => 'Abgesagt', 'postponed' => 'Verschoben', default => null,
+                'cancelled' => __('Abgesagt'), 'postponed' => __('Verschoben'), default => null,
             };
             $events[] = $event;
         }

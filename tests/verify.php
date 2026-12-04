@@ -125,4 +125,5 @@ try {
     unlink($fixture);
     CarbonImmutable::setTestNow();
 }
+require __DIR__.'/languages.php';
 echo $checks." verification checks passed.\n";

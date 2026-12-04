@@ -31,3 +31,8 @@ if (menuButton && navigation) {
     });
     window.matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
 }
+
+const languageSelect = document.querySelector('.language-selector select');
+if (languageSelect) {
+    languageSelect.addEventListener('change', () => languageSelect.form.requestSubmit());
+}

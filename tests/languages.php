@@ -1,0 +1,43 @@
+<?php
+
+use App\Support\Language;
+use Illuminate\Http\Request;
+
+$baseTranslations = json_decode(file_get_contents(lang_path('en.json')), true, flags: JSON_THROW_ON_ERROR);
+foreach (['en', 'ru', 'es', 'ksh'] as $locale) {
+    $translations = json_decode(file_get_contents(lang_path($locale.'.json')), true, flags: JSON_THROW_ON_ERROR);
+    $localeKeys = array_keys($translations);
+    $baseKeys = array_keys($baseTranslations);
+    sort($localeKeys);
+    sort($baseKeys);
+    verify($localeKeys === $baseKeys, 'Translation keys must cover the same complete source set: '.$locale);
+    foreach ($translations as $source => $translated) {
+        preg_match_all('/:(?:count|title|query|checked|updated|date|time)\b/', $source, $expected);
+        preg_match_all('/:(?:count|title|query|checked|updated|date|time)\b/', $translated, $actual);
+        sort($expected[0]);
+        sort($actual[0]);
+        verify($expected[0] === $actual[0] && is_string($translated) && $translated !== '', 'Translation placeholders must be complete: '.$locale.' '.$source);
+    }
+}
+foreach (array_keys(Language::OPTIONS) as $locale) {
+    foreach (['/', '/programm', '/programm/1', '/club', '/mieten', '/kontakt', '/technik', '/brandschutz', '/impressum', '/datenschutz', '/anfahrt/karte', '/fahrplan/friesenplatz'] as $path) {
+        $response = $kernel->handle(Request::create($path.'?lang='.$locale));
+        verify($response->getStatusCode() === 200 && $response->headers->get('Content-Language') === $locale, 'Localized page must render in its requested language: '.$path.' '.$locale);
+        verify(str_contains($response->getContent(), '<html lang="'.$locale.'">'), 'Document language must match translated copy: '.$path.' '.$locale);
+    }
+    $response = $kernel->handle(Request::create('/programm?lang='.$locale));
+    $expectedLink = '/programm/1'.($locale === 'de' ? '' : '?lang='.$locale);
+    verify(str_contains($response->getContent(), 'href="'.$expectedLink.'"'), 'Event detail navigation must preserve language: '.$locale);
+    verify(str_contains($response->getContent(), 'name="lang" value="'.$locale.'"'), 'Search must preserve language: '.$locale);
+}
+$kernel->handle(Request::create('/club?lang=en'));
+verify(Language::url('/club#video') === '/club?lang=en#video', 'Locale must precede fragments.');
+verify(Language::url('/programm?ansicht=archiv') === '/programm?ansicht=archiv&lang=en', 'Locale must preserve existing query parameters.');
+$response = $kernel->handle(Request::create('/programm?ansicht=archiv&suche=PsyNight&lang=ru'));
+verify(str_contains($response->getContent(), 'name="suche" value="PsyNight"') && str_contains($response->getContent(), 'name="ansicht" value="archiv"'), 'Language selector must retain search and archive filters.');
+foreach (['fr', 'zz', '<script>alert(1)</script>', ['ru']] as $invalid) {
+    $response = $kernel->handle(Request::create('/club', 'GET', ['lang' => $invalid]));
+    verify($response->getStatusCode() === 200 && $response->headers->get('Content-Language') === 'de', 'Unsupported language input must safely fall back to German.');
+}
+$response = $kernel->handle(Request::create('/club'));
+verify($response->headers->get('Content-Language') === 'de', 'Locale must not leak between requests.');
