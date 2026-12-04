@@ -1,6 +1,6 @@
 # Bollwerk Cologne Website
 
-**Status:** Populated local Laravel preview implemented on 4 December 2026; not publicly deployed.  
+**Status:** Populated Laravel preview deployed and HTTPS/browser-verified on 4 December 2026.  
 **Temporary preview/launch domain:** `https://bollwerk.eventhacker.de/`  
 **Existing production website:** `https://bollwerk.cologne/` (leave unchanged until a separate migration approval).  
 **Stack:** Standalone Laravel application.  
@@ -26,12 +26,14 @@ Open http://127.0.0.1:8033/ on the same machine. No database or migrations are
 required for this reviewed preview. `resources/content/events.json` is a dated
 public-source snapshot; continuous Eventhacker synchronization is not installed.
 Legal operator, privacy, direct contact information, old WXR import and media
-review remain pending. Do not treat the original MVP checklist as completed.
+review remain pending. The preview is live at https://bollwerk.eventhacker.de/;
+do not treat the original MVP checklist as completed.
 
 Source and rights inventory: `docs/content-sources.md`. Proposed isolated
 deployment and rollback: `docs/deployment.md`. Loadsheet:
-`docs/loadsheets/bollwerk-website-3.md`. Public release requires resolution of
-the hosting mechanism, exact DNS destination, legal and preview-access gates.
+`docs/loadsheets/bollwerk-website-3.md`. The operator approved the dedicated
+preview hosting and DNS/TLS setup. Normal final-site acceptance still requires
+the remaining legal, contact, source-import, media and synchronization work.
 
 ## Mission
 

@@ -1,6 +1,6 @@
 # Bollwerk website issue 3 - populated preview
 
-Loadsheet version 1.0 - 4 December 2026
+Loadsheet version 1.1 - 4 December 2026
 
 Source task: https://github.com/magnetix-cgn/bollwerk.website/issues/3
 
@@ -20,8 +20,8 @@ No unpublished events, private sources or third-party database were copied.
 
 ## State and release boundary
 
-Implementation exists locally. Deployment and public HTTPS verification remain
-pending; do not treat the planned URL as a working preview. The current data
+The populated preview is deployed at https://bollwerk.eventhacker.de/ and has
+passed valid-TLS HTTP and normal-DNS public browser checks. The current data
 is a reviewed snapshot, not an automatic synchronization claim. Legal pages
 explicitly state that operator and privacy information is pending review.
 
@@ -36,10 +36,17 @@ Mobile navigation opens and closes with Escape. Desktop and mobile screenshots
 were reviewed. Composer validation, JavaScript syntax, compiled views/routes
 and whitespace checks passed. These checks do not prove public deployment.
 
+After the operator approved isolated AI-server hosting and the exact DNS
+correction, the committed deployment workflow created the dedicated app.
+The separate existing hosting workflow installed Apache/TLS and renewal.
+14 HTTPS checks passed, including expected content and assets matching the
+tested local bytes. A normal-DNS browser readback confirmed the actual public
+hostname and secure context. Local DNS caches may retain the former address.
+
 ## Remaining work
 
-Confirm hosting destination and approve the new isolated release mechanism;
-verify authoritative DNS, TLS and preview access. Supply the private WXR source
+The hosting destination and isolated release mechanism are approved and active.
+Supply the private WXR source
 through the authorized transfer and resolve source-domain whitelist coverage.
 Confirm legal/contact details and media rights before normal public operation.
 Complete the upstream calendar refresh interface before claiming live sync.

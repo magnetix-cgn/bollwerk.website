@@ -1,17 +1,28 @@
 # Preview deployment plan
 
-Status: locally implemented and under verification; no public deployment.
+Status: isolated preview deployed and HTTPS/browser-verified on 4 December 2026.
 Requested hostname: https://bollwerk.eventhacker.de/
 
-There is no established Bollwerk website deployment mechanism or application
-directory on the inspected application host. The canonical Rules require
-approval for establishing a new mechanism before changing the target server.
+The operator-approved `scripts/deploy-app.sh` is now the application release
+mechanism for the dedicated preview directory. The canonical Rules required
+approval for establishing this mechanism before changing the target server.
 The operator explicitly approved the isolated AI-server installation, dedicated
 Apache host, HTTPS and the exact hostname's DNS correction on 4 December 2026.
 The host and DNS destination were resolved through the designated inventory.
-Local hostname
-resolution currently points at the Bollwerk LAN host; this is not proof of the
-authoritative public DNS record or a working application.
+The exact hostname's A record was corrected through the hosting skill after
+capturing its previous state. Existing DNS caches can retain the former record
+for its previous TTL. The public hostname was independently opened in Chrome
+Magic with normal DNS resolution and valid HTTPS. The local resolver's earlier
+stale response was not bypassed by changing system DNS or hosts files.
+
+## Verified initial activation
+
+The application health endpoint, pages, search and assets passed 14 HTTPS
+checks, with tested response bodies and assets matching local bytes. A public
+browser check confirmed the expected title, secure context, loaded images and
+no horizontal overflow. The certificate is valid for this exact hostname;
+renewal uses the existing Certbot timer and the hosting skill's dedicated
+Apache reload hook. Existing unrelated virtual hosts were preserved.
 
 ## Proposed isolated preview
 
