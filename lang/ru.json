@@ -395,5 +395,10 @@
   "Bitte lade das Formular neu und versuche es erneut.": "Обнови форму и попробуй ещё раз.",
   "Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.": "Этот запрос уже обработан. Не отправляй его повторно.",
   "Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.": "Не удалось подтвердить отправку. Не отправляй сообщение повторно сразу. При необходимости используй адрес электронной почты ниже.",
-  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Мы используем твои данные для обработки обращения. Сообщение направляется в Bollwerk и техническую поддержку Eventhacker c/o picologic GmbH; существующая почтовая служба отправляет аудиторскую копию на ceo@htki.de. Не отправляй конфиденциальные данные."
+  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Мы используем твои данные для обработки обращения. Сообщение направляется в Bollwerk и техническую поддержку Eventhacker c/o picologic GmbH; существующая почтовая служба отправляет аудиторскую копию на ceo@htki.de. Не отправляй конфиденциальные данные.",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "Не удалось загрузить запись. Попробуй ещё раз.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Голос Габи создан с помощью ИИ. Озвучивается содержание страницы без текущего расписания отправлений.",
+  "Seite vorlesen": "Слушать страницу",
+  "Vorlesen pausieren": "Приостановить чтение",
+  "Vorlesen stoppen": "Остановить чтение"
 }

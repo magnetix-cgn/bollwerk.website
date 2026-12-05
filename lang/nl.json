@@ -395,5 +395,10 @@
   "Bitte lade das Formular neu und versuche es erneut.": "Laad het formulier opnieuw en probeer het nog eens.",
   "Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.": "Dit verzoek is al verwerkt. Verstuur het niet opnieuw.",
   "Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.": "De verzending kon niet worden bevestigd. Verstuur je bericht niet meteen opnieuw. Gebruik zo nodig het e-mailadres hieronder.",
-  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "We gebruiken je gegevens om je vraag te beantwoorden. Je bericht gaat naar Bollwerk en de technische ondersteuning door Eventhacker c/o picologic GmbH; de bestaande maildienst stuurt een auditkopie naar ceo@htki.de. Stuur geen gevoelige gegevens."
+  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "We gebruiken je gegevens om je vraag te beantwoorden. Je bericht gaat naar Bollwerk en de technische ondersteuning door Eventhacker c/o picologic GmbH; de bestaande maildienst stuurt een auditkopie naar ceo@htki.de. Stuur geen gevoelige gegevens.",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "De opname kon niet worden geladen. Probeer het opnieuw.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Met AI gegenereerde stem van Gaby. De pagina wordt voorgelezen; actuele vertrektijden zijn niet inbegrepen.",
+  "Seite vorlesen": "Deze pagina beluisteren",
+  "Vorlesen pausieren": "Voorlezen pauzeren",
+  "Vorlesen stoppen": "Voorlezen stoppen"
 }

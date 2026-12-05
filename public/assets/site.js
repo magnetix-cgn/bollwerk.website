@@ -70,3 +70,46 @@ if (carousel) {
     showSlide(0);
     carousel.querySelectorAll('[data-carousel-controls]').forEach((control) => { control.hidden = false; });
 }
+
+const narration = document.querySelector('[data-narration]');
+if (narration) {
+    const audio = narration.querySelector('audio');
+    const toggle = narration.querySelector('[data-narration-toggle]');
+    const label = narration.querySelector('[data-narration-label]');
+    const stop = narration.querySelector('[data-narration-stop]');
+    const status = narration.querySelector('[data-narration-status]');
+    const update = () => {
+        toggle.setAttribute('aria-pressed', String(!audio.paused && !audio.ended));
+        label.textContent = audio.paused || audio.ended ? toggle.dataset.playLabel : toggle.dataset.pauseLabel;
+    };
+    toggle.hidden = false;
+    stop.hidden = false;
+    toggle.addEventListener('click', async () => {
+        if (!audio.paused) {
+            audio.pause();
+            return;
+        }
+        status.textContent = '';
+        try {
+            await audio.play();
+        } catch (error) {
+            if (error.name !== 'AbortError') status.textContent = status.dataset.error;
+            update();
+        }
+    });
+    stop.addEventListener('click', () => {
+        audio.pause();
+        audio.currentTime = 0;
+        update();
+    });
+    ['play', 'pause', 'ended', 'emptied'].forEach((event) => audio.addEventListener(event, update));
+    audio.addEventListener('play', () => {
+        document.querySelectorAll('video').forEach((video) => video.pause());
+    });
+    document.querySelectorAll('video').forEach((video) => video.addEventListener('play', () => audio.pause()));
+    audio.addEventListener('error', () => {
+        status.textContent = status.dataset.error;
+        update();
+    });
+    window.addEventListener('pagehide', () => audio.pause());
+}
