@@ -1,11 +1,11 @@
 # Website languages
 
 The existing Laravel JSON translator serves German (default), English, Russian,
-Spanish, Dutch and a readable Cologne Kölsch edition. The language selector is above
+Spanish, Dutch, Polish and a readable Cologne Kölsch edition. The language selector is above
 the header and remains available outside the mobile menu. It uses a native GET
 form and a submit button; JavaScript additionally submits a changed selection.
 
-The allowlisted `lang` query parameter selects `de`, `en`, `ru`, `es`, `nl` or `ksh`.
+The allowlisted `lang` query parameter selects `de`, `en`, `ru`, `es`, `nl`, `pl` or `ksh`.
 Unsupported and array values fall back to German. `Content-Language` and the
 HTML language attribute match the selected edition. Internal page links preserve
 the parameter before URL fragments. Search and archive filters survive a language
@@ -27,6 +27,7 @@ descriptions. This convention applies to every current and future edition:
 - Russian: `ты`/`твой` and singular imperatives, never formal `вы`/`ваш`.
 - Spanish: `tú`/`tu` and matching singular verb forms, never `usted`.
 - Dutch: `je`/`jij`/`jouw`, never formal `u`/`uw`.
+- Polish: `ty`/`twój` and singular imperatives, never formal `Pan`/`Pani`/`Państwo`.
 - Kölsch: the informal singular forms appropriate to the dialect.
 
 Neutral interface labels and third-person references remain grammatically
@@ -44,7 +45,7 @@ search feedback, event notices and SEO descriptions. Preserve this address
 when adding or revising translations; do not switch to formal `вы`/`ваш`.
 
 When changing public copy or the reviewed event snapshot, update the corresponding
-strings in all five translated JSON files and review names, times, quantities,
+strings in all six translated JSON files and review names, times, quantities,
 placeholders and uncertainty. Existing content is translated at render time from
 these local files; new source text is not automatically sent to a provider.
 Run `php tests/verify.php`, compile views and inspect long translated labels at

@@ -4,7 +4,7 @@ use App\Support\Language;
 use Illuminate\Http\Request;
 
 $baseTranslations = json_decode(file_get_contents(lang_path('en.json')), true, flags: JSON_THROW_ON_ERROR);
-foreach (['en', 'ru', 'es', 'nl', 'ksh'] as $locale) {
+foreach (['en', 'ru', 'es', 'nl', 'pl', 'ksh'] as $locale) {
     $translations = json_decode(file_get_contents(lang_path($locale.'.json')), true, flags: JSON_THROW_ON_ERROR);
     $localeKeys = array_keys($translations);
     $baseKeys = array_keys($baseTranslations);
@@ -49,3 +49,11 @@ $response = $kernel->handle(Request::create('/programm/1?lang=nl'));
 verify(str_contains($response->getContent(), 'vr., 11 december 2026') && str_contains($response->getContent(), '23:00 uur'), 'Dutch event dates and time labels must be localized without changing the event time.');
 $response = $kernel->handle(Request::create('/programm?lang=nl&suche=no-matching-event'));
 verify(str_contains($response->getContent(), 'Probeer een andere zoekterm of kom later terug.'), 'Dutch empty search must render its translated guidance.');
+
+$response = $kernel->handle(Request::create('/mieten?lang=pl'));
+verify(str_contains($response->getContent(), 'Opowiedz nam, co planujesz.'), 'Polish pages must render informal singular visitor copy instead of source-language fallback.');
+verify(str_contains($response->getContent(), 'property="og:locale" content="pl_PL"'), 'Polish sharing metadata must use the Polish locale.');
+$response = $kernel->handle(Request::create('/programm/1?lang=pl'));
+verify(str_contains($response->getContent(), '11 grudnia 2026') && str_contains($response->getContent(), 'Godzina: 23:00'), 'Polish event dates and time labels must be localized without changing the event time.');
+$response = $kernel->handle(Request::create('/programm?lang=pl&suche=no-matching-event'));
+verify(str_contains($response->getContent(), 'Spróbuj innego hasła wyszukiwania lub wróć później.'), 'Polish empty search must render its translated guidance.');

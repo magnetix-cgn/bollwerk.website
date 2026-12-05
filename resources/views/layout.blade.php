@@ -19,8 +19,8 @@
     <meta property="og:url" content="{{ $seo['canonical'] }}">
     <meta property="og:image" content="{{ $seo['image'] }}">
     <meta property="og:image:alt" content="{{ $seo['imageAlt'] }}">
-    <meta property="og:locale" content="{{ ['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'nl' => 'nl_NL', 'ksh' => 'de_DE'][app()->getLocale()] }}">
-    @foreach(array_diff(['de_DE', 'en_GB', 'ru_RU', 'es_ES', 'nl_NL'], [['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'nl' => 'nl_NL', 'ksh' => 'de_DE'][app()->getLocale()]]) as $socialLocale)<meta property="og:locale:alternate" content="{{ $socialLocale }}">
+    <meta property="og:locale" content="{{ ['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'nl' => 'nl_NL', 'pl' => 'pl_PL', 'ksh' => 'de_DE'][app()->getLocale()] }}">
+    @foreach(array_diff(['de_DE', 'en_GB', 'ru_RU', 'es_ES', 'nl_NL', 'pl_PL'], [['de' => 'de_DE', 'en' => 'en_GB', 'ru' => 'ru_RU', 'es' => 'es_ES', 'nl' => 'nl_NL', 'pl' => 'pl_PL', 'ksh' => 'de_DE'][app()->getLocale()]]) as $socialLocale)<meta property="og:locale:alternate" content="{{ $socialLocale }}">
     @endforeach
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ $seo['title'] }}">
