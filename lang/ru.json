@@ -308,5 +308,10 @@
   "Datenschutzhinweise der Bollwerk-Webseitenvorschau. Die rechtliche Prüfung der Angaben steht noch aus.": "Информация о конфиденциальности предварительной версии сайта Bollwerk. Юридическая проверка сведений ещё не завершена.",
   ":title am :date im Bollwerk Köln. :category.": ":title — :date в Bollwerk Köln. :category.",
   "Line-up: :artists": "Лайнап: :artists",
-  "Bestätigtes Line-up": "Подтверждённый лайнап"
+  "Bestätigtes Line-up": "Подтверждённый лайнап",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "Не удалось загрузить запись. Попробуй ещё раз.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Голос Габи создан с помощью ИИ. Озвучивается содержание страницы без текущего расписания отправлений.",
+  "Seite vorlesen": "Слушать страницу",
+  "Vorlesen pausieren": "Приостановить чтение",
+  "Vorlesen stoppen": "Остановить чтение"
 }

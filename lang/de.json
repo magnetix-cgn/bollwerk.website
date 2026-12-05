@@ -1,3 +1,8 @@
 {
-  "Uhrzeit: :time": ":time Uhr"
+  "Uhrzeit: :time": ":time Uhr",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.",
+  "Seite vorlesen": "Seite vorlesen",
+  "Vorlesen pausieren": "Vorlesen pausieren",
+  "Vorlesen stoppen": "Vorlesen stoppen"
 }

@@ -308,5 +308,10 @@
   "Datenschutzhinweise der Bollwerk-Webseitenvorschau. Die rechtliche Prüfung der Angaben steht noch aus.": "Privacy-informatie van de voorlopige Bollwerk-website. De juridische controle van de gegevens moet nog plaatsvinden.",
   ":title am :date im Bollwerk Köln. :category.": ":title op :date in het Bollwerk Köln. :category.",
   "Line-up: :artists": "Line-up: :artists",
-  "Bestätigtes Line-up": "Bevestigde line-up"
+  "Bestätigtes Line-up": "Bevestigde line-up",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "De opname kon niet worden geladen. Probeer het opnieuw.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Met AI gegenereerde stem van Gaby. De pagina wordt voorgelezen; actuele vertrektijden zijn niet inbegrepen.",
+  "Seite vorlesen": "Deze pagina beluisteren",
+  "Vorlesen pausieren": "Voorlezen pauzeren",
+  "Vorlesen stoppen": "Voorlezen stoppen"
 }
