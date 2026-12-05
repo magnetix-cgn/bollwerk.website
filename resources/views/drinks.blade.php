@@ -4,6 +4,7 @@
     <p class="eyebrow">{{ __('BOLLWERK KÖLN · BAR') }}</p>
     <h1>{{ __('GETRÄNKE &') }}<br><span>{{ __('PREISE.') }}</span></h1>
     <p>{{ __('Von Wasser und Kölsch bis zu Longdrinks, Flaschen und Buckets.') }}</p>
+    <p class="drinks-note">{{ __('Dies ist unsere Standardpreisliste. Abweichungen und Specials sind möglich. Es gilt die im Club ausgehängte oder ausliegende Preisliste.') }}</p>
     <nav class="actions" aria-label="{{ __('Getränkekategorien') }}">
         @foreach(config('drinks.sections') as $section)
         <a class="button outline" href="#{{ $section['id'] }}">{{ __($section['title']) }}</a>
