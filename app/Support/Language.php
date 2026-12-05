@@ -4,7 +4,7 @@ namespace App\Support;
 
 class Language
 {
-    public const OPTIONS = ['de' => 'Deutsch', 'en' => 'English', 'ru' => 'Русский', 'es' => 'Español', 'ksh' => 'Kölsch'];
+    public const OPTIONS = ['de' => 'Deutsch', 'en' => 'English', 'ru' => 'Русский', 'es' => 'Español', 'nl' => 'Nederlands', 'ksh' => 'Kölsch'];
 
     public static function url(string $path): string
     {

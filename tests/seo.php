@@ -24,7 +24,7 @@ foreach (array_keys(Language::OPTIONS) as $locale) {
         [$xpath, $schema, $json] = seoDocument($response->getContent());
         $canonical = Seo::url($path, $locale);
         verify($xpath->query('//link[@rel="canonical"]')->length === 1 && $xpath->evaluate('string(//link[@rel="canonical"]/@href)') === $canonical, 'Canonical must belong to this exact edition: '.$path.' '.$locale);
-        verify($xpath->query('//link[@rel="alternate"]')->length === 6, 'All five editions and x-default must be linked.');
+        verify($xpath->query('//link[@rel="alternate"]')->length === count(Language::OPTIONS) + 1, 'All editions and x-default must be linked.');
         foreach (array_keys(Language::OPTIONS) as $alternate) {
             verify($xpath->evaluate('string(//link[@hreflang="'.$alternate.'"]/@href)') === Seo::url($path, $alternate), 'Language alternates must be reciprocal and equivalent.');
         }
@@ -82,9 +82,9 @@ $xpath->registerNamespace('x', 'http://www.w3.org/1999/xhtml');
 $locations = [];
 foreach ($xpath->query('//s:url') as $node) {
     $locations[] = $xpath->evaluate('string(s:loc)', $node);
-    verify($xpath->query('x:link', $node)->length === 6, 'Every sitemap edition needs all equivalent language links.');
+    verify($xpath->query('x:link', $node)->length === count(Language::OPTIONS) + 1, 'Every sitemap edition needs all equivalent language links.');
 }
-verify(count($locations) === 70 && count(array_unique($locations)) === 70, 'Sitemap must contain 14 reviewed pages in five editions without duplicates.');
+verify(count($locations) === 14 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 14 reviewed pages in every edition without duplicates.');
 verify(!str_contains(implode(' ', $locations), '232') && !str_contains(implode(' ', $locations), 'impressum'), 'Duplicate events and pending legal pages must not enter the sitemap.');
 verify($kernel->handle(Request::create('/robots.txt'))->getContent() === "User-agent: *\nDisallow: /\n", 'Preview robots policy must remain unchanged until release.');
 try {

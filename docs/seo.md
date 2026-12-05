@@ -1,6 +1,6 @@
 # Multilingual SEO
 
-The existing German, English, Russian, Spanish and Kölsch editions use the
+The existing German, English, Russian, Spanish, Dutch and Kölsch editions use the
 same route paths with the existing `lang` query parameter. German canonical
 URLs omit the parameter. Each content page renders a specific localized title,
 description, self-canonical URL, reciprocal language alternates and a German
@@ -37,7 +37,7 @@ inline scripts. Existing map and timetable policies remain separate.
 ## Sitemap and launch gate
 
 `/sitemap.xml` contains all seven content routes and seven deduplicated event
-pages in all five editions (70 unique canonical URLs at this snapshot). Each
+pages in all six editions (84 unique canonical URLs at this snapshot). Each
 entry supplies the matching language alternates. Pending legal, utility, filter,
 search and error routes are excluded. There are no fabricated last-modified
 values or automatic search-engine submissions.

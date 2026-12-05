@@ -4,7 +4,7 @@ use App\Support\Language;
 use Illuminate\Http\Request;
 
 $baseTranslations = json_decode(file_get_contents(lang_path('en.json')), true, flags: JSON_THROW_ON_ERROR);
-foreach (['en', 'ru', 'es', 'ksh'] as $locale) {
+foreach (['en', 'ru', 'es', 'nl', 'ksh'] as $locale) {
     $translations = json_decode(file_get_contents(lang_path($locale.'.json')), true, flags: JSON_THROW_ON_ERROR);
     $localeKeys = array_keys($translations);
     $baseKeys = array_keys($baseTranslations);
@@ -41,3 +41,11 @@ foreach (['fr', 'zz', '<script>alert(1)</script>', ['ru']] as $invalid) {
 }
 $response = $kernel->handle(Request::create('/club'));
 verify($response->headers->get('Content-Language') === 'de', 'Locale must not leak between requests.');
+
+$response = $kernel->handle(Request::create('/mieten?lang=nl'));
+verify(str_contains($response->getContent(), 'Vertel ons wat je van plan bent.'), 'Dutch pages must render translated visitor copy instead of source-language fallback.');
+verify(str_contains($response->getContent(), 'property="og:locale" content="nl_NL"'), 'Dutch sharing metadata must use the Netherlands locale.');
+$response = $kernel->handle(Request::create('/programm/1?lang=nl'));
+verify(str_contains($response->getContent(), 'vr., 11 december 2026') && str_contains($response->getContent(), '23:00 uur'), 'Dutch event dates and time labels must be localized without changing the event time.');
+$response = $kernel->handle(Request::create('/programm?lang=nl&suche=no-matching-event'));
+verify(str_contains($response->getContent(), 'Probeer een andere zoekterm of kom later terug.'), 'Dutch empty search must render its translated guidance.');
