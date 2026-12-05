@@ -54,7 +54,7 @@ class ContactController
             return $this->form($request, [], [], __('Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.'), 409);
         }
         $result = $mailer->send($this->values($request), $reference);
-        Log::info('Contact form submission result.', ['reference' => $reference, 'accepted' => $result['ok'], 'message_id' => $result['message_id'] ?? null]);
+        Log::channel('contact')->info('Contact form submission result.', ['reference' => $reference, 'accepted' => $result['ok'], 'message_id' => $result['message_id'] ?? null]);
         if (! $result['ok']) {
             return $this->form($request, $this->values($request), [], __('Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.'), 503);
         }
