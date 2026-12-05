@@ -18,6 +18,11 @@ Europe/Berlin timezone; Kölsch uses the German calendar formatter. The external
 KVB display and linked fire-safety documents remain German and are identified
 as such. The pending legal pages remain pending in every edition.
 
+Russian visitor-facing copy consistently uses informal singular address
+(`ты`, `твой` and singular imperatives), including headings, interface labels,
+search feedback, event notices and SEO descriptions. Preserve this address
+when adding or revising translations; do not switch to formal `вы`/`ваш`.
+
 When changing public copy or the reviewed event snapshot, update the corresponding
 strings in all four translated JSON files and review names, times, quantities,
 placeholders and uncertainty. Existing content is translated at render time from
