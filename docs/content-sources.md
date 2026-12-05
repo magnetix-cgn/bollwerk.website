@@ -108,3 +108,12 @@ seconds and 7,589,421 bytes. No gain or normalization filter was applied. A
 content-addressed same-origin runtime file replaces the prior film in the club
 player. The original source remains unchanged. This media change is independent
 of the still-unapproved Google Maps resource domains.
+
+## Awareness and code of conduct
+
+The operator supplied the complete BOLLWERK CARE text on 5 December 2026 and
+explicitly requested publication under Awareness. The /awareness page retains
+that German wording in full, including all seven rules, the five support-policy
+sections and the closing statement. Other language editions localize navigation
+and metadata and explicitly identify the German source text; its container is
+marked lang="de". No operational contacts or reporting channels are invented.

@@ -27,7 +27,7 @@ verify($catalog->find('1')['start']->timezoneName === 'Europe/Berlin', 'Display 
 verify($catalog->find('232') === null, 'Duplicate PsyNight announcement must not become a second event.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
-foreach (['/', '/programm', '/club', '/technik', '/brandschutz', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
+foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
     ...array_map(fn ($event) => '/programm/'.$event['id'], $catalog->upcoming())] as $path) {
     $request = Request::create($path);
     $response = $kernel->handle($request);
@@ -137,4 +137,5 @@ verify($slides[1]['src'] === 'https://eventhacker.de/weihnachtskalender/media/4/
 require __DIR__.'/languages.php';
 require __DIR__.'/seo.php';
 require __DIR__.'/drinks.php';
+require __DIR__.'/awareness.php';
 echo $checks." verification checks passed.\n";
