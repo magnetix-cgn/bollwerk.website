@@ -8,6 +8,21 @@ use DOMXPath;
 
 class Narration
 {
+    public static function paths(): array
+    {
+        $paths = [];
+        foreach (app('router')->getRoutes() as $route) {
+            if (in_array('GET', $route->methods(), true) && $route->parameterNames() === []) {
+                $paths[] = '/'.ltrim($route->uri(), '/');
+            }
+        }
+        foreach ((new \App\Services\EventCatalog)->all() as $event) {
+            $paths[] = '/programm/'.$event['id'];
+        }
+        $paths[] = '/programm?ansicht=archiv';
+        return array_values(array_unique($paths));
+    }
+
     public static function text(string $html): string
     {
         $document = new DOMDocument;

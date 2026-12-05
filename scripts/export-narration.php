@@ -4,16 +4,18 @@ require __DIR__.'/../vendor/autoload.php';
 $app = require __DIR__.'/../bootstrap/app.php';
 $app->make(Illuminate\Contracts\Console\Kernel::class)->bootstrap();
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
-$catalog = new App\Services\EventCatalog;
-$paths = ['/', '/club', '/kontakt', '/mieten', '/brandschutz', '/technik', '/impressum', '/datenschutz', '/programm',
-    ...array_map(fn ($event) => '/programm/'.$event['id'], $catalog->upcoming())];
+$paths = App\Support\Narration::paths();
 $records = [];
 foreach (array_keys(App\Support\Language::OPTIONS) as $locale) {
     foreach ($paths as $path) {
-        $request = Illuminate\Http\Request::create('https://bollwerk.eventhacker.de'.$path.'?lang='.$locale);
+        $request = Illuminate\Http\Request::create('https://bollwerk.eventhacker.de'.$path, 'GET', ['lang' => $locale]);
         $response = $kernel->handle($request);
         if ($response->getStatusCode() !== 200) {
             throw new RuntimeException('Narration source failed: '.$path);
+        }
+        if (!str_contains($response->headers->get('Content-Type', ''), 'text/html') || !str_contains($response->getContent(), '<main id="content">')) {
+            $kernel->terminate($request, $response);
+            continue;
         }
         $text = App\Support\Narration::text($response->getContent());
         if ($text === '') {

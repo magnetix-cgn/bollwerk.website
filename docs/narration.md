@@ -11,6 +11,12 @@ route path. Empty entries deliberately produce no player. A record requires
 `src`, `sha256` and `source_sha256`. Its address must be
 `/assets/audio/<sha256>.mp3`. The corresponding public release file must exist.
 Source/reference recordings and private delivery receipts never belong in Git.
+Coverage includes every regular HTML page, the drinks menu, legal pages, every
+current or archived event detail and a separate programme archive recording.
+The export discovers static GET routes from Laravel and event IDs from the
+complete reviewed catalog, so coverage does not depend on a hand-maintained
+page list. Embedded maps/departure monitors and machine endpoints have no
+main page content and are excluded from prerecorded speech.
 
 Export the current texts from the application root:
 
@@ -24,8 +30,9 @@ The extractor keeps headings, paragraphs, lists, technical inventory, addresses
 and reviewed event dates. It omits navigation, forms, carousel/video controls,
 raw destination URLs, hidden decoration, the player itself and live embedded
 departures/maps. Narration does not establish a current departure prediction or
-an updated event snapshot. Search/archive responses never reuse an unfiltered
-programme recording. Changing the extracted page content invalidates its audio;
+an updated event snapshot. Search responses never reuse an unfiltered programme
+recording. The archive uses its own `?ansicht=archiv` entry.
+Changing the extracted page content invalidates its audio;
 the player disappears until a matching recording is released.
 
 The requested German voice is the existing local Gaby reference-based synthesis.
