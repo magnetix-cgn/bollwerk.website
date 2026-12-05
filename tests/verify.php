@@ -136,4 +136,5 @@ verify($slides[1]['src'] === 'https://eventhacker.de/weihnachtskalender/media/4/
 
 require __DIR__.'/languages.php';
 require __DIR__.'/seo.php';
+require __DIR__.'/drinks.php';
 echo $checks." verification checks passed.\n";

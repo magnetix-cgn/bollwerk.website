@@ -8,6 +8,7 @@ use Illuminate\Support\Str;
 class Seo
 {
     private const PAGES = [
+        'drinks' => ['Getränke & Preise | Bollwerk Köln', 'Die Getränkekarte im Bollwerk Köln: Softdrinks, Bier, Wein, Shots, Longdrinks sowie Flaschen und Buckets mit Mengen und Preisen.'],
         'home' => ['Bollwerk Köln | Programm, Partys & Line-ups', 'Entdecke das Programm im Bollwerk Köln: Partys, Clubnächte, bestätigte Line-ups, Veranstaltungsmotive und Anfahrt zum Hohenzollernring.'],
         'events' => ['Programm & Line-ups | Bollwerk Köln', 'Die nächsten Veranstaltungen im Bollwerk Köln: Termine, Musikrichtungen, bestätigte Künstler und Veranstaltungsinfos am Hohenzollernring.'],
         'club' => ['Der Club am Hohenzollernring | Bollwerk Köln', 'Lerne das Bollwerk Köln kennen: Clubkultur, Musik, Fotos und Videos aus dem Club am Hohenzollernring, nahe dem Friesenplatz.'],

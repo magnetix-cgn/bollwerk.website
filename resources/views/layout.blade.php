@@ -48,7 +48,7 @@
     <a class="brand" href="{{ \App\Support\Language::url('/') }}" aria-label="{{ __('Bollwerk Köln – Startseite') }}">@include('components.brand-logo', ['priority' => true])</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>{{ __('Menü') }} <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="{{ __('Hauptnavigation') }}">
-        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
+        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'drinks' => ['Getränke', '/getraenke'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
         <a href="{{ \App\Support\Language::url($href) }}" @if(request()->routeIs($name, $name === 'events' ? 'event' : $name)) aria-current="page" @endif>{{ __($label) }}</a>
         @endforeach
     </nav>
