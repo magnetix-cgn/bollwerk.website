@@ -57,3 +57,5 @@ $response = $kernel->handle(Request::create('/programm/1?lang=pl'));
 verify(str_contains($response->getContent(), '11 grudnia 2026') && str_contains($response->getContent(), 'Godzina: 23:00'), 'Polish event dates and time labels must be localized without changing the event time.');
 $response = $kernel->handle(Request::create('/programm?lang=pl&suche=no-matching-event'));
 verify(str_contains($response->getContent(), 'Spróbuj innego hasła wyszukiwania lub wróć później.'), 'Polish empty search must render its translated guidance.');
+$response = $kernel->handle(Request::create('/getraenke?lang=pl'));
+verify(str_contains($response->getContent(), 'Skomponuj swój drink') && str_contains($response->getContent(), 'Dodatkowy shot w drinku: +3,00 €.'), 'The current Polish drinks menu must render informal copy and the unchanged source surcharge.');

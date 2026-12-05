@@ -36,8 +36,8 @@ inline scripts. Existing map and timetable policies remain separate.
 
 ## Sitemap and launch gate
 
-`/sitemap.xml` contains all seven content routes and seven deduplicated event
-pages in all seven editions (98 unique canonical URLs at this snapshot). Each
+`/sitemap.xml` contains all eight content routes and seven deduplicated event
+pages in all seven editions (105 unique canonical URLs at this snapshot). Each
 entry supplies the matching language alternates. Pending legal, utility, filter,
 search and error routes are excluded. There are no fabricated last-modified
 values or automatic search-engine submissions.

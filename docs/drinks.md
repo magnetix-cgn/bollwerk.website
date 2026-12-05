@@ -3,7 +3,7 @@
 Price basis confirmed and publication approved by the operator on 5 December
 2026 for correction/review on the existing website preview.
 
-The `/getraenke` page reuses the site's six language editions. Its 63 menu
+The `/getraenke` page reuses the site's seven language editions. Its 63 menu
 positions are stored once in `config/drinks.php`, with prices in integer cents.
 Categories, descriptions, generic drink names and metadata use the existing
 JSON translation dictionaries. Brand names remain recognizable. The page
