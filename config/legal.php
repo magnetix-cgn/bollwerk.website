@@ -6,6 +6,17 @@ return [
     // Keep the draft out of a production release until the source gate is met.
     'approved' => false,
     'approval_reference' => null,
+    // Operator approval is limited to this reviewed draft on the preview host.
+    'preview_approval' => [
+        'host' => 'bollwerk.eventhacker.de',
+        'version' => '1.2',
+        'reference' => 'Operator reviewed plans and requested preview publication on 2026-12-05',
+        'reviewed_commit' => '3ae733071e049b8e85cc700c09658d0d1cedfc34',
+        'documents_sha256' => [
+            'terms' => '80ff891980dceeca8892928c47d57428b2bd838f33219874041a531e1facc1f3',
+            'privacy' => 'd2a3f7118adefa64a42154d521fd567371654c64e062e0d259ccc732dd610f75',
+        ],
+    ],
     // Editorial completion does not attest business facts or legal approval.
     'verified' => [
         'club_company' => false,

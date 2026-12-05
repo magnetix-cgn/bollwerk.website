@@ -1,6 +1,6 @@
 # Legal publishing readiness
 
-Editorial draft v1.2, 5 December 2026. No legal sign-off or website deployment.
+Editorial draft v1.2, 5 December 2026. Operator-reviewed preview publication authorized; final legal sign-off remains separate.
 Source task: https://github.com/magnetix-cgn/bollwerk.website/issues/3
 Global Flight ID: `34977ef3-22cd-4c0c-93a8-4ef3f6197ed8`.
 Review: https://github.com/magnetix-cgn/bollwerk.website/pull/27
@@ -84,7 +84,7 @@ contact details. If one is appointed, its required contact details must be
 included. Similarly, hosting, ticket/payment recipients, exact data retention,
 actual media channels and controller allocation still require factual review.
 
-`php scripts/check-legal-release.php` deliberately exits 1 while any confirmation,
+`php scripts/check-legal-release.php` (final mode) deliberately exits 1 while any confirmation,
 recorded legal sign-off, required contact, complete numbered document or approved
 revision is missing. The existing deployment entry point runs this gate before
 any remote mutation. Ordinary tests or editorial completion cannot clear it.
@@ -101,3 +101,25 @@ dispatch ID or worker ACK is claimed. No dispatch-based NORDO deadline has start
 The local source conversation, raw browser evidence and runtime files stay out
 of Git. Current-main awareness, translations, city naming and price notices are
 preserved in the review branch.
+
+
+## Operator-reviewed preview release
+
+On 5 December 2026 the operator stated that the plans had been checked and
+instructed publication on the preview site. This authorizes the reviewed draft
+v1.2 from commit 3ae733071e049b8e85cc700c09658d0d1cedfc34 exclusively on
+https://bollwerk.eventhacker.de/. It does not attest unconfirmed operating facts
+or grant final legal approval. The document source files remain unchanged.
+
+The release workflow now has an explicit `--legal-preview` mode. It requires a
+recorded operator reference, the exact version, the exact preview hostname,
+nonindexable preview configuration and matching SHA-256 values for both reviewed
+documents. The default final gate still rejects the missing factual confirmations,
+contacts and final sign-off. The deployed pages visibly identify the preview draft
+and outstanding final confirmation. No alternative host or official-domain cutover
+is permitted. Changed document bytes require a new recorded preview review.
+
+Local validation covers valid preview acceptance and rejection of an alternative
+hostname, changed document bytes, indexable configuration and missing operator
+reference. The final gate remains a tested nonzero refusal. The exact deployed
+release, browser and HTTPS evidence are recorded in the source issue and Loadsheet.

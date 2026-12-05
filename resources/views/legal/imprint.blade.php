@@ -6,7 +6,7 @@
     <h2>Clubbetreiber</h2>
     <address>{{ config('legal.club.name') }}<br>{{ config('legal.club.street') }}<br>{{ config('legal.club.city') }}<br>Deutschland</address>
     <p>Geschäftsführerin laut Quellentwurf: {{ config('legal.club.director') }}<br>Handelsregister laut Quellentwurf: {{ config('legal.club.register') }}.</p>
-    <p>Geschäftsführung, Registerangaben und rechtliche Kontaktadresse sind vor Veröffentlichung zu bestätigen. Eine bestätigte Kontakt-E-Mail-Adresse des Clubbetreibers liegt noch nicht vor.</p>
+    <p>Geschäftsführung, Registerangaben und rechtliche Kontaktadresse sind für die endgültige Fassung zu bestätigen. Eine bestätigte Kontakt-E-Mail-Adresse des Clubbetreibers liegt noch nicht vor.</p>
     <h2>Webseitenbetrieb und Veranstaltungsdaten</h2>
     <address>{{ config('legal.website.name') }}<br>{{ config('legal.website.street') }}<br>{{ config('legal.website.city') }}<br>Deutschland</address>
     <p>Geschäftsführer: {{ config('legal.website.director') }}<br>Handelsregister: {{ config('legal.website.register') }}<br>Umsatzsteuer-Identifikationsnummer: {{ config('legal.website.vat_id') }}</p>

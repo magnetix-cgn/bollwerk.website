@@ -110,3 +110,24 @@ releases can omit the variable while the correct public file remains present.
 Do not commit MP4s, copy originals into the public tree or overwrite mismatches.
 For local browser tests, copy the verified derivative to its configured public
 path after checking its SHA-256. No additional PHP dependency is required.
+
+
+## Reviewed legal draft preview
+
+For the operator-reviewed v1.2 legal preview, use the same exact-release workflow:
+
+```sh
+XVX_ROOT=/home/magnetix/projects/xvx \
+XVX_GITLEAKS_BIN=/tmp/xvx408_gitleaks/gitleaks \
+bash scripts/deploy-app.sh EXACT_RELEASE_SHA --legal-preview
+```
+
+This explicit mode validates the recorded operator approval, reviewed document
+hashes, exact preview hostname and nonindexable configuration. It does not mark
+business facts verified or provide final legal sign-off. Without the flag, the
+strict final legal gate remains required. The server lock, clean worktree,
+fast-forward history, exact remote SHA, pinned secret/configuration guard,
+application checks and cache verification remain unchanged. Preserve all runtime
+media and unrelated applications. Verify the three complete legal pages over
+normal HTTPS and in the browser after release; do not claim official-domain
+publication or final legal acceptance from this preview authorization.

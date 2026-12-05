@@ -2,13 +2,17 @@
 set -euo pipefail
 
 # Execute the remote section as root through the existing authorized SSH route.
-[[ $# == 1 && "$1" =~ ^[a-f0-9]{40}$ ]] || { echo 'Usage: deploy-app.sh EXACT_RELEASE_SHA' >&2; exit 64; }
+[[ ( $# == 1 || ( $# == 2 && "${2:-}" == --legal-preview ) ) && "${1:-}" =~ ^[a-f0-9]{40}$ ]] || { echo 'Usage: deploy-app.sh EXACT_RELEASE_SHA [--legal-preview]' >&2; exit 64; }
 release=$1
 repo_root=$(git -C "$(dirname "${BASH_SOURCE[0]}")" rev-parse --show-toplevel)
 cd "$repo_root"
 [[ -z "$(git status --porcelain)" ]] || { echo 'Use a clean release checkout.' >&2; exit 1; }
 [[ "$(git rev-parse HEAD)" == "$release" ]] || { echo 'Checkout must match the release.' >&2; exit 1; }
-php scripts/check-legal-release.php
+if [[ "${2:-}" == --legal-preview ]]; then
+    php scripts/check-legal-release.php --preview bollwerk.eventhacker.de
+else
+    php scripts/check-legal-release.php
+fi
 [[ "$(git remote get-url origin)" == https://github.com/magnetix-cgn/bollwerk.website.git ]] || exit 1
 [[ "$(git ls-remote origin refs/heads/main | cut -f1)" == "$release" ]] || { echo 'Release must be the pushed main tip.' >&2; exit 1; }
 
