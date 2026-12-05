@@ -16,7 +16,7 @@ Http::fake(['*' => Http::response(['project' => 'bollwerk', 'revision' => 1,
     'values' => ['test.heading' => ['de' => 'Studio Köln', 'ru' => 'Студия Кёльн']],
 ])]);
 $middleware = new StudioTranslations;
-foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bollwerk Köln'] as $locale => $expected) {
+foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bollwerk Köln', 'pl' => 'Bollwerk Köln'] as $locale => $expected) {
     app()->setLocale($locale);
     $middleware->handle(Request::create('/'), function () use ($expected) {
         if (__('Bollwerk Köln') !== $expected) {
@@ -25,6 +25,13 @@ foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bo
         return response('ok');
     });
 }
+app()->setLocale('pl');
+$middleware->handle(Request::create('/'), function () {
+    if (__('Erzähl uns, was du vorhast.') !== 'Opowiedz nam, co planujesz.') {
+        throw new RuntimeException('Reviewed Polish fallback copy lost without a Studio override.');
+    }
+    return response('ok');
+});
 Http::assertSentCount(1);
 Cache::store('array')->forget('studio-translations.bollwerk.v1');
 Http::fake(['*' => Http::response('unavailable', 503)]);
