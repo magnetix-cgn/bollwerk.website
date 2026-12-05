@@ -49,3 +49,25 @@ placeholders and uncertainty. Existing content is translated at render time from
 these local files; new source text is not automatically sent to a provider.
 Run `php tests/verify.php`, compile views and inspect long translated labels at
 mobile and desktop widths before the normal guarded release.
+
+## Studio editing
+
+The protected editor at https://studio.eventhacker.de/translations/?project=bollwerk
+supports the published catalog in two selectable columns. It stores overrides
+separately from these committed JSON files and preserves the other languages
+when one language is edited. Source identifiers remain stable. The existing
+local JSON translations remain the fallback.
+
+The website reads its project-specific Studio snapshot through bounded loopback
+requests and a ten-second file cache. A failed read retains the last successful
+snapshot for up to thirty days, then falls back to local source. Runtime values
+feed the existing Laravel JSON translator and placeholder replacement. HTML
+remains escaped by the existing templates and structured-data serialization.
+No database, account grant or shared writable directory was added.
+
+The editor's OpenAI button produces drafts for the selected visible blocks;
+only saving publishes them. Review meaning, names, times and placeholders before
+saving. CLI release checks continue to test committed copy independently of
+editor changes; `php tests/studio-translations.php` separately checks runtime
+locale isolation, caching and outage fallback. Production public-browser checks
+remain necessary after the existing guarded deployment workflow.
