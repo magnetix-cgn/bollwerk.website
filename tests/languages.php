@@ -20,7 +20,7 @@ foreach (['en', 'ru', 'es', 'nl', 'pl', 'ksh'] as $locale) {
     }
 }
 foreach (array_keys(Language::OPTIONS) as $locale) {
-    foreach (['/', '/programm', '/programm/1', '/club', '/mieten', '/kontakt', '/technik', '/brandschutz', '/impressum', '/datenschutz', '/anfahrt/karte', '/fahrplan/friesenplatz'] as $path) {
+    foreach (['/', '/programm', '/programm/1', '/club', '/getraenke', '/mieten', '/kontakt', '/technik', '/brandschutz', '/impressum', '/datenschutz', '/anfahrt/karte', '/fahrplan/friesenplatz'] as $path) {
         $response = $kernel->handle(Request::create($path.'?lang='.$locale));
         verify($response->getStatusCode() === 200 && $response->headers->get('Content-Language') === $locale, 'Localized page must render in its requested language: '.$path.' '.$locale);
         verify(str_contains($response->getContent(), '<html lang="'.$locale.'">'), 'Document language must match translated copy: '.$path.' '.$locale);

@@ -76,6 +76,10 @@ Apache, modify DNS or touch another application.
    divergent or concurrently updated checkouts. Record previous and target
    SHAs and every deployment result. Install locked dependencies and cache
    configuration, routes and views. Fail closed on any error.
+   Clear the old route cache before verification so new routes are tested.
+   Require the explicit verification-success result as well as a successful
+   process exit: the framework exception handler can render a failed standalone
+   check while returning exit status zero.
 7. Use the existing hosting_hetzner Let's Encrypt workflow for the dedicated
    hostname and exact `public/` root after authoritative DNS and access policy
    are verified. Preserve unrelated vhosts and certificate configuration.
