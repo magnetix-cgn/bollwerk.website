@@ -47,7 +47,7 @@ class Seo
         $image = '/assets/bollwerk-video-poster.webp';
         $imageAlt = __('Bollwerk Köln · Club & Kultur');
         if ($event) {
-            $title = $event['title'].' | '.$event['start']->format('d.m.Y').' | Bollwerk Köln';
+            $title = $event['title'].' | '.$event['start']->format('d.m.Y').' | '.__('Bollwerk Köln');
             $description = __(':title am :date im Bollwerk Köln. :category.', ['title' => $event['title'], 'date' => $event['date'], 'category' => $event['category']]);
             if (!empty($event['lineup'])) {
                 $description .= ' '.__('Line-up: :artists', ['artists' => implode(', ', $event['lineup'])]);
@@ -61,9 +61,9 @@ class Seo
             $alternates[$locale] = self::url($path, $locale);
         }
         $venue = [
-            '@type' => 'NightClub', '@id' => config('seo.base_url').'/#venue', 'name' => 'Bollwerk Köln',
+            '@type' => 'NightClub', '@id' => config('seo.base_url').'/#venue', 'name' => __('Bollwerk Köln'),
             'url' => self::url('/club'), 'image' => config('seo.base_url').'/assets/bollwerk-video-poster.webp',
-            'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Hohenzollernring 89–93', 'postalCode' => '50672', 'addressLocality' => 'Köln', 'addressCountry' => 'DE'],
+            'address' => ['@type' => 'PostalAddress', 'streetAddress' => 'Hohenzollernring 89–93', 'postalCode' => '50672', 'addressLocality' => __('Köln'), 'addressCountry' => 'DE'],
             'geo' => ['@type' => 'GeoCoordinates', 'latitude' => 50.9420093, 'longitude' => 6.9400245],
         ];
         $page = ['@type' => $request->routeIs('home', 'events') ? 'CollectionPage' : 'WebPage', '@id' => $canonical.'#webpage', 'url' => $canonical,
@@ -83,7 +83,7 @@ class Seo
             $graph[] = $list;
         }
         if (!$request->routeIs('home')) {
-            $crumbs = [['@type' => 'ListItem', 'position' => 1, 'name' => 'Bollwerk Köln', 'item' => self::url('/')]];
+            $crumbs = [['@type' => 'ListItem', 'position' => 1, 'name' => __('Bollwerk Köln'), 'item' => self::url('/')]];
             if ($event) {
                 $crumbs[] = ['@type' => 'ListItem', 'position' => 2, 'name' => __('Programm'), 'item' => self::url('/programm')];
             }

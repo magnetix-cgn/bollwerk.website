@@ -24,6 +24,10 @@ foreach (array_keys(Language::OPTIONS) as $locale) {
         $response = $kernel->handle(Request::create($path.'?lang='.$locale));
         verify($response->getStatusCode() === 200 && $response->headers->get('Content-Language') === $locale, 'Localized page must render in its requested language: '.$path.' '.$locale);
         verify(str_contains($response->getContent(), '<html lang="'.$locale.'">'), 'Document language must match translated copy: '.$path.' '.$locale);
+        if ($locale === 'nl' && $path !== '/fahrplan/friesenplatz') {
+            verify(!str_contains($response->getContent(), 'Köln') && !str_contains($response->getContent(), 'KÖLN'), 'Dutch city copy, accessible labels and metadata must use Keulen: '.$path);
+            verify(str_contains($response->getContent(), 'Keulen') || str_contains($response->getContent(), 'KEULEN'), 'Dutch pages must retain the localized venue city: '.$path);
+        }
     }
     $response = $kernel->handle(Request::create('/programm?lang='.$locale));
     $expectedLink = '/programm/1'.($locale === 'de' ? '' : '?lang='.$locale);
@@ -41,6 +45,11 @@ foreach (['fr', 'zz', '<script>alert(1)</script>', ['ru']] as $invalid) {
 }
 $response = $kernel->handle(Request::create('/club'));
 verify($response->headers->get('Content-Language') === 'de', 'Locale must not leak between requests.');
+verify(str_contains($response->getContent(), '50672 Köln'), 'Dutch city localization must preserve the German address.');
+$response = $kernel->handle(Request::create('/kontakt?lang=nl'));
+verify(str_contains($response->getContent(), '50672 Keulen') && str_contains($response->getContent(), '"addressLocality":"Keulen"'), 'Dutch contact copy and structured address must agree on Keulen.');
+$response = $kernel->handle(Request::create('/anfahrt/karte?lang=nl'));
+verify(str_contains($response->getContent(), 'data-club-label="Bollwerk Keulen"'), 'The interactive map must receive its translated venue label.');
 
 $response = $kernel->handle(Request::create('/mieten?lang=nl'));
 verify(str_contains($response->getContent(), 'Vertel ons wat je van plan bent.'), 'Dutch pages must render translated visitor copy instead of source-language fallback.');
