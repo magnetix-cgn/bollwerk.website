@@ -106,7 +106,11 @@ chown root:www-data .env
 chmod 0440 .env
 chmod 0700 .git
 runuser -u www-data -- php artisan config:clear
-runuser -u www-data -- php tests/verify.php
+runuser -u www-data -- php artisan route:clear
+verification=$(runuser -u www-data -- php tests/verify.php)
+printf '%s\n' "$verification"
+verification_pattern='^[0-9]+ verification checks passed\.$'
+[[ "$verification" =~ $verification_pattern ]] || { echo 'Application verification did not report success.' >&2; exit 1; }
 runuser -u www-data -- php artisan config:cache
 runuser -u www-data -- php artisan route:cache
 runuser -u www-data -- php artisan view:cache

@@ -18,6 +18,21 @@ Europe/Berlin timezone; Kölsch uses the German calendar formatter. The external
 KVB display and linked fire-safety documents remain German and are identified
 as such. The pending legal pages remain pending in every edition.
 
+All visitor-facing website copy uses informal singular address consistently,
+including headings, buttons, forms, search feedback, event notices and SEO
+descriptions. This convention applies to every current and future edition:
+
+- German: `du`/`dein`, never formal visitor address with `Sie`/`Ihr`.
+- English: direct, conversational `you`/`your`.
+- Russian: `ты`/`твой` and singular imperatives, never formal `вы`/`ваш`.
+- Spanish: `tú`/`tu` and matching singular verb forms, never `usted`.
+- Dutch: `je`/`jij`/`jouw`, never formal `u`/`uw`.
+- Kölsch: the informal singular forms appropriate to the dialect.
+
+Neutral interface labels and third-person references remain grammatically
+appropriate; do not mistake them for formal visitor address. Check the actual
+rendered edition as well as its translation file when reviewing the convention.
+
 Dutch copy uses informal singular `je`/`jouw` and Netherlands social metadata
 (`nl_NL`). Its dates remain in Europe/Berlin. The selector, navigation, search,
 event descriptions, technical inventory, legal placeholders and SEO copy are

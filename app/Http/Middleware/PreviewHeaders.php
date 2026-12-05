@@ -23,7 +23,7 @@ class PreviewHeaders
         if ($request->routeIs('arrival-map')) {
             $response->headers->set('Content-Security-Policy', "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; frame-ancestors 'self'; base-uri 'none'; form-action 'none'");
         }
-        if ($request->attributes->has('seo_json_hash') && $request->routeIs('home', 'events', 'event', 'club', 'hire', 'contact', 'technical-infrastructure', 'fire-safety', 'imprint', 'privacy')) {
+        if ($request->attributes->has('seo_json_hash') && $request->routeIs('home', 'events', 'event', 'club', 'drinks', 'hire', 'contact', 'technical-infrastructure', 'fire-safety', 'imprint', 'privacy')) {
             $policy = $response->headers->get('Content-Security-Policy');
             $response->headers->set('Content-Security-Policy', str_replace("script-src 'self'", "script-src 'self' 'sha256-".$request->attributes->get('seo_json_hash')."'", $policy));
         }
