@@ -139,4 +139,5 @@ require __DIR__.'/seo.php';
 require __DIR__.'/drinks.php';
 require __DIR__.'/legal.php';
 require __DIR__.'/awareness.php';
+require __DIR__.'/contact.php';
 echo $checks." verification checks passed.\n";

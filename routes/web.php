@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\PageController;
+use App\Http\Controllers\ContactController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [PageController::class, 'home'])->name('home');
@@ -14,7 +15,8 @@ Route::view('/brandschutz', 'fire-safety')->name('fire-safety');
 Route::view('/mieten', 'hire')->name('hire');
 Route::view('/anfahrt/karte', 'arrival-map')->name('arrival-map');
 Route::view('/fahrplan/friesenplatz', 'departures')->name('departures');
-Route::view('/kontakt', 'contact')->name('contact');
+Route::get('/kontakt', [ContactController::class, 'show'])->name('contact');
+Route::post('/kontakt', [ContactController::class, 'submit'])->name('contact.submit');
 Route::view('/impressum', 'legal.imprint')->name('imprint');
 Route::view('/agb', 'legal.terms')->name('terms');
 Route::view('/datenschutz', 'legal.privacy')->name('privacy');

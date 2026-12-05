@@ -1,5 +1,12 @@
 # Legal publishing readiness
 
+Contact-form observation update, 5 December 2026: the operator subsequently
+requested a working contact form and confirmed its two recipients. The feature
+and actual Localmail audit-copy behavior are documented in `docs/contact-form.md`
+and disclosed next to the form. Earlier observations below about the absence of
+a website contact form describe the previous inspected release. This addition
+preserves the approved legal document bytes and all independent final gates.
+
 Editorial draft v1.2, 5 December 2026. Operator-reviewed preview publication authorized; final legal sign-off remains separate.
 Source task: https://github.com/magnetix-cgn/bollwerk.website/issues/3
 Global Flight ID: `34977ef3-22cd-4c0c-93a8-4ef3f6197ed8`.

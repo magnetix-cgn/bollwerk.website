@@ -41,6 +41,7 @@ class Seo
     {
         $event = $request->routeIs('event') ? $event : null;
         $name = $request->route()?->getName();
+        $name = $name === 'contact.submit' ? 'contact' : $name;
         [$title, $description] = self::PAGES[$name] ?? self::PAGES['home'];
         $title = __($title);
         $description = __($description);
