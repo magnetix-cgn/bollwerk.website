@@ -16,6 +16,7 @@ class Seo
         'contact' => ['Kontakt & Anfahrt | Bollwerk Köln', 'So erreichst du das Bollwerk Köln am Hohenzollernring 89–93: Kontaktwege, aktuelle KVB-Abfahrten am Friesenplatz und Routenplanung.'],
         'technical-infrastructure' => ['Sound, Licht & Netzwerktechnik | Bollwerk Köln', 'Technische Ausstattung im Bollwerk Köln: verzeichnete Soundanlage, Lichttechnik und Netzwerkausstattung mit Modellen und Stückzahlen.'],
         'fire-safety' => ['Brandschutz: Artikel & Präsentation | Bollwerk Köln', 'Brandschutz im Club: verlinkter Fachartikel und Präsentation zur Brandschutzunterweisung. Unterlagen und Hinweise für das Bollwerk Köln.'],
+        'terms' => ['AGB – Entwurf zur Prüfung | Bollwerk Köln', 'Allgemeine Geschäftsbedingungen des Bollwerk Cologne. Die vollständige Fassung und die rechtliche Freigabe stehen noch aus.'],
         'imprint' => ['Impressum – Angaben in Prüfung | Bollwerk Köln', 'Impressum der Bollwerk-Webseitenvorschau. Die rechtlichen Betreiberangaben befinden sich noch in Prüfung.'],
         'privacy' => ['Datenschutz – Angaben in Prüfung | Bollwerk Köln', 'Datenschutzhinweise der Bollwerk-Webseitenvorschau. Die rechtliche Prüfung der Angaben steht noch aus.'],
     ];
@@ -29,7 +30,7 @@ class Seo
     public static function robots(Request $request): string
     {
         if (!config('seo.indexable') || !$request->routeIs(...array_merge(array_keys(self::PAGES), ['event']))
-            || $request->routeIs('imprint', 'privacy') || $request->query('suche') !== null || $request->query('ansicht') !== null) {
+            || $request->routeIs('imprint', 'privacy', 'terms') || $request->query('suche') !== null || $request->query('ansicht') !== null) {
             return 'noindex, nofollow, noarchive';
         }
         return 'index, follow, max-image-preview:large';

@@ -1,0 +1,1 @@
+<p class="notice" role="note">Entwurf zur Prüfung · Quellenfassung {{ $document['version'] ?? config('legal.version') }} · Stand: {{ $document['date'] ?? config('legal.date') }}. Die juristische Freigabe und die Bestätigung offener Angaben stehen aus. Diese Fassung ist nicht zur Veröffentlichung freigegeben.</p>

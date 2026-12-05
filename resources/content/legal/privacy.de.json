@@ -1,0 +1,133 @@
+{
+  "title": "Datenschutzerklärung",
+  "version": "1.1",
+  "date": "5. Dezember 2026",
+  "status": "draft",
+  "sections": [
+    {
+      "number": 1,
+      "title": "Verantwortlicher gemäß Art. 4 Nr. 7 DSGVO",
+      "body": "Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit dem Betrieb des Bollwerk Cologne ist:\n\n**:club_name**  \n:club_street  \n:club_city  \nDeutschland\n\nGeschäftsführerin: :club_director  \nHandelsregister: :club_register\n\nDatenschutzkontakt: :club_privacy_email"
+    },
+    {
+      "number": 2,
+      "title": "Technischer Betrieb der Webseite und Veranstaltungsdaten",
+      "body": "Der technische Betrieb, die Bereitstellung, Pflege und Aktualisierung dieser Webseite sowie die Verwaltung, Bereitstellung und Veröffentlichung der Veranstaltungsdaten erfolgen durch:\n\n**:website_name**\n\nWebseiten:\n\n- https://eventhacker.de\n- https://picologic.de\n- https://eventradar.eventhacker.de\n\nHierzu wird insbesondere die Eventhacker EventRadar-Plattform als zentrales System zur Verwaltung und Veröffentlichung von Veranstaltungsinformationen eingesetzt.\n\nDie technische Betreuung umfasst insbesondere:\n\n- Betrieb und Wartung der Webseite\n- Bereitstellung der technischen Infrastruktur\n- Verwaltung und Veröffentlichung von Veranstaltungsdaten\n- Bereitstellung des Veranstaltungskalenders\n- Integration externer Dienste und Schnittstellen\n- IT-Sicherheit und Systemüberwachung\n- Technische Fehleranalyse und Qualitätssicherung\n\nSoweit die picologic GmbH personenbezogene Daten im Auftrag der :club_name verarbeitet, erfolgt dies auf Grundlage einer Vereinbarung zur Auftragsverarbeitung gemäß Art. 28 DSGVO.\n\nSoweit Eventhacker eigenständige digitale Dienste in eigener datenschutzrechtlicher Verantwortung anbietet, gelten ergänzend die Datenschutzbestimmungen des jeweiligen Dienstes.\n\nGeschäftsanschrift des Webseitenbetreibers: :website_street, :website_city, Deutschland. Kontakt: :website_email.\n\n**Prüfstatus:** Die konkrete Rollenabgrenzung und ein gegebenenfalls erforderlicher Auftragsverarbeitungsvertrag sind vor Veröffentlichung zu bestätigen."
+    },
+    {
+      "number": 3,
+      "title": "Geltungsbereich",
+      "body": "Diese Fassung wird für https://bollwerk.eventhacker.de vorbereitet. Sie beschreibt außerdem die im Entwurf genannten Verarbeitungen des Veranstaltungs- und Gastronomiebetriebs des Bollwerk Cologne, deren tatsächlicher Umfang vor Veröffentlichung zu bestätigen ist.\n\nEine Prüfung oder Änderung der bisherigen Webseite ist damit nicht verbunden."
+    },
+    {
+      "number": 4,
+      "title": "Allgemeine Informationen zur Datenverarbeitung",
+      "body": "Der Schutz personenbezogener Daten unserer Gäste, Mitarbeiter, Künstler, Veranstalter und Geschäftspartner ist uns wichtig.\n\nPersonenbezogene Daten werden ausschließlich auf Grundlage der geltenden gesetzlichen Bestimmungen verarbeitet, insbesondere der Datenschutz-Grundverordnung (DSGVO), des Bundesdatenschutzgesetzes (BDSG) und des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes (TDDDG)."
+    },
+    {
+      "number": 5,
+      "title": "Hosting und Server-Protokolle",
+      "body": "Beim Aufruf unserer Webseite können technisch erforderliche Informationen verarbeitet werden.\n\nHierzu gehören insbesondere:\n\n- IP-Adresse\n- Datum und Uhrzeit des Zugriffs\n- Aufgerufene Webseiten und Dateien\n- Browsertyp und Browserversion\n- Betriebssystem\n- Referrer-URL\n- Technische Status- und Fehlerinformationen\n\nDie Verarbeitung dient der technischen Bereitstellung der Webseite, der Sicherstellung eines zuverlässigen Betriebs, der IT-Sicherheit sowie der Erkennung und Abwehr missbräuchlicher Zugriffe.\n\nRechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht im sicheren und zuverlässigen Betrieb unserer digitalen Angebote.\n\nDer technische Webseitenbetrieb wird durch :website_name betreut.\n\n**Technischer Prüfstand vom 5. Dezember 2026:** Die Webseite wird auf dem bestehenden Apache-Anwendungsserver bereitgestellt. Die eingesehene Apache-Standardkonfiguration sieht tägliche Rotation und 14 rotierte Protokolldateien vor. Das bestätigt keine feste Löschfrist für sämtliche Protokolle oder Sicherungen. Der vertragliche Hosting-Dienstleister, die tatsächlich wirksame Protokollierung und die verbindlichen Löschfristen sind vor Veröffentlichung zu bestätigen."
+    },
+    {
+      "number": 6,
+      "title": "Cookies und vergleichbare Technologien",
+      "body": "Unsere Webseite kann Cookies und vergleichbare Technologien zur Speicherung von Informationen auf Endgeräten verwenden.\n\nTechnisch erforderliche Speichertechnologien können insbesondere folgenden Zwecken dienen:\n\n- Verwaltung von Sitzungen\n- Sicherheitsfunktionen\n- Speicherung von Benutzereinstellungen\n- Bereitstellung ausdrücklich gewünschter Funktionen\n\nSoweit diese Technologien unbedingt erforderlich sind, erfolgt ihr Einsatz gemäß § 25 Abs. 2 TDDDG.\n\nNicht erforderliche Cookies und vergleichbare Technologien werden nur nach vorheriger Einwilligung gemäß § 25 Abs. 1 TDDDG eingesetzt.\n\nSoweit dabei personenbezogene Daten verarbeitet werden, richtet sich die Verarbeitung nach Art. 6 DSGVO.\n\nErteilte Einwilligungen können jederzeit mit Wirkung für die Zukunft widerrufen werden.\n\n**Geprüfter Webseitenstand:** Die Sprachwahl wird über den URL-Parameter `lang` übergeben. Im eigenen Frontend wurden keine Analyse- oder Marketing-Skripte oder Zugriffe auf Local Storage gefunden. Obwohl Laravel mit einem flüchtigen Array-Sitzungstreiber konfiguriert ist, setzt die Web-Middleware die Cookies `XSRF-TOKEN` und `bollwerk_preview` mit einer Laufzeit von zwei Stunden. Beide haben die Attribute Secure und SameSite=Lax; `bollwerk_preview` ist zusätzlich HttpOnly. Die konkrete Erforderlichkeit dieser Cookies ist vor der Freigabe zu prüfen. Für externe Inhalte der KVB und OpenStreetMap ist die tatsächliche Datenverarbeitung gesondert zu prüfen."
+    },
+    {
+      "number": 7,
+      "title": "Eventhacker und EventRadar",
+      "body": "Zur Bereitstellung unseres Veranstaltungsprogramms nutzen wir die Eventhacker EventRadar-Plattform.\n\nÜber diese Plattform werden insbesondere folgende Informationen verwaltet und veröffentlicht:\n\n- Veranstaltungstitel und Veranstaltungsbeschreibungen\n- Veranstaltungszeiten und Veranstaltungsorte\n- Künstler und DJs\n- Veranstalter\n- Line-ups\n- Veranstaltungsbilder und Werbematerialien\n- Eintrittspreise und Ticketlinks\n- Links zu externen Webseiten und sozialen Netzwerken\n\nSoweit diese Informationen personenbezogene Daten enthalten, erfolgt die Verarbeitung auf Grundlage einer vertraglichen Vereinbarung, einer Einwilligung oder eines berechtigten Interesses an der Veröffentlichung und Bewerbung von Veranstaltungen.\n\nDer technische Betrieb und die Verwaltung der Veranstaltungsdaten erfolgen durch :website_name.\n\nWeitere Informationen:\n\nhttps://eventradar.eventhacker.de"
+    },
+    {
+      "number": 8,
+      "title": "Kontaktaufnahme und Veranstaltungsanfragen",
+      "body": "Bei einer Kontaktaufnahme per E-Mail, Telefon, Kontaktformular oder über andere angebotene Kommunikationswege werden die übermittelten personenbezogenen Daten zur Bearbeitung der Anfrage verarbeitet.\n\nHierzu können insbesondere gehören:\n\n- Name\n- E-Mail-Adresse\n- Telefonnummer\n- Unternehmens- und Veranstalterdaten\n- Angaben zu geplanten Veranstaltungen\n- Inhalte der Kommunikation\n\nDie Verarbeitung erfolgt gemäß Art. 6 Abs. 1 lit. b DSGVO bei vertragsbezogenen Anfragen beziehungsweise gemäß Art. 6 Abs. 1 lit. f DSGVO bei sonstigen Anfragen.\n\nDie Daten werden nach Abschluss der Bearbeitung gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten oder sonstigen berechtigten Gründe für eine weitere Speicherung bestehen.\n\nAuf der geprüften Webseite ist derzeit kein Kontaktformular aktiv. Angaben zu sonstigen Kommunikationswegen beziehen sich auf die tatsächlich angebotenen Kontaktmöglichkeiten."
+    },
+    {
+      "number": 9,
+      "title": "Eintrittskarten und externe Ticketanbieter",
+      "body": "Auf unserer Webseite können Eintrittskarten für Veranstaltungen angeboten oder externe Ticketanbieter verlinkt werden.\n\nSoweit der Erwerb von Eintrittskarten über externe Anbieter erfolgt, werden die hierfür erforderlichen personenbezogenen Daten durch den jeweiligen Anbieter entsprechend dessen Datenschutzbestimmungen verarbeitet.\n\nSoweit die :club_name selbst Eintrittskarten verkauft, erfolgt die Datenverarbeitung insbesondere zur Vertragsabwicklung, Zahlungsabwicklung, Einlasskontrolle und Erfüllung gesetzlicher Verpflichtungen.\n\nRechtsgrundlagen sind Art. 6 Abs. 1 lit. b und c DSGVO.\n\nDie konkreten Ticket- und Zahlungsdienstleister werden entsprechend der tatsächlich eingesetzten Systeme angegeben."
+    },
+    {
+      "number": 10,
+      "title": "Gastronomie, Kassensysteme und Verzehrkarten",
+      "body": "Im Rahmen des Gastronomiebetriebs können Daten über erworbene Getränke, Speisen und sonstige Leistungen verarbeitet werden.\n\nHierzu können insbesondere elektronische Kassensysteme, Verzehrkarten und andere Abrechnungssysteme eingesetzt werden.\n\nDie Verarbeitung dient:\n\n- Der Erfassung in Anspruch genommener Leistungen\n- Der Zahlungsabwicklung\n- Der Erstellung von Abrechnungen\n- Der Erfüllung steuerlicher und handelsrechtlicher Verpflichtungen\n- Der Verhinderung und Aufklärung missbräuchlicher Nutzung\n\nSoweit hierbei personenbezogene Daten verarbeitet werden, erfolgt dies auf Grundlage von Art. 6 Abs. 1 lit. b, c oder f DSGVO, abhängig vom jeweiligen Verarbeitungszweck.\n\nGesetzliche Aufbewahrungsfristen bleiben unberührt."
+    },
+    {
+      "number": 11,
+      "title": "Foto-, Video- und Tonaufnahmen bei Veranstaltungen",
+      "body": "Im Rahmen von Veranstaltungen im Bollwerk Cologne können durch den Betreiber, Veranstalter oder beauftragte Medienschaffende Foto-, Video- und Tonaufnahmen angefertigt werden.\n\nDie Aufnahmen können insbesondere folgenden Zwecken dienen:\n\n- Veranstaltungsdokumentation\n- Berichterstattung\n- Öffentlichkeitsarbeit\n- Bewerbung zukünftiger Veranstaltungen\n- Veröffentlichung auf Webseiten und sozialen Netzwerken\n- Archivierung der Veranstaltungsgeschichte\n\nSoweit die Verarbeitung auf einem berechtigten Interesse beruht, erfolgt sie gemäß Art. 6 Abs. 1 lit. f DSGVO unter Berücksichtigung der Rechte und Interessen betroffener Personen.\n\nBei gezielten, erkennbaren Einzelaufnahmen für Werbezwecke wird grundsätzlich eine gesonderte Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO eingeholt.\n\n**Schutz der Privatsphäre unserer Gäste**\n\nZum Schutz der Privatsphäre unserer Gäste werden erkennbare Gesichter bei Veröffentlichungen grundsätzlich durch geeignete technische Verfahren unkenntlich gemacht, sofern keine gesonderte Einwilligung oder andere tragfähige Rechtsgrundlage für eine erkennbare Veröffentlichung vorliegt.\n\nDer Besuch einer Veranstaltung stellt keine pauschale Einwilligung in die Anfertigung oder Veröffentlichung personenbezogener Aufnahmen dar.\n\nGäste, die nicht aufgenommen werden möchten, können sich jederzeit an das Personal wenden.\n\nBereits veröffentlichte Aufnahmen können über den angegebenen Datenschutzkontakt zur Überprüfung gemeldet werden.\n\nDie Aufbewahrungsdauer des unbearbeiteten Bild- und Tonmaterials sowie die konkreten Veröffentlichungskanäle werden entsprechend dem tatsächlichen Einsatz ergänzt."
+    },
+    {
+      "number": 12,
+      "title": "Karten, Fahrpläne und Anreiseinformationen",
+      "body": "Unsere Webseite kann Kartenmaterial, Fahrplaninformationen und Funktionen zur Routenplanung bereitstellen.\n\nHierzu können insbesondere folgende Dienste genutzt werden:\n\n**Kölner Verkehrs-Betriebe (KVB)**\n\nBereitstellung von Fahrplan- und Abfahrtsinformationen.\n\nhttps://www.kvb.koeln\n\n**OpenStreetMap**\n\nDarstellung des Veranstaltungsortes und seiner Umgebung.\n\nhttps://www.openstreetmap.org\n\nDatenschutzerklärung:\n\nhttps://osmfoundation.org/wiki/Privacy_Policy\n\n**Google Maps**\n\nExterne Routenplanung und Standortinformationen.\n\nhttps://maps.google.com\n\nDatenschutzerklärung:\n\nhttps://policies.google.com/privacy\n\nBei direkt eingebundenen externen Diensten können IP-Adressen und weitere technische Verbindungsdaten an den jeweiligen Anbieter übermittelt werden.\n\nSoweit eine Einwilligung erforderlich ist, erfolgt die Aktivierung solcher Dienste erst nach entsprechender Zustimmung.\n\nBei einer reinen Verlinkung wird eine Verbindung zum externen Anbieter grundsätzlich erst durch das Anklicken des Links hergestellt.\n\nDie konkrete Datenverarbeitung richtet sich nach der technischen Art der Einbindung.\n\n**Tatsächliche Einbindung im geprüften Stand:** Im Anfahrtsbereich können die lokale KVB-Anzeige und die lokale Karte beim Laden in den sichtbaren Bereich Verbindungen zu `auskunft.kvb.koeln` beziehungsweise `tile.openstreetmap.org` herstellen. Es besteht derzeit keine vorgeschaltete Einwilligungssteuerung. Google Maps ist ausschließlich als externer Link eingebunden. Die rechtliche Grundlage für die direkten Einbindungen ist vor Veröffentlichung zu bestätigen."
+    },
+    {
+      "number": 13,
+      "title": "Soziale Netzwerke und externe Medien",
+      "body": "Das Bollwerk Cologne sowie die jeweiligen Veranstalter und Künstler können Präsenzen auf sozialen Netzwerken und Medienplattformen unterhalten.\n\nHierzu können insbesondere Instagram, Facebook, YouTube und weitere vergleichbare Dienste gehören.\n\nUnsere Webseite kann entsprechende Profile, Beiträge, Videos und andere Inhalte verlinken oder einbinden.\n\nBeim Aufruf externer Angebote können personenbezogene Daten durch die jeweiligen Plattformbetreiber verarbeitet werden.\n\nFür diese Verarbeitung gelten zusätzlich die Datenschutzbestimmungen der jeweiligen Anbieter.\n\nSoweit eine Einwilligung für die direkte Einbindung externer Medien erforderlich ist, erfolgt deren Aktivierung erst nach entsprechender Zustimmung.\n\nDie gegebenenfalls bestehende gemeinsame Verantwortlichkeit bei eigenen Social-Media-Präsenzen sowie die jeweiligen Anbieterinformationen werden gesondert erläutert.\n\nIm geprüften Stand sind Social-Media-Profile als externe Links eingebunden. Die Club-Videos werden von der eigenen Domain beziehungsweise von https://eventhacker.de bereitgestellt; es wird kein YouTube-Player eingebettet. Die Wiedergabe startet erst durch eine Aktion des Besuchers."
+    },
+    {
+      "number": 14,
+      "title": "Datensicherheit",
+      "body": "Die :club_name und die mit dem technischen Betrieb beauftragten Dienstleister setzen angemessene technische und organisatorische Maßnahmen gemäß Art. 32 DSGVO ein.\n\nDiese dienen insbesondere dem Schutz personenbezogener Daten vor:\n\n- Unberechtigtem Zugriff\n- Verlust\n- Manipulation\n- Unberechtigter Offenlegung\n- Missbräuchlicher Verarbeitung\n\nDie technische Infrastruktur wird entsprechend den betrieblichen Anforderungen gewartet und überwacht."
+    },
+    {
+      "number": 15,
+      "title": "Weitergabe personenbezogener Daten",
+      "body": "Personenbezogene Daten werden nur an Dritte weitergegeben, soweit hierfür eine gesetzliche Grundlage besteht.\n\nEmpfänger personenbezogener Daten können insbesondere sein:\n\n- :website_name\n- Hosting- und IT-Dienstleister\n- Zahlungsdienstleister\n- Ticketanbieter\n- Veranstalter\n- Beauftragte Medienschaffende\n- Steuerberater und Buchhaltungsdienstleister\n- Zuständige Behörden\n\nSoweit Dienstleister personenbezogene Daten im Auftrag verarbeiten, werden diese entsprechend Art. 28 DSGVO vertraglich verpflichtet."
+    },
+    {
+      "number": 16,
+      "title": "Datenübermittlung in Drittländer",
+      "body": "Bei der Nutzung bestimmter externer Dienste kann eine Verarbeitung personenbezogener Daten außerhalb der Europäischen Union oder des Europäischen Wirtschaftsraums stattfinden.\n\nEine solche Übermittlung erfolgt ausschließlich unter Beachtung der Voraussetzungen der Art. 44 ff. DSGVO.\n\nHierzu können insbesondere Angemessenheitsbeschlüsse der Europäischen Kommission oder geeignete vertragliche Garantien eingesetzt werden.\n\nDie konkret betroffenen Dienste, Empfänger und Übermittlungsgrundlagen werden entsprechend der tatsächlichen technischen Einbindung angegeben."
+    },
+    {
+      "number": 17,
+      "title": "Speicherung und Löschung personenbezogener Daten",
+      "body": "Personenbezogene Daten werden nur so lange gespeichert, wie dies zur Erfüllung des jeweiligen Verarbeitungszwecks erforderlich ist.\n\nDarüber hinaus können Daten gespeichert werden, soweit:\n\n- Gesetzliche Aufbewahrungspflichten bestehen\n- Die Speicherung zur Erfüllung vertraglicher Verpflichtungen erforderlich ist\n- Rechtsansprüche geltend gemacht, ausgeübt oder verteidigt werden müssen\n- Eine wirksame Einwilligung für eine weitere Speicherung vorliegt\n\nNach Wegfall des jeweiligen Verarbeitungszwecks und Ablauf gesetzlicher Aufbewahrungsfristen werden die Daten gelöscht oder anonymisiert."
+    },
+    {
+      "number": 18,
+      "title": "Rechte betroffener Personen",
+      "body": "Betroffene Personen haben unter den jeweiligen gesetzlichen Voraussetzungen insbesondere folgende Rechte:\n\n- Recht auf Auskunft gemäß Art. 15 DSGVO\n- Recht auf Berichtigung gemäß Art. 16 DSGVO\n- Recht auf Löschung gemäß Art. 17 DSGVO\n- Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO\n- Recht auf Datenübertragbarkeit gemäß Art. 20 DSGVO\n- Recht auf Widerspruch gemäß Art. 21 DSGVO\n- Recht auf Widerruf erteilter Einwilligungen gemäß Art. 7 DSGVO\n- Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde gemäß Art. 77 DSGVO\n\nZur Ausübung dieser Rechte können sich betroffene Personen an den angegebenen Datenschutzkontakt wenden."
+    },
+    {
+      "number": 19,
+      "title": "Widerspruchsrecht",
+      "body": "Soweit personenbezogene Daten auf Grundlage von Art. 6 Abs. 1 lit. e oder f DSGVO verarbeitet werden, haben betroffene Personen das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit Widerspruch gegen die Verarbeitung einzulegen.\n\nBei einem wirksamen Widerspruch werden die personenbezogenen Daten nicht weiterverarbeitet, sofern keine zwingenden schutzwürdigen Gründe für die Verarbeitung nachgewiesen werden können oder die Verarbeitung der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen dient.\n\nGegen eine Verarbeitung zu Zwecken der Direktwerbung kann jederzeit ohne Angabe von Gründen Widerspruch eingelegt werden."
+    },
+    {
+      "number": 20,
+      "title": "Widerruf von Einwilligungen",
+      "body": "Eine erteilte datenschutzrechtliche Einwilligung kann jederzeit mit Wirkung für die Zukunft widerrufen werden.\n\nDie Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt."
+    },
+    {
+      "number": 21,
+      "title": "Automatisierte Entscheidungen",
+      "body": "Im geprüften Funktionsumfang dieser Webseite wurden keine automatisierten Entscheidungen mit rechtlicher oder vergleichbar erheblicher Wirkung einschließlich Profiling gemäß Art. 22 DSGVO festgestellt. Dies ist keine Bestätigung für externe Ticket- und Zahlungsanbieter oder interne Systeme des Clubbetreibers; deren Einsatz ist vor Veröffentlichung zu klären."
+    },
+    {
+      "number": 22,
+      "title": "Bereitstellung personenbezogener Daten",
+      "body": "Soweit personenbezogene Daten für den Abschluss oder die Durchführung eines Vertrages erforderlich sind, kann die Nichtbereitstellung dieser Daten dazu führen, dass die entsprechende Leistung nicht erbracht werden kann.\n\nDie Bereitstellung freiwilliger Angaben ist grundsätzlich nicht verpflichtend."
+    },
+    {
+      "number": 23,
+      "title": "Zuständige Datenschutzaufsichtsbehörde",
+      "body": "Betroffene Personen haben das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren.\n\nDie für Nordrhein-Westfalen zuständige Aufsichtsbehörde ist:\n\n**Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)**\n\nKavalleriestraße 2–4  \n40213 Düsseldorf  \nDeutschland\n\nE-Mail: poststelle@ldi.nrw.de\n\nWebseite: https://www.ldi.nrw.de"
+    },
+    {
+      "number": 24,
+      "title": "Datenschutzbeauftragter",
+      "body": "[Kontaktdaten eines Datenschutzbeauftragten ergänzen, sofern ein solcher bestellt wurde oder gesetzlich erforderlich ist.]"
+    },
+    {
+      "number": 25,
+      "title": "Änderungen dieser Datenschutzerklärung",
+      "body": "Diese Datenschutzerklärung wird bei Änderungen der gesetzlichen Anforderungen, der betrieblichen Abläufe oder der eingesetzten technischen Systeme entsprechend aktualisiert.\n\nEs gilt die jeweils auf dieser Webseite veröffentlichte Fassung."
+    }
+  ]
+}

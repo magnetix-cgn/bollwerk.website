@@ -56,7 +56,7 @@
 <main id="content">@yield('content')</main>
 <footer class="site-footer shell">
     <div class="footer-top"><div>@include('components.brand-logo', ['priority' => false])<p>{{ __('Club & Kultur am Hohenzollernring.') }}<br>Hohenzollernring 89–93 · 50672 Köln</p></div><a class="text-link" href="{{ \App\Support\Language::url('/programm') }}">{{ __('Deine nächste Nacht im Bollwerk') }}</a></div>
-    <div class="footer-bottom"><span>{{ __('BOLLWERK KÖLN · WEBSEITEN-VORSCHAU') }}</span><div><a class="footer-technical-link" href="{{ url(\App\Support\Language::url('/technik')) }}" aria-label="{{ __('Technische Infrastruktur Bollwerk') }}">{{ url(\App\Support\Language::url('/technik')) }}</a><a href="{{ \App\Support\Language::url('/impressum') }}">{{ __('Impressum') }}</a><a href="{{ \App\Support\Language::url('/datenschutz') }}">{{ __('Datenschutz') }}</a><a href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Kontakt & Anfahrt') }}</a></div></div>
+    <div class="footer-bottom"><span>{{ __('BOLLWERK KÖLN · WEBSEITEN-VORSCHAU') }}</span><div><a class="footer-technical-link" href="{{ url(\App\Support\Language::url('/technik')) }}" aria-label="{{ __('Technische Infrastruktur Bollwerk') }}">{{ url(\App\Support\Language::url('/technik')) }}</a><a href="{{ \App\Support\Language::url('/impressum') }}">{{ __('Impressum') }}</a><a href="{{ \App\Support\Language::url('/agb') }}">AGB</a><a href="{{ \App\Support\Language::url('/datenschutz') }}">{{ __('Datenschutz') }}</a><a href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Kontakt & Anfahrt') }}</a></div></div>
 </footer>
 </body>
 </html>
