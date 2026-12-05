@@ -48,7 +48,7 @@
     <a class="brand" href="{{ \App\Support\Language::url('/') }}" aria-label="{{ __('Bollwerk Köln – Startseite') }}">@include('components.brand-logo', ['priority' => true])</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>{{ __('Menü') }} <span aria-hidden="true">☰</span></button>
     <nav id="navigation" aria-label="{{ __('Hauptnavigation') }}">
-        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'drinks' => ['Getränke', '/getraenke'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
+        @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'drinks' => ['Getränke', '/getraenke'], 'awareness' => ['Awareness', '/awareness'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
         <a href="{{ \App\Support\Language::url($href) }}" @if(request()->routeIs($name, $name === 'events' ? 'event' : $name)) aria-current="page" @endif>{{ __($label) }}</a>
         @endforeach
     </nav>
@@ -56,7 +56,7 @@
 <main id="content">@yield('content')</main>
 <footer class="site-footer shell">
     <div class="footer-top"><div>@include('components.brand-logo', ['priority' => false])<p>{{ __('Club & Kultur am Hohenzollernring.') }}<br>Hohenzollernring 89–93 · 50672 {{ __('Köln') }}</p></div><a class="text-link" href="{{ \App\Support\Language::url('/programm') }}">{{ __('Deine nächste Nacht im Bollwerk') }}</a></div>
-    <div class="footer-bottom"><span>{{ __('BOLLWERK KÖLN · WEBSEITEN-VORSCHAU') }}</span><div><a class="footer-technical-link" href="{{ url(\App\Support\Language::url('/technik')) }}" aria-label="{{ __('Technische Infrastruktur Bollwerk') }}">{{ url(\App\Support\Language::url('/technik')) }}</a><a href="{{ \App\Support\Language::url('/impressum') }}">{{ __('Impressum') }}</a><a href="{{ \App\Support\Language::url('/datenschutz') }}">{{ __('Datenschutz') }}</a><a href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Kontakt & Anfahrt') }}</a></div></div>
+    <div class="footer-bottom"><span>{{ __('BOLLWERK KÖLN · WEBSEITEN-VORSCHAU') }}</span><div><a class="footer-technical-link" href="{{ url(\App\Support\Language::url('/technik')) }}" aria-label="{{ __('Technische Infrastruktur Bollwerk') }}">{{ url(\App\Support\Language::url('/technik')) }}</a><a href="{{ \App\Support\Language::url('/awareness') }}">{{ __('Awareness') }}</a><a href="{{ \App\Support\Language::url('/impressum') }}">{{ __('Impressum') }}</a><a href="{{ \App\Support\Language::url('/datenschutz') }}">{{ __('Datenschutz') }}</a><a href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Kontakt & Anfahrt') }}</a></div></div>
 </footer>
 </body>
 </html>

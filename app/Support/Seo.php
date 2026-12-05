@@ -8,6 +8,7 @@ use Illuminate\Support\Str;
 class Seo
 {
     private const PAGES = [
+        'awareness' => ['BOLLWERK CARE | Awareness & Code of Conduct', 'Respekt, Vielfalt und Zustimmung im Bollwerk Köln: sieben Regeln für gemeinsames Feiern, Anlaufstellen und Unterstützung. Awareness-Text auf Deutsch.'],
         'drinks' => ['Getränke & Preise | Bollwerk Köln', 'Die Getränkekarte im Bollwerk Köln: Softdrinks, Bier, Wein, Shots, Longdrinks sowie Flaschen und Buckets mit Mengen und Preisen.'],
         'home' => ['Bollwerk Köln | Programm, Partys & Line-ups', 'Entdecke das Programm im Bollwerk Köln: Partys, Clubnächte, bestätigte Line-ups, Veranstaltungsmotive und Anfahrt zum Hohenzollernring.'],
         'events' => ['Programm & Line-ups | Bollwerk Köln', 'Die nächsten Veranstaltungen im Bollwerk Köln: Termine, Musikrichtungen, bestätigte Künstler und Veranstaltungsinfos am Hohenzollernring.'],

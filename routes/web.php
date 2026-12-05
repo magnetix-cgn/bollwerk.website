@@ -7,6 +7,7 @@ Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/programm', [PageController::class, 'events'])->name('events');
 Route::get('/programm/{id}', [PageController::class, 'event'])->whereNumber('id')->name('event');
 Route::view('/club', 'club')->name('club');
+Route::view('/awareness', 'awareness')->name('awareness');
 Route::view('/getraenke', 'drinks')->name('drinks');
 Route::view('/technik', 'technical-infrastructure')->name('technical-infrastructure');
 Route::view('/brandschutz', 'fire-safety')->name('fire-safety');
