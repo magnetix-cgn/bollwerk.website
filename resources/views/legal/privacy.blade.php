@@ -8,7 +8,6 @@
         ':club_city' => config('legal.club.city'),
         ':club_director' => config('legal.club.director'),
         ':club_register' => config('legal.club.register'),
-        ':club_privacy_email' => config('legal.club.privacy_email') ?? 'Noch zu bestätigen; keine bestätigte Datenschutz-E-Mail-Adresse vorhanden.',
         ':website_name' => config('legal.website.name'),
         ':website_street' => config('legal.website.street'),
         ':website_city' => config('legal.website.city'),

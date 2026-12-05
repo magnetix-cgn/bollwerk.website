@@ -1,11 +1,22 @@
 <?php
 
 return [
-    'version' => '1.1',
+    'version' => '1.2',
     'date' => '5. Dezember 2026',
     // Keep the draft out of a production release until the source gate is met.
     'approved' => false,
     'approval_reference' => null,
+    // Editorial completion does not attest business facts or legal approval.
+    'verified' => [
+        'club_company' => false,
+        'club_contact' => false,
+        'hosting_retention' => false,
+        'controller_processor_dpa' => false,
+        'external_integrations' => false,
+        'ticket_payment' => false,
+        'media_dpo_surveillance' => false,
+        'terms_operational_policies' => false,
+    ],
     'club' => [
         'name' => 'RE Ring Event GmbH',
         'street' => 'Hohenzollernring 89–93',

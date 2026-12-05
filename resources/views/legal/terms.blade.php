@@ -7,7 +7,7 @@
 <section class="page-head shell" lang="de"><p class="eyebrow">BOLLWERK COLOGNE</p><h1>AGB</h1></section>
 <article class="shell section narrow prose legal-document" lang="de">
     @include('legal.review-notice')
-    <p class="notice">Verfügbare Quellenfassung: {{ $document['version'] }} · Stand: {{ $document['date'] }} · 15 Abschnitte. Der Veröffentlichungsauftrag nennt Version 1.1 mit 16 Abschnitten. Diese Abweichung und die Teilnahme an der Verbraucherstreitbeilegung sind vor der Freigabe zu klären.</p>
+    <p class="notice">Redaktioneller Entwurf {{ $document['version'] }} · Stand: {{ $document['date'] }} · 16 Abschnitte. Die Abschnitte zur Streitbeilegung und Vertragssprache wurden redaktionell ergänzt. Die Regelung zur Verbraucherstreitbeilegung und die betrieblichen Abläufe bedürfen der Bestätigung durch den Betreiber.</p>
     <nav aria-label="Inhaltsverzeichnis"><ol>
         @foreach($document['sections'] as $section)<li><a href="#agb-{{ $section['number'] }}">{{ $section['title'] }}</a></li>@endforeach
     </ol></nav>

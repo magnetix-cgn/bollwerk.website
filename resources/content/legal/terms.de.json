@@ -1,7 +1,7 @@
 {
   "title": "Allgemeine Geschäftsbedingungen",
-  "version": "1.0",
-  "date": "Dezember 2026",
+  "version": "1.2",
+  "date": "5. Dezember 2026",
   "status": "draft",
   "expected_release_sections": 16,
   "sections": [
@@ -73,12 +73,19 @@
     {
       "number": 14,
       "title": "Verbraucherstreitbeilegung",
-      "body": "[Teilnahmebereitschaft und gegebenenfalls zuständige Verbraucherschlichtungsstelle durch den Betreiber bestätigen und ergänzen.]"
+      "body": "Wir möchten Meinungsverschiedenheiten zunächst unmittelbar mit dir klären. Bitte wende dich mit deinem Anliegen an :club_name, :club_street, :club_city, Deutschland.\n\nDer Betreiber nimmt nicht freiwillig an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil. Eine gesetzliche Verpflichtung zur Teilnahme bleibt unberührt.\n\nKann eine Streitigkeit über einen Verbrauchervertrag nicht beigelegt werden, erhältst du die gesetzlich vorgeschriebenen Informationen über die zuständige Verbraucherschlichtungsstelle und die Bereitschaft oder Verpflichtung zur Teilnahme in Textform gemäß § 37 VSBG. Der Rechtsweg bleibt offen."
     },
     {
       "number": 15,
       "title": "Schlussbestimmungen",
       "body": "Es gilt deutsches Recht, soweit zwingende Verbraucherschutzvorschriften dem nicht entgegenstehen.\n\nSollten einzelne Bestimmungen dieser Geschäftsbedingungen unwirksam sein, bleiben die übrigen Bestimmungen davon unberührt. An die Stelle unwirksamer Bestimmungen treten die gesetzlichen Vorschriften."
+    },
+    {
+      "number": 16,
+      "title": "Vertragssprache und Bereitstellung der Bedingungen",
+      "body": "Die Vertragssprache ist Deutsch, soweit vor Vertragsschluss nicht ausdrücklich eine andere Vertragssprache vereinbart wird. Übersetzungen dieser Bedingungen dienen der Information; zwingende gesetzliche Verbraucherrechte bleiben unberührt.\n\nDiese AGB werden dir vor Vertragsschluss in der für den jeweiligen Vertrag geltenden Fassung zugänglich gemacht. Du kannst sie über die Druck- oder Speicherfunktion deines Browsers sichern. Individuelle Vereinbarungen haben Vorrang.\n\nÄnderungen dieser AGB gelten grundsätzlich nur für Verträge, die nach Bereitstellung der geänderten Fassung geschlossen werden. Für bereits geschlossene Verträge bleibt die bei Vertragsschluss einbezogene Fassung maßgeblich, sofern keine wirksame abweichende Vereinbarung getroffen wird. Aus einer Änderung dieser Webseite allein entsteht kein Recht, bestehende Verträge einseitig zu ändern."
     }
-  ]
+  ],
+  "source_version": "1.0",
+  "editorial_revision": "Sections 14 and 16 independently drafted under the operator instruction dated 5 December 2026."
 }

@@ -25,7 +25,19 @@ foreach (array_keys(Language::OPTIONS) as $locale) {
         verify($response->getStatusCode() === 200 && $response->headers->get('Content-Language') === $locale, 'Localized page must render in its requested language: '.$path.' '.$locale);
         verify(str_contains($response->getContent(), '<html lang="'.$locale.'">'), 'Document language must match translated copy: '.$path.' '.$locale);
         if ($locale === 'nl' && $path !== '/fahrplan/friesenplatz') {
-            verify(!str_contains($response->getContent(), 'Köln') && !str_contains($response->getContent(), 'KÖLN'), 'Dutch city copy, accessible labels and metadata must use Keulen: '.$path);
+            $localizedHtml = $response->getContent();
+            if (in_array($path, ['/impressum', '/datenschutz', '/agb'], true)) {
+                $legalDom = new DOMDocument;
+                libxml_use_internal_errors(true);
+                $legalDom->loadHTML('<?xml encoding="UTF-8">'.$localizedHtml);
+                libxml_clear_errors();
+                $legalXpath = new DOMXPath($legalDom);
+                foreach ($legalXpath->query('//*[@lang="de"]') as $germanBlock) {
+                    $germanBlock->parentNode->removeChild($germanBlock);
+                }
+                $localizedHtml = $legalDom->saveHTML();
+            }
+            verify(!str_contains($localizedHtml, 'Köln') && !str_contains($localizedHtml, 'KÖLN'), 'Dutch city copy, accessible labels and metadata must use Keulen: '.$path);
             verify(str_contains($response->getContent(), 'Keulen') || str_contains($response->getContent(), 'KEULEN'), 'Dutch pages must retain the localized venue city: '.$path);
         }
     }
