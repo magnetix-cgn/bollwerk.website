@@ -20,6 +20,16 @@ narrationCheck($text === "Dein Bollwerk.\n\nHallo Köln.\n\n12 Dezember 2026.\n\
 narrationCheck(Narration::text('<h1>Outside main</h1>') === '', 'Missing main must not synthesize page furniture.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
+$fixture = 'Narration routing fixture '.bin2hex(random_bytes(16));
+$fixtureHash = hash('sha256', $fixture);
+$audioDirectory = public_path('assets/audio');
+$createdDirectory = !is_dir($audioDirectory);
+if ($createdDirectory) {
+    mkdir($audioDirectory, 0755, true);
+}
+$fixturePath = $audioDirectory.'/'.$fixtureHash.'.mp3';
+file_put_contents($fixturePath, $fixture);
+try {
 foreach (array_keys(App\Support\Language::OPTIONS) as $locale) {
     $response = $kernel->handle(Request::create('/club?lang='.$locale));
     narrationCheck($response->getStatusCode() === 200, 'Localized source must render.');
@@ -28,8 +38,22 @@ foreach (array_keys(App\Support\Language::OPTIONS) as $locale) {
     $record = ['source_sha256' => hash('sha256', $source), 'src' => '/assets/audio/'.str_repeat('a', 64).'.mp3', 'sha256' => str_repeat('a', 64)];
     config(['narration.pages.'.$locale => ['/club' => $record]]);
     narrationCheck(Narration::recording($response->getContent(), $locale, '/club') === null, 'Missing media must never produce a working-player claim.');
+    $record['src'] = '/assets/audio/'.$fixtureHash.'.mp3';
+    $record['sha256'] = $fixtureHash;
+    config(['narration.pages.'.$locale => ['/club' => $record]]);
+    $withPlayer = $kernel->handle(Request::create('/club?lang='.$locale));
+    narrationCheck(substr_count($withPlayer->getContent(), 'data-narration aria-label=') === 1, 'Matching locale/source/media must insert exactly one player.');
+    narrationCheck(Narration::text($withPlayer->getContent()) === $source, 'The player must not change its own source hash.');
+    $filtered = $kernel->handle(Request::create('/club?lang='.$locale.'&suche=filter'));
+    narrationCheck(!str_contains($filtered->getContent(), 'data-narration aria-label='), 'Filtered responses must not inherit unfiltered narration.');
     $changed = str_replace('<main id="content">', '<main id="content"><p>Changed fact.</p>', $response->getContent());
     narrationCheck(Narration::recording($changed, $locale, '/club') === null, 'Changed page copy must invalidate old audio.');
     config(['narration.pages.'.$locale => []]);
 }
-echo "Narration extraction, six-language content, missing-media and changed-source checks passed.\n";
+} finally {
+    unlink($fixturePath);
+    if ($createdDirectory) {
+        rmdir($audioDirectory);
+    }
+}
+echo "Narration extraction, six-language source matching/player insertion, filtered-content, missing-media and changed-source checks passed.\n";
