@@ -59,3 +59,4 @@ $response = $kernel->handle(Request::create('/programm?lang=pl&suche=no-matching
 verify(str_contains($response->getContent(), 'Spróbuj innego hasła wyszukiwania lub wróć później.'), 'Polish empty search must render its translated guidance.');
 $response = $kernel->handle(Request::create('/getraenke?lang=pl'));
 verify(str_contains($response->getContent(), 'Skomponuj swój drink') && str_contains($response->getContent(), 'Dodatkowy shot w drinku: +3,00 €.'), 'The current Polish drinks menu must render informal copy and the unchanged source surcharge.');
+verify(str_contains($response->getContent(), 'To nasz standardowy cennik.') && str_contains($response->getContent(), 'Obowiązuje cennik wywieszony lub dostępny na miejscu w klubie.'), 'The Polish menu must preserve the published standard-price and in-club authority notice.');
