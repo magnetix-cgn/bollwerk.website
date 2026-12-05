@@ -11,6 +11,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->append(\App\Http\Middleware\SetLanguage::class);
         $middleware->append(\App\Http\Middleware\StudioTranslations::class);
         $middleware->append(PreviewHeaders::class);
+        $middleware->append(\App\Http\Middleware\PageNarration::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {})
     ->create();

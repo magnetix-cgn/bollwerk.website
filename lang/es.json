@@ -395,5 +395,10 @@
   "Bitte lade das Formular neu und versuche es erneut.": "Vuelve a cargar el formulario e inténtalo de nuevo.",
   "Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.": "Esta solicitud ya se ha procesado. No la envíes de nuevo.",
   "Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.": "No se ha podido confirmar el envío. No vuelvas a enviar el mensaje inmediatamente. Si lo necesitas, usa el correo de contacto que aparece abajo.",
-  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Usamos tus datos para atender tu consulta. Tu mensaje llega a Bollwerk y al soporte técnico de Eventhacker c/o picologic GmbH; el servicio de correo existente incluye una copia de auditoría a ceo@htki.de. No envíes datos sensibles."
+  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Usamos tus datos para atender tu consulta. Tu mensaje llega a Bollwerk y al soporte técnico de Eventhacker c/o picologic GmbH; el servicio de correo existente incluye una copia de auditoría a ceo@htki.de. No envíes datos sensibles.",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "No se ha podido cargar la grabación. Inténtalo de nuevo.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Voz de Gaby generada por IA. Se lee el contenido de la página; las salidas en tiempo real no están incluidas.",
+  "Seite vorlesen": "Escuchar esta página",
+  "Vorlesen pausieren": "Pausar la lectura",
+  "Vorlesen stoppen": "Detener la lectura"
 }

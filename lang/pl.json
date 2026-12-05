@@ -395,5 +395,10 @@
   "Bitte lade das Formular neu und versuche es erneut.": "Odśwież formularz i spróbuj ponownie.",
   "Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.": "To zgłoszenie zostało już przetworzone. Nie wysyłaj go ponownie.",
   "Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.": "Nie udało się potwierdzić wysyłki. Nie wysyłaj wiadomości od razu ponownie. W razie potrzeby skorzystaj z adresu e-mail poniżej.",
-  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Wykorzystujemy twoje dane do obsługi zapytania. Wiadomość trafia do Bollwerk oraz obsługi technicznej Eventhacker c/o picologic GmbH; istniejąca usługa pocztowa wysyła kopię audytową na ceo@htki.de. Nie przesyłaj danych wrażliwych."
+  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Wykorzystujemy twoje dane do obsługi zapytania. Wiadomość trafia do Bollwerk oraz obsługi technicznej Eventhacker c/o picologic GmbH; istniejąca usługa pocztowa wysyła kopię audytową na ceo@htki.de. Nie przesyłaj danych wrażliwych.",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "Nie udało się wczytać nagrania. Spróbuj ponownie.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Głos Gaby wygenerowany przez AI. Odczytywana jest treść strony; bieżące odjazdy nie są uwzględnione.",
+  "Seite vorlesen": "Posłuchaj tej strony",
+  "Vorlesen pausieren": "Wstrzymaj czytanie",
+  "Vorlesen stoppen": "Zatrzymaj czytanie"
 }

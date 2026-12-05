@@ -395,5 +395,10 @@
   "Bitte lade das Formular neu und versuche es erneut.": "Lad dat Formular neu un versök et noch ens.",
   "Diese Anfrage wurde bereits verarbeitet. Bitte sende sie nicht erneut.": "Die Aanfrooch es ald bearbeid. Schéck se bitte nit noch ens.",
   "Der Versand konnte nicht bestätigt werden. Bitte sende die Nachricht nicht sofort erneut. Nutze bei Bedarf den E-Mail-Kontakt unten.": "Et Verschecke kunnt nit bestätigt wäde. Schéck ding Nachricht nit direkt noch ens. Nemm bei Bedarf dä E-Mail-Kontakt unge.",
-  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Mer nutze ding Aanjave, öm ding Aanfrooch ze bearbeide. Ding Nachricht jeiht aan et Bollwerk un de technische Betreuung vun Eventhacker c/o picologic GmbH; dä bestehende Mailwääsch schéck en Audit-Kopie aan ceo@htki.de. Schéck bitte kein sensible Date."
+  "Wir verwenden deine Angaben, um deine Anfrage zu bearbeiten. Die Nachricht geht an Bollwerk und die technische Betreuung durch Eventhacker c/o picologic GmbH; der bestehende Mailweg enthält eine Audit-Kopie an ceo@htki.de. Bitte sende keine sensiblen Daten.": "Mer nutze ding Aanjave, öm ding Aanfrooch ze bearbeide. Ding Nachricht jeiht aan et Bollwerk un de technische Betreuung vun Eventhacker c/o picologic GmbH; dä bestehende Mailwääsch schéck en Audit-Kopie aan ceo@htki.de. Schéck bitte kein sensible Date.",
+  "Die Aufnahme konnte nicht geladen werden. Bitte versuche es erneut.": "De Opnahm kunnt nit jelaade wäde. Versök et noch ens.",
+  "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Met KI jemaachte Stemm vun Gaby. De Sigg weed vürjeläse; aktuelle Afffahrte sin nit dobei.",
+  "Seite vorlesen": "De Sigg vürläse",
+  "Vorlesen pausieren": "Et Vürläse pausiere",
+  "Vorlesen stoppen": "Et Vürläse stoppe"
 }
