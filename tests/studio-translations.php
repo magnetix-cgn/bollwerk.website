@@ -16,7 +16,7 @@ Http::fake(['*' => Http::response(['project' => 'bollwerk', 'revision' => 1,
     'values' => ['test.heading' => ['de' => 'Studio Köln', 'ru' => 'Студия Кёльн']],
 ])]);
 $middleware = new StudioTranslations;
-foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bollwerk Köln', 'pl' => 'Bollwerk Köln'] as $locale => $expected) {
+foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bollwerk Köln', 'pl' => 'Bollwerk Köln', 'nl' => 'Bollwerk Keulen'] as $locale => $expected) {
     app()->setLocale($locale);
     $middleware->handle(Request::create('/'), function () use ($expected) {
         if (__('Bollwerk Köln') !== $expected) {

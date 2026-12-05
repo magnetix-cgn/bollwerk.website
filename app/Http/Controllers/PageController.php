@@ -29,7 +29,7 @@ class PageController
     }
     public function sitemap(EventCatalog $catalog)
     {
-        $paths = ['/', '/programm', '/club', '/getraenke', '/mieten', '/kontakt', '/technik', '/brandschutz'];
+        $paths = ['/', '/programm', '/club', '/awareness', '/getraenke', '/mieten', '/kontakt', '/technik', '/brandschutz'];
         foreach ($catalog->all() as $event) {
             $paths[] = '/programm/'.$event['id'];
         }

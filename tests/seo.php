@@ -16,7 +16,7 @@ function seoDocument(string $html): array
     return [$xpath, json_decode($json->item(0)->textContent, true, flags: JSON_THROW_ON_ERROR), $json->item(0)->textContent];
 }
 
-$staticPaths = ['/', '/programm', '/club', '/getraenke', '/mieten', '/kontakt', '/technik', '/brandschutz', '/impressum', '/datenschutz'];
+$staticPaths = ['/', '/programm', '/club', '/awareness', '/getraenke', '/mieten', '/kontakt', '/technik', '/brandschutz', '/impressum', '/datenschutz'];
 foreach (array_keys(Language::OPTIONS) as $locale) {
     $titles = [];
     foreach ([...$staticPaths, ...array_map(fn ($e) => '/programm/'.$e['id'], $catalog->all())] as $path) {
@@ -84,7 +84,7 @@ foreach ($xpath->query('//s:url') as $node) {
     $locations[] = $xpath->evaluate('string(s:loc)', $node);
     verify($xpath->query('x:link', $node)->length === count(Language::OPTIONS) + 1, 'Every sitemap edition needs all equivalent language links.');
 }
-verify(count($locations) === 15 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 15 reviewed pages in every edition without duplicates.');
+verify(count($locations) === 16 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 16 reviewed pages in every edition without duplicates.');
 verify(!str_contains(implode(' ', $locations), '232') && !str_contains(implode(' ', $locations), 'impressum'), 'Duplicate events and pending legal pages must not enter the sitemap.');
 verify($kernel->handle(Request::create('/robots.txt'))->getContent() === "User-agent: *\nDisallow: /\n", 'Preview robots policy must remain unchanged until release.');
 try {

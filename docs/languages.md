@@ -34,6 +34,11 @@ Neutral interface labels and third-person references remain grammatically
 appropriate; do not mistake them for formal visitor address. Check the actual
 rendered edition as well as its translation file when reviewing the convention.
 
+Dutch visitor copy uses the Dutch city name `Keulen`, including `Bollwerk Keulen`,
+addresses, map labels, accessible names, page titles and structured data. Street
+names, postcodes, coordinates, source URLs and authentic logo/poster artwork
+remain unchanged; the external German KVB widget keeps its source station name.
+
 Dutch copy uses informal singular `je`/`jouw` and Netherlands social metadata
 (`nl_NL`). Its dates remain in Europe/Berlin. The selector, navigation, search,
 event descriptions, technical inventory, legal placeholders and SEO copy are
