@@ -117,3 +117,27 @@ that German wording in full, including all seven rules, the five support-policy
 sections and the closing statement. Other language editions localize navigation
 and metadata and explicitly identify the German source text; its container is
 marked lang="de". No operational contacts or reporting channels are invented.
+
+## PsyNight VI responsive trailer — 10 December 2026
+
+The operator requested the landscape trailer on desktop and the portrait
+trailer on mobile for the existing PsyNight event detail page. Both reviewed
+sources were retrieved from the configured AgentUp; their hashes match the
+previously delivered ticket revision and portrait start-screen release.
+Originals remain intact in private skill-local output. No private transfer
+link or configuration is published.
+
+The landscape original is 1920 × 1080, 19.413 seconds, SHA-256
+773390fa2e9340dd0a188f8336c31acaddc01d91b0964a3e05ccb03a66e780dd.
+The portrait original is 1080 × 1920, 21.066667 seconds, SHA-256
+8be6c2bd15022df869e2c903e105484f6fa31d6cb6c61e732dd9e96ff8ad436c.
+Both originals and web derivatives passed complete video/audio decoding.
+
+Same-origin H.264/AAC MP4 derivatives retain the complete frames and original
+audio without gain changes: 1280 × 720 (3,491,045 bytes) and 720 × 1280
+(5,052,764 bytes), with fast-start metadata and matching WebP posters.
+Below 768 CSS pixels the player selects portrait; larger viewports select
+landscape. Changing that breakpoint pauses playback and selects the matching
+file and poster. Native source media queries provide a JavaScript-free fallback.
+The single inline player has controls, no autoplay and preload disabled; no
+MP4 is requested before playback. The original event artwork is retained.

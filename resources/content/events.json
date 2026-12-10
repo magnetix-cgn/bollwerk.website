@@ -105,7 +105,13 @@
         "PAULE",
         "GOAGAJAH",
         "TSCHERBOO"
-      ]
+      ],
+      "trailer": {
+        "landscape": "/assets/events/psynight-vi-trailer-landscape.mp4",
+        "portrait": "/assets/events/psynight-vi-trailer-portrait.mp4",
+        "poster_landscape": "/assets/events/psynight-vi-trailer-landscape.webp",
+        "poster_portrait": "/assets/events/psynight-vi-trailer-portrait.webp"
+      }
     },
     {
       "id": 232,

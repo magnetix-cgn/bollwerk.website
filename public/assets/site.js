@@ -131,3 +131,15 @@ document.querySelectorAll('[data-departures]').forEach((disclosure) => {
         if (disclosure.open && template) template.replaceWith(template.content.cloneNode(true));
     });
 });
+
+document.querySelectorAll('[data-responsive-trailer]').forEach((video) => {
+    const mobile = window.matchMedia('(max-width: 767px)');
+    const selectTrailer = () => {
+        video.pause();
+        video.poster = mobile.matches ? video.dataset.posterPortrait : video.dataset.posterLandscape;
+        video.src = mobile.matches ? video.dataset.portrait : video.dataset.landscape;
+        video.load();
+    };
+    selectTrailer();
+    mobile.addEventListener('change', selectTrailer);
+});

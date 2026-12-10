@@ -6,6 +6,17 @@
 @if(isset($event['artwork']))
 <figure class="event-poster"><a href="{{ $event['artwork']['image'] }}" aria-label="{{ __('Veranstaltungsmotiv in voller Größe öffnen') }}"><img src="{{ $event['artwork']['image'] }}" alt="{{ __($event['artwork']['alt']) }}" width="{{ $event['artwork']['width'] }}" height="{{ $event['artwork']['height'] }}" decoding="async"></a><figcaption>{{ __('Veranstaltungsmotiv') }} · {{ $event['source']['name'] }}</figcaption></figure>
 @endif
+@if(isset($event['trailer']))
+<figure class="event-trailer">
+    <video controls playsinline preload="none" poster="{{ $event['trailer']['poster_landscape'] }}" aria-label="{{ $event['title'] }} · Trailer" data-responsive-trailer data-landscape="{{ $event['trailer']['landscape'] }}" data-portrait="{{ $event['trailer']['portrait'] }}" data-poster-landscape="{{ $event['trailer']['poster_landscape'] }}" data-poster-portrait="{{ $event['trailer']['poster_portrait'] }}">
+        <source src="{{ $event['trailer']['portrait'] }}" media="(max-width: 767px)" type="video/mp4">
+        <source src="{{ $event['trailer']['landscape'] }}" type="video/mp4">
+        {{ __('Dein Browser unterstützt dieses Video nicht.') }}
+        <a href="{{ url($event['trailer']['landscape']) }}">{{ url($event['trailer']['landscape']) }}</a>
+    </video>
+    <figcaption>{{ $event['title'] }} · Trailer</figcaption>
+</figure>
+@endif
 @if(isset($event['brand']))<img class="event-brand detail-brand" src="{{ $event['brand']['image'] }}" alt="{{ __($event['brand']['alt']) }}" width="{{ $event['brand']['width'] }}" height="{{ $event['brand']['height'] }}">@endif
 @if(!empty($event['lineup']))<section class="prose event-lineup" aria-labelledby="lineup-title"><h2 id="lineup-title">{{ __('Bestätigtes Line-up') }}</h2><ul>@foreach($event['lineup'] as $artist)<li>{{ $artist }}</li>@endforeach</ul></section>@endif
 <div class="prose"><h2>{{ __('Über die Veranstaltung') }}</h2><p>{{ $event['description'] }}</p><p>{{ __('Hohenzollernring 89–93, 50672 Köln. Informationen zu Einlass, Tickets und kurzfristigen Änderungen findest du bei der verlinkten Veranstaltungsquelle.') }}</p><a class="button outline" href="{{ \App\Support\Language::url('/kontakt') }}">{{ __('Anfahrt zum Bollwerk') }}</a></div></div><aside class="source-card"><p class="eyebrow">{{ __('VERANSTALTUNGSINFOS') }}</p><h2>{{ __('Alle Details direkt') }}<br>{{ __('an der Quelle.') }}</h2><p>{{ $event['source']['name'] }}</p><a class="external-url" href="{{ $event['source']['url'] }}" rel="noreferrer">{{ $event['source']['url'] }}</a><details><summary>{{ __('Eintrag im EventRadar') }}</summary><a class="external-url" href="{{ $event['url'] }}">{{ $event['url'] }}</a></details></aside></div>
