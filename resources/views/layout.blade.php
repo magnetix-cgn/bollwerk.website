@@ -34,7 +34,6 @@
 </head>
 <body>
 <a class="skip-link" href="#content">{{ __('Zum Inhalt') }}</a>
-<div class="preview-notice">{{ __('VORSCHAU') }} <span>{{ __('Die neue Bollwerk-Webseite entsteht. Inhalte und Gestaltung zur Ansicht.') }}</span></div>
 <div class="language-bar shell"><form class="language-selector" method="get" action="{{ request()->url() }}" aria-label="{{ __('Sprache wählen') }}">
     @foreach(request()->only(['suche', 'ansicht']) as $key => $value)
     @if(is_string($value))<input type="hidden" name="{{ $key }}" value="{{ $value }}">@endif

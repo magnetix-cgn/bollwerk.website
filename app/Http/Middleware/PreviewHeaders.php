@@ -28,6 +28,10 @@ class PreviewHeaders
             $response->headers->set('Content-Security-Policy', str_replace("script-src 'self'", "script-src 'self' 'sha256-".$request->attributes->get('seo_json_hash')."'", $policy));
         }
         $response->headers->set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+        if ($response->getStatusCode() === 404) {
+            $policy = $response->headers->get('Content-Security-Policy');
+            $response->headers->set('Content-Security-Policy', str_replace("img-src 'self'", "img-src 'self' https://eventhacker.de", $policy));
+        }
         return $response;
     }
 }
