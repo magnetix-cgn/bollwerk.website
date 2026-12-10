@@ -123,3 +123,11 @@ if (narration) {
     });
     window.addEventListener('pagehide', () => audio.pause());
 }
+
+
+document.querySelectorAll('[data-departures]').forEach((disclosure) => {
+    disclosure.addEventListener('toggle', () => {
+        const template = disclosure.querySelector('template');
+        if (disclosure.open && template) template.replaceWith(template.content.cloneNode(true));
+    });
+});

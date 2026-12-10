@@ -400,5 +400,6 @@
   "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Голос Габи создан с помощью ИИ. Озвучивается содержание страницы без текущего расписания отправлений.",
   "Seite vorlesen": "Слушать страницу",
   "Vorlesen pausieren": "Приостановить чтение",
-  "Vorlesen stoppen": "Остановить чтение"
+  "Vorlesen stoppen": "Остановить чтение",
+  "Abfahrtszeiten anzeigen": "Показать время отправления"
 }

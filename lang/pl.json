@@ -400,5 +400,6 @@
   "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "Głos Gaby wygenerowany przez AI. Odczytywana jest treść strony; bieżące odjazdy nie są uwzględnione.",
   "Seite vorlesen": "Posłuchaj tej strony",
   "Vorlesen pausieren": "Wstrzymaj czytanie",
-  "Vorlesen stoppen": "Zatrzymaj czytanie"
+  "Vorlesen stoppen": "Zatrzymaj czytanie",
+  "Abfahrtszeiten anzeigen": "Pokaż godziny odjazdów"
 }

@@ -77,7 +77,12 @@ verify($response->getStatusCode() === 200 && str_contains($response->getContent(
 verify(str_contains($response->headers->get('Content-Security-Policy'), 'https://tile.openstreetmap.org'), 'Map tiles must use the exact approved host.');
 foreach (['/', '/kontakt'] as $path) {
     $response = $kernel->handle(Request::create($path));
-    verify(str_contains($response->getContent(), 'src="/fahrplan/friesenplatz"') && str_contains($response->getContent(), 'src="/anfahrt/karte"'), 'Arrival section missing: '.$path);
+    $arrivalDocument = new DOMDocument();
+    @$arrivalDocument->loadHTML('<?xml encoding="utf-8" ?>'.$response->getContent());
+    $arrivalXPath = new DOMXPath($arrivalDocument);
+    verify($arrivalXPath->query('//details[@data-departures and not(@open)]/summary')->length === 1, 'Departures must start collapsed: '.$path);
+    verify($arrivalXPath->query('//iframe[contains(@src, "/fahrplan/friesenplatz") and not(ancestor::template)]')->length === 0, 'Departures must not load before activation: '.$path);
+    verify($arrivalXPath->query('//details[@data-departures]/template/iframe[@src="/fahrplan/friesenplatz"]')->length === 1 && str_contains($response->getContent(), 'src="/anfahrt/karte"'), 'Arrival section missing: '.$path);
     verify(!str_contains($response->headers->get('Content-Security-Policy'), "'unsafe-inline'"), 'Main page must retain its restricted script policy.');
 }
 parse_str(parse_url(config('arrival.transit_route'), PHP_URL_QUERY), $route);

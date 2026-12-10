@@ -63,3 +63,5 @@
 @media(prefers-reduced-motion:reduce){.language-chevron{transition:none}}
 
 .media-credit a{overflow-wrap:anywhere}
+
+.departures-disclosure>summary{cursor:pointer;color:var(--accent);font-weight:700;padding:14px 0}.departures-disclosure[open]>summary{margin-bottom:12px}

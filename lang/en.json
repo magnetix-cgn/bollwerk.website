@@ -400,5 +400,6 @@
   "KI-generierte Stimme von Gaby. Der Seiteninhalt wird vorgelesen; Live-Abfahrten sind nicht enthalten.": "AI-generated Gaby voice. This reads the page content; live departures are not included.",
   "Seite vorlesen": "Listen to this page",
   "Vorlesen pausieren": "Pause narration",
-  "Vorlesen stoppen": "Stop narration"
+  "Vorlesen stoppen": "Stop narration",
+  "Abfahrtszeiten anzeigen": "Show departure times"
 }
