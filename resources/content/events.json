@@ -107,10 +107,12 @@
         "TSCHERBOO"
       ],
       "trailer": {
-        "landscape": "/assets/events/psynight-vi-trailer-landscape.mp4",
-        "portrait": "/assets/events/psynight-vi-trailer-portrait.mp4",
-        "poster_landscape": "/assets/events/psynight-vi-trailer-landscape.webp",
-        "poster_portrait": "/assets/events/psynight-vi-trailer-portrait.webp"
+        "landscape": "/assets/events/psynight-vi-film-b99a2d5ddf90.mp4",
+        "portrait": "/assets/events/psynight-vi-film-b99a2d5ddf90.mp4",
+        "poster_landscape": "/assets/events/psynight-vi-film-b99a2d5ddf90.webp",
+        "poster_portrait": "/assets/events/psynight-vi-film-b99a2d5ddf90.webp",
+        "credit": "Psy Groove In Da Room 2026 · Domi (møvenmann) · chilq!",
+        "original_format": true
       }
     },
     {

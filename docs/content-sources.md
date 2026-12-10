@@ -139,5 +139,23 @@ audio without gain changes: 1280 × 720 (3,491,045 bytes) and 720 × 1280
 Below 768 CSS pixels the player selects portrait; larger viewports select
 landscape. Changing that breakpoint pauses playback and selects the matching
 file and poster. Native source media queries provide a JavaScript-free fallback.
-The single inline player has controls, no autoplay and preload disabled; no
-MP4 is requested before playback. The original event artwork is retained.
+The single inline player has controls, no autoplay and preload disabled; preload is disabled as a browser hint; browsers may still request media before playback. The original event artwork is retained.
+
+
+## Latest PsyNight film replaces detail artwork — 10 December 2026
+
+The operator corrected the requested placement and source: use the latest long
+film with the new track instead of the upper event poster. The exact latest
+145-second 1024 × 576 H.264/AAC film was retrieved from AgentUp and matches
+SHA-256 b99a2d5ddf902b3cec73796dcb755af5e9b4c4eb7d95c28b5085866b8a6a2db9.
+This is the newest source already reviewed for Eventhacker Door 9, with glowing
+landscapes, mandalas and space scenes. Full decoding passed. Its unchanged MP4
+preserves complete frames and soundtrack. Credit: Psy Groove In Da Room 2026,
+Domi (møvenmann), audio label chilq!.
+
+The event detail shows this single player in the former artwork position. Other
+events retain their artwork. The original 16:9 composition fits desktop and
+mobile without cropping; the older short portrait film is no longer selected.
+A matching WebP poster is extracted from the new film. Controls and intentional
+inline playback remain; preload=none is a browser hint, not a guarantee of zero
+network requests. The prior event poster remains available for listings.
