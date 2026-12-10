@@ -14,6 +14,8 @@
     <p>Der Betrieb, die Pflege und Bereitstellung dieser Webseite sowie die Verwaltung und Veröffentlichung der Veranstaltungsdaten erfolgen durch {{ config('legal.website.name') }}.</p>
     <p><a href="https://eventhacker.de">https://eventhacker.de</a><br><a href="{{ config('legal.website.url') }}">{{ config('legal.website.url') }}</a><br><a href="{{ config('legal.website.event_data_url') }}">{{ config('legal.website.event_data_url') }}</a></p>
     <h2>Mediennachweise</h2>
-    <p>Vorhandene Urheberangaben der Veranstaltungsbilder und der Club-Medien bleiben bei den jeweiligen Inhalten erhalten. Zusätzliche Fotografie-Nachweise dürfen erst nach bestätigter Zuordnung ergänzt werden.</p>
+    <p>Bilder und Video: @include('components.media-credit', ['credit' => config('media_credits.club')])</p>
+    <p>Drohnenvideo: @include('components.media-credit', ['credit' => config('media_credits.drone')])</p>
+    <p>Weitere Urheberangaben der Veranstaltungsbilder und der Club-Medien bleiben bei den jeweiligen Inhalten erhalten.</p>
 </article>
 @endsection

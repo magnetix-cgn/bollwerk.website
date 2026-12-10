@@ -14,7 +14,7 @@
             @else
             <div class="hero-art" aria-hidden="true"><div class="art-lines"></div><span class="art-word">BOLL<br>WERK</span><span class="art-city">{{ __('COLOGNE / NACHTKULTUR') }}</span><div class="art-orbit"></div></div>
             @endif
-            <figcaption>{{ __($slide['title']) }}</figcaption>
+            <figcaption>{{ __($slide['title']) }}@if($slide['id'] === 'impressions')<br>@include('components.media-credit', ['credit' => config('media_credits.club')])@elseif($slide['id'] === 'drone')<br>@include('components.media-credit', ['credit' => config('media_credits.drone')])@endif</figcaption>
         </figure>
         @endforeach
     </div>
