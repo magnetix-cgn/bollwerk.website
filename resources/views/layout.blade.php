@@ -34,15 +34,6 @@
 </head>
 <body>
 <a class="skip-link" href="#content">{{ __('Zum Inhalt') }}</a>
-<div class="language-bar shell"><form class="language-selector" method="get" action="{{ request()->url() }}" aria-label="{{ __('Sprache wählen') }}">
-    @foreach(request()->only(['suche', 'ansicht']) as $key => $value)
-    @if(is_string($value))<input type="hidden" name="{{ $key }}" value="{{ $value }}">@endif
-    @endforeach
-    <label for="language">{{ __('Sprache') }}</label>
-    <select id="language" name="lang" autocomplete="off">
-        @foreach(\App\Support\Language::OPTIONS as $code => $name)<option value="{{ $code }}" lang="{{ $code }}" @selected(app()->getLocale() === $code)>{{ $name }}</option>@endforeach
-    </select><button type="submit">{{ __('Ändern') }}</button>
-</form></div>
 <header class="site-header shell">
     <a class="brand" href="{{ \App\Support\Language::url('/') }}" aria-label="{{ __('Bollwerk Köln – Startseite') }}">@include('components.brand-logo', ['priority' => true])</a>
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" hidden>{{ __('Menü') }} <span aria-hidden="true">☰</span></button>
@@ -50,6 +41,7 @@
         @foreach (['events' => ['Programm', '/programm'], 'club' => ['Der Club', '/club'], 'drinks' => ['Getränke', '/getraenke'], 'awareness' => ['Awareness', '/awareness'], 'hire' => ['Club mieten', '/mieten'], 'contact' => ['Kontakt', '/kontakt'], 'fire-safety' => ['Brandschutz', '/brandschutz']] as $name => [$label, $href])
         <a href="{{ \App\Support\Language::url($href) }}" @if(request()->routeIs($name, $name === 'events' ? 'event' : $name)) aria-current="page" @endif>{{ __($label) }}</a>
         @endforeach
+        @include('components.language-menu')
     </nav>
 </header>
 <main id="content">@yield('content')</main>

@@ -11,20 +11,23 @@ document.querySelectorAll('[data-brand-logo]').forEach((logo) => {
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
+const languageMenu = document.querySelector('.language-menu');
 if (menuButton && navigation) {
     menuButton.hidden = false;
     document.documentElement.classList.add('js');
     const closeMenu = () => {
         menuButton.setAttribute('aria-expanded', 'false');
         navigation.classList.remove('is-open');
+        if (languageMenu) languageMenu.open = false;
     };
     menuButton.addEventListener('click', () => {
         const open = menuButton.getAttribute('aria-expanded') !== 'true';
         menuButton.setAttribute('aria-expanded', String(open));
         navigation.classList.toggle('is-open', open);
+        if (!open && languageMenu) languageMenu.open = false;
     });
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && navigation.classList.contains('is-open')) {
+        if (event.key === 'Escape' && navigation.classList.contains('is-open') && !languageMenu?.open) {
             closeMenu();
             menuButton.focus();
         }
@@ -35,9 +38,16 @@ if (menuButton && navigation) {
     window.matchMedia('(min-width: 801px)').addEventListener('change', closeMenu);
 }
 
-const languageSelect = document.querySelector('.language-selector select');
-if (languageSelect) {
-    languageSelect.addEventListener('change', () => languageSelect.form.requestSubmit());
+if (languageMenu) {
+    document.addEventListener('click', (event) => {
+        if (!languageMenu.contains(event.target)) languageMenu.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && languageMenu.open) {
+            languageMenu.open = false;
+            languageMenu.querySelector('summary').focus();
+        }
+    });
 }
 
 const carousel = document.querySelector('[data-carousel]');
