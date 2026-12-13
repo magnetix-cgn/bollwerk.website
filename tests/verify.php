@@ -20,7 +20,7 @@ function verify(bool $condition, string $message): void
 
 CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-04T17:00:00+01:00'));
 $catalog = new EventCatalog;
-verify(count($catalog->upcoming()) === 10, 'Expected ten unique published venue events.');
+verify(count($catalog->upcoming()) === 34, 'Expected 34 unique published venue events.');
 verify($catalog->find('34')['time'] === 'Uhrzeit folgt', 'A date-only event must not claim midnight start.');
 verify($catalog->find('1')['end']->format('d.m.Y H:i') === '12.12.2026 06:00', 'Overnight end must retain its next-day date.');
 verify($catalog->find('1')['start']->timezoneName === 'Europe/Berlin', 'Display timezone must be Europe/Berlin.');
@@ -30,6 +30,7 @@ verify($catalog->find('700')['end']->format('d.m.Y H:i') === '17.12.2026 05:00',
 verify($catalog->find('702')['end']->format('d.m.Y H:i') === '30.01.2027 05:00', 'Convergenz must end on the following day.');
 verify($catalog->find('702')['lineup'] === ['D-L8', 'Le Broker', 'CREST', 'Rav3art'], 'Convergenz must retain the published partial line-up.');
 verify(!isset($catalog->find('702')['artwork']), 'Unverified artwork must not be invented.');
+require __DIR__.'/club-calendar.php';
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
 foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '/mieten', '/kontakt', '/newsletter', '/impressum', '/datenschutz', '/up',
@@ -125,7 +126,7 @@ $snapshot['events'][0]['status'] = 'cancelled';
 file_put_contents($fixture, json_encode($snapshot, JSON_THROW_ON_ERROR));
 try {
     $testCatalog = new EventCatalog($fixture);
-    verify(count($testCatalog->all()) === 10, 'Unrelated venues must not be imported.');
+    verify(count($testCatalog->all()) === 34, 'Unrelated venues must not be imported.');
     verify($testCatalog->find('193')['status_label'] === 'Abgesagt', 'Cancellation must remain visible.');
     CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-12T05:30:00+01:00'));
     verify(!$testCatalog->find('1')['past'], 'An overnight event must remain current until its confirmed end.');
@@ -152,7 +153,7 @@ require __DIR__.'/awareness.php';
 require __DIR__.'/contact.php';
 require __DIR__.'/newsletter.php';
 CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-13T12:00:00+01:00'));
-verify(count($catalog->upcoming()) === 7, 'The refreshed programme must contain seven future events on 13 December.');
+verify(count($catalog->upcoming()) === 31, 'The refreshed programme must contain 31 future events on 13 December.');
 verify($catalog->find('1')['past'] && !$catalog->find('psynight-vii')['past'], 'VI must be archived while VII is upcoming.');
 verify($catalog->find('psynight-vii')['end'] === null && empty($catalog->find('psynight-vii')['lineup']), 'VII must not inherit the previous edition end or artists.');
 $response = $kernel->handle(Request::create('/programm?suche=PsyNight'));

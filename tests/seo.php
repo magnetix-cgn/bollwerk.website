@@ -39,7 +39,7 @@ foreach (array_keys(Language::OPTIONS) as $locale) {
         verify($schema['@graph'][1]['inLanguage'] === $locale, 'Page schema must describe the actual content language.');
         verify($xpath->evaluate('string(//meta[@name="robots"]/@content)') === $response->headers->get('X-Robots-Tag'), 'HTML and HTTP indexing policy must agree.');
         $eventsInGraph = array_values(array_filter($schema['@graph'], fn ($node) => $node['@type'] === 'MusicEvent'));
-        if (preg_match('~^/programm/(\d+|psynight-vii)$~', $path, $match)) {
+        if (preg_match('~^/programm/(\d+|psynight-vii|club-calendar-\d{4}-\d{2}-\d{2})$~', $path, $match)) {
             $event = $catalog->find($match[1]);
             verify(count($eventsInGraph) === 1, 'A detail page must expose its exact event.');
             $item = $eventsInGraph[0];
@@ -88,7 +88,7 @@ foreach ($xpath->query('//s:url') as $node) {
     $locations[] = $xpath->evaluate('string(s:loc)', $node);
     verify($xpath->query('x:link', $node)->length === count(Language::OPTIONS) + 1, 'Every sitemap edition needs all equivalent language links.');
 }
-verify(count($locations) === 20 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 20 reviewed pages in every edition without duplicates.');
+verify(count($locations) === 44 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 44 reviewed pages in every edition without duplicates.');
 verify(!str_contains(implode(' ', $locations), '232') && !str_contains(implode(' ', $locations), 'impressum'), 'Duplicate events and pending legal pages must not enter the sitemap.');
 verify($kernel->handle(Request::create('/robots.txt'))->getContent() === "User-agent: *\nDisallow: /\n", 'Preview robots policy must remain unchanged until release.');
 try {

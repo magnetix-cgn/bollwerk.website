@@ -1,5 +1,26 @@
 # Preview content and provenance
 
+## Operator-supplied club calendar, 13 December 2026
+
+The operator supplied the current club workbook privately and authorized adding
+its public events to the programme. A reviewed reconciliation found 37 future
+nonempty date rows: 24 additional public events, six existing editions and seven
+withheld private, tentative, holiday-only or ambiguous entries. Organizer names,
+private source links, contact data and the workbook itself are not published.
+
+Preserve all existing event IDs, artwork and confirmed hours. TECHNOLiEBE has a
+conflicting 23:00 workbook note; its confirmed organizer start remains 20:00
+pending resolution. Dart Night is a separate event on the same day. Unknown
+hours remain unknown; only Feiern wie Früher explicitly supplies 19:00–23:00.
+No artwork, line-up, ticket or recurrence is inferred. The private reconciliation
+retains the exact source rows and exclusions outside Git.
+
+This remains a reviewed snapshot. The requested daily import on Alpha India is
+not installed: the Google connector can read the restricted workbook, while the
+unauthenticated server export returns HTTP 401. A separately verified Google
+read credential on Alpha India is required before unattended fetching can be
+claimed. No sharing, account permission or browser session was changed.
+
 Reviewed on 4 December 2026 for repository issue 3.
 
 ## Published facts
