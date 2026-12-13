@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:29:41+01:00",
+  "generated_at": "2026-12-13T17:36:39+01:00",
   "source": "https://eventradar.eventhacker.de/",
   "sync_mode": "reviewed snapshot; no automatic synchronization",
   "events": [
@@ -278,6 +278,41 @@
         "SUNDUSK",
         "PANO b2b NOIZE"
       ]
+    },
+    {
+      "id": "psynight-vii",
+      "title": "PSYNIGHT VII · The Future Is Yours",
+      "category": "Psytrance",
+      "starts_at": "2027-01-15T23:00:00+01:00",
+      "ends_at": null,
+      "date_precision": "time",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "description": "PsyNight VII · The Future Is Yours am 15. Januar 2027 im Bollwerk Köln. Einlass ab 23 Uhr. Psytrance, Visuals und Community. Das Line-up wird noch bekannt gegeben. Tickets sind im verlinkten offiziellen Shop erhältlich. Eine Endzeit ist noch nicht bestätigt.",
+      "url": "https://psynight.de/",
+      "image_url": null,
+      "source": {
+        "name": "PsyNight",
+        "url": "https://psynight.de/"
+      },
+      "ticket_url": "https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/",
+      "artwork": {
+        "image": "/assets/events/psynight-vii.webp",
+        "thumbnail": "/assets/events/psynight-vii.webp",
+        "alt": "PSYNIGHT VII · The Future Is Yours",
+        "width": 1280,
+        "height": 960
+      }
     }
+  ],
+  "additional_sources": [
+    "https://psynight.de/",
+    "https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/"
   ]
 }

@@ -159,3 +159,18 @@ mobile without cropping; the older short portrait film is no longer selected.
 A matching WebP poster is extracted from the new film. Controls and intentional
 inline playback remain; preload=none is a browser hint, not a guarantee of zero
 network requests. The prior event poster remains available for listings.
+
+
+## Programme refresh, 13 December 2026
+
+The current public EventRadar Bollwerk search returned the four unchanged future
+records 313, 314, 315 and 316. The confirmed PsyNight VII announcement was added
+under the stable local identifier `psynight-vii`, rather than inventing a Radar ID.
+Official source: https://psynight.de/ . Tickets:
+https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/ .
+The event starts on 15 January 2027 at 23:00 Europe/Berlin; its end time and
+line-up remain unconfirmed. The VI edition and its media remain in the archive.
+The approved AgentUp-derived 1280x960 WebP is reused byte-for-byte, SHA-256
+`d5acc8bdf9cb13d6052eb5df4ab2685f127a1d1689956af1a008695af962f20f`.
+The source note now describes both Radar and organizer announcements. This
+is a reviewed snapshot; automatic synchronization is still not installed.

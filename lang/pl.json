@@ -225,7 +225,6 @@
   "Techno / Hard Techno": "Techno / Hard Techno",
   "Techno / Psytrance / Progressive": "Techno / Psytrance / Progressive",
   "Techno / Trance / Bounce / Hard Techno": "Techno / Trance / Bounce / Hard Techno",
-  "Termine aus dem veröffentlichten EventRadar-Programm · Stand :date. Diese Vorschau zeigt einen geprüften Datenstand. Änderungen bitte beim jeweiligen Veranstalter prüfen.": "Terminy z opublikowanego programu EventRadar · Stan na :date. Ta wersja robocza przedstawia zweryfikowaną migawkę danych. Ewentualne zmiany sprawdź u organizatora danego wydarzenia.",
   "UV-LED-PAR": "Reflektor PAR UV LED",
   "Uhrzeit folgt": "Godzina zostanie podana później",
   "Uhrzeit: :time": "Godzina: :time",
@@ -401,5 +400,7 @@
   "Seite vorlesen": "Posłuchaj tej strony",
   "Vorlesen pausieren": "Wstrzymaj czytanie",
   "Vorlesen stoppen": "Zatrzymaj czytanie",
-  "Abfahrtszeiten anzeigen": "Pokaż godziny odjazdów"
+  "Abfahrtszeiten anzeigen": "Pokaż godziny odjazdów",
+  "Termine aus EventRadar und bestätigten Veranstalterankündigungen · Stand :date. Änderungen bitte beim jeweiligen Veranstalter prüfen.": "Wydarzenia z EventRadar i potwierdzonych ogłoszeń organizatorów · Stan na :date. Sprawdź zmiany u organizatora.",
+  "PsyNight VII · The Future Is Yours am 15. Januar 2027 im Bollwerk Köln. Einlass ab 23 Uhr. Psytrance, Visuals und Community. Das Line-up wird noch bekannt gegeben. Tickets sind im verlinkten offiziellen Shop erhältlich. Eine Endzeit ist noch nicht bestätigt.": "PsyNight VII · The Future Is Yours 15 stycznia 2027 w Bollwerk w Kolonii. Wstęp od 23:00. Psytrance, wizualizacje i społeczność. Line-up zostanie ogłoszony później. Bilety znajdziesz w oficjalnym sklepie pod podanym linkiem. Godzina zakończenia nie została jeszcze potwierdzona."
 }

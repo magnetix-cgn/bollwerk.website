@@ -20,7 +20,7 @@ function verify(bool $condition, string $message): void
 
 CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-04T17:00:00+01:00'));
 $catalog = new EventCatalog;
-verify(count($catalog->upcoming()) === 7, 'Expected seven unique published venue events.');
+verify(count($catalog->upcoming()) === 8, 'Expected eight unique published venue events.');
 verify($catalog->find('34')['time'] === 'Uhrzeit folgt', 'A date-only event must not claim midnight start.');
 verify($catalog->find('1')['end']->format('d.m.Y H:i') === '12.12.2026 06:00', 'Overnight end must retain its next-day date.');
 verify($catalog->find('1')['start']->timezoneName === 'Europe/Berlin', 'Display timezone must be Europe/Berlin.');
@@ -36,7 +36,7 @@ foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '
     $kernel->terminate($request, $response);
 }
 $response = $kernel->handle(Request::create('/programm?suche=PsyNight'));
-verify(substr_count($response->getContent(), 'class="event-row"') === 1, 'Search must return one deduplicated PsyNight event.');
+verify(substr_count($response->getContent(), 'class="event-row"') === 2, 'Search must return the two distinct PsyNight editions without duplicates.');
 $response = $kernel->handle(Request::create('/programm?suche=%3Cscript%3Ealert%281%29%3C%2Fscript%3E'));
 verify(!str_contains($response->getContent(), '<script>alert(1)</script>'), 'Search query must be escaped.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "form-action 'self'"), 'Search submission must be permitted by CSP.');
@@ -52,7 +52,7 @@ foreach ($catalog->upcoming() as $event) {
         && is_file(public_path(ltrim($artwork['thumbnail'], '/'))), 'Missing local artwork: '.$event['id']);
 }
 $response = $kernel->handle(Request::create('/programm'));
-verify(substr_count($response->getContent(), 'class="event-artwork"') === 7, 'Programme must display all seven reviewed artworks.');
+verify(substr_count($response->getContent(), 'class="event-artwork"') === 8, 'Programme must display all eight reviewed artworks.');
 $response = $kernel->handle(Request::create('/club'));
 verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');
@@ -120,7 +120,7 @@ $snapshot['events'][0]['status'] = 'cancelled';
 file_put_contents($fixture, json_encode($snapshot, JSON_THROW_ON_ERROR));
 try {
     $testCatalog = new EventCatalog($fixture);
-    verify(count($testCatalog->all()) === 7, 'Unrelated venues must not be imported.');
+    verify(count($testCatalog->all()) === 8, 'Unrelated venues must not be imported.');
     verify($testCatalog->find('193')['status_label'] === 'Abgesagt', 'Cancellation must remain visible.');
     CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-12T05:30:00+01:00'));
     verify(!$testCatalog->find('1')['past'], 'An overnight event must remain current until its confirmed end.');
@@ -128,7 +128,7 @@ try {
     verify($testCatalog->find('1')['past'], 'An ended event must move into the archive.');
 } finally {
     unlink($fixture);
-    CarbonImmutable::setTestNow();
+    CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-04T17:00:00+01:00'));
 }
 $response = $kernel->handle(Request::create('/'));
 $heroHtml = $response->getContent();
@@ -145,4 +145,18 @@ require __DIR__.'/drinks.php';
 require __DIR__.'/legal.php';
 require __DIR__.'/awareness.php';
 require __DIR__.'/contact.php';
+CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-13T12:00:00+01:00'));
+verify(count($catalog->upcoming()) === 5, 'The refreshed programme must contain five future events on 13 December.');
+verify($catalog->find('1')['past'] && !$catalog->find('psynight-vii')['past'], 'VI must be archived while VII is upcoming.');
+verify($catalog->find('psynight-vii')['end'] === null && empty($catalog->find('psynight-vii')['lineup']), 'VII must not inherit the previous edition end or artists.');
+$response = $kernel->handle(Request::create('/programm?suche=PsyNight'));
+verify(substr_count($response->getContent(), 'class="event-row"') === 1 && str_contains($response->getContent(), '/programm/psynight-vii'), 'Current PsyNight search must show VII only.');
+$response = $kernel->handle(Request::create('/programm?ansicht=archiv&suche=PsyNight'));
+verify(substr_count($response->getContent(), 'class="event-row"') === 1 && str_contains($response->getContent(), '/programm/1'), 'Archived PsyNight search must preserve VI only.');
+foreach (array_keys(\App\Support\Language::OPTIONS) as $locale) {
+    $response = $kernel->handle(Request::create('/programm/psynight-vii?lang='.$locale));
+    verify($response->getStatusCode() === 200 && str_contains($response->getContent(), 'https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/'), 'VII detail and exact ticket destination must work in every language.');
+    verify(!str_contains($response->getContent(), 'HEARTBEAT-A') && !str_contains($response->getContent(), '<summary>'.__('Eintrag im EventRadar').'</summary>'), 'VII must not claim old artists or an unassigned Radar record.');
+}
+CarbonImmutable::setTestNow();
 echo $checks." verification checks passed.\n";
