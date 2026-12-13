@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T17:36:39+01:00",
+  "generated_at": "2026-12-13T17:47:00.007405+01:00",
   "source": "https://eventradar.eventhacker.de/",
   "sync_mode": "reviewed snapshot; no automatic synchronization",
   "events": [
@@ -309,6 +309,57 @@
         "width": 1280,
         "height": 960
       }
+    },
+    {
+      "id": 700,
+      "title": "TECHNOLiEBE #XMADNESS",
+      "category": "Techno",
+      "starts_at": "2026-12-16T20:00:00+01:00",
+      "ends_at": "2026-12-17T05:00:00+01:00",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "description": "TECHNOLiEBE im Bollwerk Köln am 16. Dezember von 20 Uhr bis 5 Uhr am Folgetag. Veranstalter: Apollo. Das Line-up ist in der geprüften Veranstalterankündigung noch nicht bekannt gegeben.",
+      "date_precision": "time",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "url": "https://eventradar.eventhacker.de/?event=700",
+      "source": {
+        "name": "Apollo · Resident Advisor",
+        "url": "https://ra.co/events/2600671"
+      }
+    },
+    {
+      "id": 702,
+      "title": "Convergenz Cologne",
+      "category": "Hardstyle / Euphoric / Melodic Rawstyle",
+      "starts_at": "2027-01-29T22:00:00+01:00",
+      "ends_at": "2027-01-30T05:00:00+01:00",
+      "status": "scheduled",
+      "venue": "Bollwerk Köln",
+      "description": "Convergenz im Bollwerk Köln am 29. Januar 2027 von 22 Uhr bis 5 Uhr am Folgetag. Bestätigtes Line-up: D-L8, Le Broker, CREST und Rav3art; weitere Acts folgen. Melodische Harder Styles von Early Hardstyle bis Melodic Rawstyle. Einlass ab 18 Jahren.",
+      "date_precision": "time",
+      "city": "Köln",
+      "district": "Neustadt/Nord",
+      "coordinates": {
+        "latitude": 50.9420093,
+        "longitude": 6.9400245
+      },
+      "url": "https://eventradar.eventhacker.de/?event=702",
+      "source": {
+        "name": "Convergenz · Eventfrog",
+        "url": "https://eventfrog.de/de/p/partys/electronic-edm/convergenz-cologne-koeln-7518592450161584584.html"
+      },
+      "lineup": [
+        "D-L8",
+        "Le Broker",
+        "CREST",
+        "Rav3art"
+      ],
+      "ticket_url": "https://eventfrog.de/de/p/partys/electronic-edm/convergenz-cologne-koeln-7518592450161584584.html"
     }
   ],
   "additional_sources": [

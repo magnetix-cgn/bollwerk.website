@@ -46,7 +46,11 @@ foreach (array_keys(Language::OPTIONS) as $locale) {
             $expectedDate = $event['date_precision'] === 'time' ? $event['start']->toIso8601String() : $event['start']->format('Y-m-d');
             verify($item['startDate'] === $expectedDate, 'Unknown opening times must remain date-only.');
             verify(isset($item['endDate']) === (bool) $event['end'], 'Unknown end dates must be omitted.');
-            verify($item['image'][0] === config('seo.base_url').$event['artwork']['image'], 'The original event poster must be used.');
+            if (isset($event['artwork'])) {
+                verify($item['image'][0] === config('seo.base_url').$event['artwork']['image'], 'The original event poster must be used.');
+            } else {
+                verify(!isset($item['image']), 'An event without reviewed artwork must not claim a poster.');
+            }
             verify(array_intersect_key($item, array_flip(['offers', 'organizer', 'performer'])) === [], 'Unverified prices, operators and performer entity types must not be invented.');
             foreach ($event['lineup'] ?? [] as $artist) {
                 verify(str_contains($item['description'], $artist) && str_contains($response->getContent(), htmlspecialchars($artist, ENT_QUOTES, 'UTF-8')), 'Reviewed artists must be visible and included in structured content.');
@@ -84,7 +88,7 @@ foreach ($xpath->query('//s:url') as $node) {
     $locations[] = $xpath->evaluate('string(s:loc)', $node);
     verify($xpath->query('x:link', $node)->length === count(Language::OPTIONS) + 1, 'Every sitemap edition needs all equivalent language links.');
 }
-verify(count($locations) === 17 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 17 reviewed pages in every edition without duplicates.');
+verify(count($locations) === 19 * count(Language::OPTIONS) && count(array_unique($locations)) === count($locations), 'Sitemap must contain 19 reviewed pages in every edition without duplicates.');
 verify(!str_contains(implode(' ', $locations), '232') && !str_contains(implode(' ', $locations), 'impressum'), 'Duplicate events and pending legal pages must not enter the sitemap.');
 verify($kernel->handle(Request::create('/robots.txt'))->getContent() === "User-agent: *\nDisallow: /\n", 'Preview robots policy must remain unchanged until release.');
 try {

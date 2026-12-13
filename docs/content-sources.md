@@ -174,3 +174,24 @@ The approved AgentUp-derived 1280x960 WebP is reused byte-for-byte, SHA-256
 `d5acc8bdf9cb13d6052eb5df4ab2685f127a1d1689956af1a008695af962f20f`.
 The source note now describes both Radar and organizer announcements. This
 is a reviewed snapshot; automatic synchronization is still not installed.
+
+
+## Missing programme reconciliation, 13 December 2026
+
+The operator requested a broader search and the missing published Bollwerk
+announcements. TECHNOLiEBE #XMADNESS is confirmed by Apollo's Resident Advisor
+listing at https://ra.co/events/2600671: 16 December, 20:00 until 17 December,
+05:00, Europe/Berlin. The reviewed source leaves the line-up unannounced.
+Convergenz Cologne is confirmed by the organizer's Eventfrog listing:
+https://eventfrog.de/de/p/partys/electronic-edm/convergenz-cologne-koeln-7518592450161584584.html
+The operator explicitly authorized that exact source for this task. It runs
+29 January 2027, 22:00 until 30 January, 05:00, with D-L8, Le Broker, CREST and
+Rav3art announced so far. Admission is 18+. No artwork was imported for either
+event; the programme preserves its artwork column without fabricating a flyer.
+
+Central event IDs are 700 and 702. PsyNight VII is also reconciled centrally as
+701; its existing local stable identifier and media remain unchanged. The Radar
+publication preserves every prior public object and its artwork. GreenKomm and
+the AbiFUN Goodbye party were excluded because their sources name Nachtflug.
+The authorized public Bollwerk calendar export returned no current occurrences;
+this does not establish that the club has no further events.
