@@ -29,7 +29,7 @@ verify($catalog->find('700')['start']->format('d.m.Y H:i') === '16.12.2026 20:00
 verify($catalog->find('700')['end']->format('d.m.Y H:i') === '17.12.2026 05:00', 'TECHNOLiEBE must end on the following day.');
 verify($catalog->find('702')['end']->format('d.m.Y H:i') === '30.01.2027 05:00', 'Convergenz must end on the following day.');
 verify($catalog->find('702')['lineup'] === ['D-L8', 'Le Broker', 'CREST', 'Rav3art'], 'Convergenz must retain the published partial line-up.');
-verify(!isset($catalog->find('700')['artwork'], $catalog->find('702')['artwork']), 'Unverified artwork must not be invented.');
+verify(!isset($catalog->find('702')['artwork']), 'Unverified artwork must not be invented.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
 foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '/mieten', '/kontakt', '/newsletter', '/impressum', '/datenschutz', '/up',
@@ -57,7 +57,7 @@ foreach (array_filter($catalog->upcoming(), fn ($event) => isset($event['artwork
         && is_file(public_path(ltrim($artwork['thumbnail'], '/'))), 'Missing local artwork: '.$event['id']);
 }
 $response = $kernel->handle(Request::create('/programm'));
-verify(substr_count($response->getContent(), '<a class="event-artwork"') === 8, 'Programme must display all eight reviewed artworks.');
+verify(substr_count($response->getContent(), '<a class="event-artwork"') === 9, 'Programme must display all nine reviewed artworks.');
 $response = $kernel->handle(Request::create('/club'));
 verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');

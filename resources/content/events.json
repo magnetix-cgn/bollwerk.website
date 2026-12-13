@@ -330,6 +330,14 @@
       "source": {
         "name": "Apollo · Resident Advisor",
         "url": "https://ra.co/events/2600671"
+      },
+      "image_url": "https://eventradar.eventhacker.de/radar-images/e6ce08356c29e03d1c25624c119289210fa49f15ae1bdb6c54f1369e09f739d6.webp",
+      "artwork": {
+        "image": "/assets/events/event-700-poster.webp",
+        "thumbnail": "/assets/events/event-700-thumb.webp",
+        "alt": "Veranstaltungsflyer: TECHNOLiEBE #XMADNESS am 16. Dezember 2026 im Bollwerk Köln",
+        "width": 960,
+        "height": 1200
       }
     },
     {
