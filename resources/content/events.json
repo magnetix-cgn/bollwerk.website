@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T22:22:34+01:00",
+  "generated_at": "2026-12-13T22:26:13+01:00",
   "source": "https://eventradar.eventhacker.de/",
   "sync_mode": "reviewed snapshot; no automatic synchronization",
   "events": [
@@ -142,9 +142,9 @@
       "id": 313,
       "title": "GRLS GRL · 1 Year Anniversary",
       "category": "Party",
-      "starts_at": "2026-12-18T00:00:00+01:00",
-      "ends_at": null,
-      "date_precision": "day",
+      "starts_at": "2026-12-18T23:00:00+01:00",
+      "ends_at": "2026-12-19T05:00:00+01:00",
+      "date_precision": "time",
       "status": "scheduled",
       "venue": "Bollwerk Köln",
       "city": "Köln",
@@ -153,12 +153,12 @@
         "latitude": 50.9420093,
         "longitude": 6.9400245
       },
-      "description": "Ein Jahr GRLS GRL: Der Kölner Jubiläumstermin findet am 18. Dezember im Bollwerk statt. Eine genaue Start- oder Endzeit ist in der geprüften Ankündigung nicht genannt.",
+      "description": "Ein Jahr GRLS GRL: Der Kölner Jubiläumstermin findet am 18. Dezember 2026 im Bollwerk statt. Beginn um 23 Uhr; Ende am 19. Dezember um 5 Uhr laut offiziellem Veranstalter-Ticketverkauf auf Eventbrite.",
       "url": "https://eventradar.eventhacker.de/?event=313",
       "image_url": "https://eventradar.eventhacker.de/radar-images/faa5ca0332ad05b0bc4a974e5439fa3a4b078bfdb191d567af4434fe7739ae48.webp",
       "source": {
-        "name": "Bollwerk · Instagram",
-        "url": "https://www.instagram.com/bollwerkclub.cologne/reel/DgJDY1iOkIt/"
+        "name": "GRLS GRL EVENT · Eventbrite",
+        "url": "https://www.eventbrite.de/e/cologne-grls-grl-1-year-anniversary-3-tickets-2005223853525"
       },
       "artwork": {
         "image": "/assets/events/event-313-poster.webp",
@@ -365,6 +365,7 @@
   "additional_sources": [
     "https://psynight.de/",
     "https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/",
-    "https://ra.co/events/2590526"
+    "https://ra.co/events/2590526",
+    "https://www.eventbrite.de/e/cologne-grls-grl-1-year-anniversary-3-tickets-2005223853525"
   ]
 }

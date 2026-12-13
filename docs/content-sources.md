@@ -203,3 +203,15 @@ The organizer listing at https://ra.co/events/2590526 explicitly names Bollwerk
 Cologne, 19 December 2026, 23:00–07:00. Store the end on 20 December in
 Europe/Berlin, preserving the existing edition ID and artwork. Updated the
 programme metadata, description and six translated descriptions.
+
+
+## Confirmed GRLS GRL hours, 13 December 2026
+
+The operator explicitly authorized the specific Eventbrite source for this
+recheck. Direct HTTPS retrieval confirms the organizer GRLS GRL EVENT, the
+Bollwerk Cologne venue, 18 December 2026 at 23:00 and 19 December at 05:00
+(Europe/Berlin), in both the listing and structured SocialEvent metadata:
+https://www.eventbrite.de/e/cologne-grls-grl-1-year-anniversary-3-tickets-2005223853525
+Preserve the existing edition ID and artwork; update the description and all
+existing translations. This task-specific access permission does not change
+the central domain whitelist or grant unrelated Eventbrite access.
