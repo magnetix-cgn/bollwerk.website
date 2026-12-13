@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T17:47:00.007405+01:00",
+  "generated_at": "2026-12-13T22:22:34+01:00",
   "source": "https://eventradar.eventhacker.de/",
   "sync_mode": "reviewed snapshot; no automatic synchronization",
   "events": [
@@ -172,9 +172,9 @@
       "id": 314,
       "title": "SLUTHOUSE",
       "category": "Techno / Hard Techno",
-      "starts_at": "2026-12-19T00:00:00+01:00",
-      "ends_at": null,
-      "date_precision": "day",
+      "starts_at": "2026-12-19T23:00:00+01:00",
+      "ends_at": "2026-12-20T07:00:00+01:00",
+      "date_precision": "time",
       "status": "scheduled",
       "venue": "Bollwerk Köln",
       "city": "Köln",
@@ -183,12 +183,12 @@
         "latitude": 50.9420093,
         "longitude": 6.9400245
       },
-      "description": "Erste SLUTHOUSE-Ausgabe im Bollwerk Köln am 19. Dezember. Angekündigt sind DEVIANZ, HENDRIK MILAN, ALEJANDRO, RICO SALVA, MARVIN und EZEKIEL. Das Konzept richtet sich laut Veranstalter an Männer. Genaue Start- und Endzeit bleiben offen.",
+      "description": "Erste SLUTHOUSE-Ausgabe im Bollwerk Köln am 19. Dezember. Angekündigt sind DEVIANZ, HENDRIK MILAN, ALEJANDRO, RICO SALVA, MARVIN und EZEKIEL. Das Konzept richtet sich laut Veranstalter an Männer. Beginn am 19. Dezember 2026 um 23 Uhr; Ende am 20. Dezember um 7 Uhr laut Veranstalterankündigung auf Resident Advisor.",
       "url": "https://eventradar.eventhacker.de/?event=314",
       "image_url": "https://eventradar.eventhacker.de/radar-images/c188af96cdf9ccc2e92fde26249e2ff0aa733a9eb362309111b67bccc52bdc3a.webp",
       "source": {
-        "name": "Bollwerk · Instagram",
-        "url": "https://www.instagram.com/sluthouse.cgn/p/DeM-UU4ubPI/"
+        "name": "SLUTHOUSE · Resident Advisor",
+        "url": "https://ra.co/events/2590526"
       },
       "artwork": {
         "image": "/assets/events/event-314-poster.webp",
@@ -364,6 +364,7 @@
   ],
   "additional_sources": [
     "https://psynight.de/",
-    "https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/"
+    "https://tickethype.net/artsculturegermanyev/PSYNIGHTVII/",
+    "https://ra.co/events/2590526"
   ]
 }

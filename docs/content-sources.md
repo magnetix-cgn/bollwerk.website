@@ -195,3 +195,11 @@ publication preserves every prior public object and its artwork. GreenKomm and
 the AbiFUN Goodbye party were excluded because their sources name Nachtflug.
 The authorized public Bollwerk calendar export returned no current occurrences;
 this does not establish that the club has no further events.
+
+
+## Confirmed SLUTHOUSE hours, 13 December 2026
+
+The organizer listing at https://ra.co/events/2590526 explicitly names Bollwerk
+Cologne, 19 December 2026, 23:00–07:00. Store the end on 20 December in
+Europe/Berlin, preserving the existing edition ID and artwork. Updated the
+programme metadata, description and six translated descriptions.
