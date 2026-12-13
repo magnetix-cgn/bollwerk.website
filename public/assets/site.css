@@ -74,3 +74,7 @@
 }
 
 .event-trailer-original video { aspect-ratio: 16 / 9; }
+
+.newsletter-form fieldset{margin:0 0 24px;padding:0;border:0;min-width:0;display:grid;gap:22px}.newsletter-form legend{padding:0 0 20px}.newsletter-consent{display:flex;align-items:flex-start;gap:12px;color:var(--muted);font-size:.9375rem}.newsletter-consent input{flex:0 0 20px;width:20px;height:20px;margin-top:3px}.newsletter-form :disabled{cursor:not-allowed}.newsletter-form button:disabled{background:var(--panel);color:var(--muted);border-color:var(--line)}.newsletter-steps{padding-left:22px}.newsletter-steps li{padding-left:8px;margin-bottom:22px}.newsletter-steps li::marker{color:var(--accent);font-weight:700}.newsletter-callout{display:flex;justify-content:space-between;align-items:center;gap:32px;border-top:1px solid var(--line)}.newsletter-callout .button{overflow-wrap:anywhere;min-width:0;max-width:100%}@media(max-width:800px){.newsletter-callout{align-items:flex-start;flex-direction:column}}
+
+.footer-bottom>div{flex-wrap:wrap}.footer-bottom>div>a{flex-shrink:0;max-width:100%}

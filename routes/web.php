@@ -7,6 +7,8 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', [PageController::class, 'home'])->name('home');
 Route::get('/programm', [PageController::class, 'events'])->name('events');
 Route::get('/programm/{id}', [PageController::class, 'event'])->where('id', '[0-9]+|psynight-vii')->name('event');
+Route::get('/newsletter', [\App\Http\Controllers\NewsletterController::class, 'show'])->name('newsletter');
+Route::post('/newsletter', [\App\Http\Controllers\NewsletterController::class, 'submit'])->name('newsletter.submit');
 Route::view('/club', 'club')->name('club');
 Route::view('/awareness', 'awareness')->name('awareness');
 Route::view('/getraenke', 'drinks')->name('drinks');

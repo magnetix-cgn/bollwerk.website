@@ -32,7 +32,7 @@ verify($catalog->find('702')['lineup'] === ['D-L8', 'Le Broker', 'CREST', 'Rav3a
 verify(!isset($catalog->find('700')['artwork'], $catalog->find('702')['artwork']), 'Unverified artwork must not be invented.');
 
 $kernel = $app->make(Illuminate\Contracts\Http\Kernel::class);
-foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '/mieten', '/kontakt', '/impressum', '/datenschutz', '/up',
+foreach (['/', '/programm', '/club', '/awareness', '/technik', '/brandschutz', '/mieten', '/kontakt', '/newsletter', '/impressum', '/datenschutz', '/up',
     ...array_map(fn ($event) => '/programm/'.$event['id'], $catalog->upcoming())] as $path) {
     $request = Request::create($path);
     $response = $kernel->handle($request);
@@ -150,6 +150,7 @@ require __DIR__.'/drinks.php';
 require __DIR__.'/legal.php';
 require __DIR__.'/awareness.php';
 require __DIR__.'/contact.php';
+require __DIR__.'/newsletter.php';
 CarbonImmutable::setTestNow(CarbonImmutable::parse('2026-12-13T12:00:00+01:00'));
 verify(count($catalog->upcoming()) === 7, 'The refreshed programme must contain seven future events on 13 December.');
 verify($catalog->find('1')['past'] && !$catalog->find('psynight-vii')['past'], 'VI must be archived while VII is upcoming.');
