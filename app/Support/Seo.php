@@ -8,6 +8,7 @@ use Illuminate\Support\Str;
 class Seo
 {
     private const PAGES = [
+        'newsletter' => ['Newsletter | Bollwerk Köln', 'Neuigkeiten und Veranstaltungstipps aus dem Bollwerk Köln. Informationen zur Newsletter-Anmeldung mit Bestätigungs-E-Mail und jederzeitiger Abmeldung.'],
         'awareness' => ['BOLLWERK CARE | Awareness & Code of Conduct', 'Respekt, Vielfalt und Zustimmung im Bollwerk Köln: sieben Regeln für gemeinsames Feiern, Anlaufstellen und Unterstützung. Awareness-Text auf Deutsch.'],
         'drinks' => ['Getränke & Preise | Bollwerk Köln', 'Die Getränkekarte im Bollwerk Köln: Softdrinks, Bier, Wein, Shots, Longdrinks sowie Flaschen und Buckets mit Mengen und Preisen.'],
         'home' => ['Bollwerk Köln | Programm, Partys & Line-ups', 'Entdecke das Programm im Bollwerk Köln: Partys, Clubnächte, bestätigte Line-ups, Veranstaltungsmotive und Anfahrt zum Hohenzollernring.'],
@@ -41,7 +42,7 @@ class Seo
     {
         $event = $request->routeIs('event') ? $event : null;
         $name = $request->route()?->getName();
-        $name = $name === 'contact.submit' ? 'contact' : $name;
+        $name = match ($name) { 'contact.submit' => 'contact', 'newsletter.submit' => 'newsletter', default => $name };
         [$title, $description] = self::PAGES[$name] ?? self::PAGES['home'];
         $title = __($title);
         $description = __($description);
