@@ -2,7 +2,7 @@
 
 // Review privacy, date precision and coexistence with richer event announcements.
 $clubEvents = array_filter($catalog->all(), fn ($event) => str_starts_with((string) $event['id'], 'club-calendar-'));
-verify(count($clubEvents) === 24, 'The reviewed club calendar adds 24 distinct dates.');
+verify(count($clubEvents) === 23, 'The reviewed club calendar retains 23 public dates after the operator withdrawal.');
 foreach ($clubEvents as $event) {
     verify(!isset($event['artwork']) && !isset($event['lineup']) && !isset($event['ticket_url']), 'Unverified event details must not be invented.');
     verify($event['source']['url'] === 'https://bollwerk.cologne/programm', 'The private source document must not be linked publicly.');
@@ -20,4 +20,4 @@ foreach (['2026-12-18', '2026-12-19', '2026-12-31', '2027-01-15', '2027-01-29', 
     verify($catalog->find('club-calendar-'.$date) === null, 'Existing reviewed editions must not be duplicated.');
 }
 verify($catalog->find('700')['start']->format('H:i') === '20:00', 'A conflicting calendar note must not silently overwrite confirmed organizer hours.');
-verify($catalog->find('club-calendar-2026-12-16')['title'] === 'Dart Night', 'A separate same-day event must coexist with TECHNOLiEBE.');
+verify($catalog->find('club-calendar-2026-12-16') === null, 'The operator-withdrawn Dart Night must remain unpublished.');

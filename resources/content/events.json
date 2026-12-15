@@ -379,29 +379,6 @@
       }
     },
     {
-      "id": "club-calendar-2026-12-16",
-      "title": "Dart Night",
-      "category": "Party",
-      "starts_at": "2026-12-16T00:00:00+01:00",
-      "ends_at": null,
-      "date_precision": "day",
-      "status": "scheduled",
-      "venue": "Bollwerk Köln",
-      "city": "Köln",
-      "district": "Neustadt/Nord",
-      "coordinates": {
-        "latitude": 50.9420093,
-        "longitude": 6.9400245
-      },
-      "description": "Im bestätigten Bollwerk-Clubkalender für diesen Tag eingetragen. Die Uhrzeit wird noch bekannt gegeben.",
-      "url": "https://bollwerk.cologne/programm",
-      "source": {
-        "name": "Bollwerk · bestätigter Clubkalender",
-        "url": "https://bollwerk.cologne/programm"
-      },
-      "image_url": null
-    },
-    {
       "id": "club-calendar-2026-12-17",
       "title": "Just Mix! It",
       "category": "House / Peaktime / Groove",

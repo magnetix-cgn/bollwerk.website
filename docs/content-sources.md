@@ -10,7 +10,10 @@ private source links, contact data and the workbook itself are not published.
 
 Preserve all existing event IDs, artwork and confirmed hours. TECHNOLiEBE has a
 conflicting 23:00 workbook note; its confirmed organizer start remains 20:00
-pending resolution. Dart Night is a separate event on the same day. Unknown
+pending resolution. On 15 December 2026 the operator explicitly confirmed
+removing Dart Night on 16 December 2026 from the published programme. Its
+club-calendar-2026-12-16 entry is withdrawn; preserve this correction on any
+future workbook import. TECHNOLiEBE on that date remains published. Unknown
 hours remain unknown; only Feiern wie Früher explicitly supplies 19:00–23:00.
 No artwork, line-up, ticket or recurrence is inferred. The private reconciliation
 retains the exact source rows and exclusions outside Git.
