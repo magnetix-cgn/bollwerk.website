@@ -236,3 +236,12 @@ https://www.eventbrite.de/e/cologne-grls-grl-1-year-anniversary-3-tickets-200522
 Preserve the existing edition ID and artwork; update the description and all
 existing translations. This task-specific access permission does not change
 the central domain whitelist or grant unrelated Eventbrite access.
+
+
+## TECHNOLiEBE image replacement, 15 December 2026
+
+The operator supplied the dancefloor photo for event 700 on 16 December 2026.
+The original JPEG was preserved through conditional AgentUp creation and full
+byte readback (SHA-256 7af470391222cc7c1210375a3e07a7180bba6bdef3a60dcb7c6236de07c73267).
+Complete-frame WebP derivatives replace the prior poster and thumbnail only
+for this event. Its identity, dates, source and description are preserved.
