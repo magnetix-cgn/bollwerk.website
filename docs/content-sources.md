@@ -14,7 +14,8 @@ pending resolution. On 15 December 2026 the operator explicitly confirmed
 removing Dart Night on 16 December 2026 from the published programme. Its
 club-calendar-2026-12-16 entry is withdrawn; preserve this correction on any
 future workbook import. TECHNOLiEBE on that date remains published. Unknown
-hours remain unknown; only Feiern wie Früher explicitly supplies 19:00–23:00.
+hours remain unknown; the Feiern wie Früher organizer poster supplies 18:00–23:00, explicitly
+confirmed by the operator on 15 December 2026 in place of the workbook 19:00 note.
 No artwork, line-up, ticket or recurrence is inferred. The private reconciliation
 retains the exact source rows and exclusions outside Git.
 
@@ -270,3 +271,29 @@ The operator explicitly authorized the three observed Instagram image hosts
 for this scoped intake. This does not change the canonical whitelist or
 authorize future unattended collection. Tusa and Rave am Ring date conflicts
 remain unresolved; no artwork from an earlier edition is assigned to them.
+
+## Local image reconciliation, 15 December 2026
+
+Reviewed 84 publicly visible Bollwerk feed posts back to November and indexed
+thirteen existing reviewed local sources on ChaosFrame (twelve originals
+and one approved website derivative). Preserved preview images
+as previews and grouped them by exact edition; a preview or reel cover is not
+a full-size event original. The private catalogue records 55 exact-edition
+associations, five multi-event overviews, six historical/source-only editions,
+four weekly covers and fourteen images without enough exact-date evidence.
+These are image associations, not new website event records. No complete
+546-post account archive or automatic synchronization is claimed.
+
+Added the organizer's full-size Feiern wie Früher poster to the existing
+club-calendar-2027-04-30 event. The original shows Bollwerk, 30 April 2027 and
+18–23, and the operator explicitly confirmed the correction from 19 to 18.
+The full-frame 1080x1350 poster and 360x450 thumbnail derive from a conditionally
+staged and byte-verified AgentUp original. Original public source:
+https://www.instagram.com/feiern_wie_frueher_nur_frueher/p/Dgc-y6mkXnt/
+
+Existing artwork, event identities and the withdrawn 16 December Dart Night
+remain unchanged. Do not assign HouseWerk's 3 December panel to 7 January,
+GRLS GRL's 18 December anniversary to 16 January, or SLUTHOUSE's 19 December
+premiere to 26 February. Tusa's visible 12 December and 21 November editions
+are distinct from the pending Christmas booking. Rave am Ring posters for
+25 November and 2 December do not verify the 30 December booking.

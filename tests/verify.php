@@ -58,7 +58,7 @@ foreach (array_filter($catalog->upcoming(), fn ($event) => isset($event['artwork
         && is_file(public_path(ltrim($artwork['thumbnail'], '/'))), 'Missing local artwork: '.$event['id']);
 }
 $response = $kernel->handle(Request::create('/programm'));
-verify(substr_count($response->getContent(), '<a class="event-artwork"') === 10, 'Programme must display all ten reviewed artworks.');
+verify(substr_count($response->getContent(), '<a class="event-artwork"') === 11, 'Programme must display all eleven reviewed artworks.');
 $response = $kernel->handle(Request::create('/club'));
 verify(str_contains($response->getContent(), 'controls playsinline preload="none"'), 'Video must require intentional playback.');
 verify(str_contains($response->headers->get('Content-Security-Policy'), "media-src 'self' https://eventhacker.de;"), 'Video host must be explicitly permitted without a wildcard.');

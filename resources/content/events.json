@@ -888,7 +888,7 @@
       "id": "club-calendar-2027-04-30",
       "title": "Feiern wie Früher",
       "category": "Party",
-      "starts_at": "2027-04-30T19:00:00+02:00",
+      "starts_at": "2027-04-30T18:00:00+02:00",
       "ends_at": "2027-04-30T23:00:00+02:00",
       "date_precision": "time",
       "status": "scheduled",
@@ -899,13 +899,22 @@
         "latitude": 50.9420093,
         "longitude": 6.9400245
       },
-      "description": "Feiern wie Früher im Bollwerk Köln am 30. April 2027 von 19 bis 23 Uhr laut bestätigtem Clubkalender.",
+      "description": "Feiern wie Früher im Bollwerk Köln am 30. April 2027 von 18 bis 23 Uhr. Die Veranstalterankündigung und die bestätigte Korrektur ersetzen die frühere Clubkalender-Angabe von 19 Uhr.",
       "url": "https://bollwerk.cologne/programm",
       "source": {
         "name": "Bollwerk · bestätigter Clubkalender",
         "url": "https://bollwerk.cologne/programm"
       },
-      "image_url": null
+      "image_url": null,
+      "artwork": {
+        "image": "/assets/events/feiern-wie-frueher-20270430-poster.webp",
+        "thumbnail": "/assets/events/feiern-wie-frueher-20270430-thumb.webp",
+        "alt": "Feiern wie Früher · Bollwerk Köln · 30.04.2027 · 18–23 Uhr",
+        "width": 1080,
+        "height": 1350,
+        "source_name": "Feiern wie früher · Instagram",
+        "source_url": "https://www.instagram.com/feiern_wie_frueher_nur_frueher/p/Dgc-y6mkXnt/"
+      }
     }
   ],
   "additional_sources": [
