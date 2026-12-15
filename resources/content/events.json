@@ -367,7 +367,16 @@
         "CREST",
         "Rav3art"
       ],
-      "ticket_url": "https://eventfrog.de/de/p/partys/electronic-edm/convergenz-cologne-koeln-7518592450161584584.html"
+      "ticket_url": "https://eventfrog.de/de/p/partys/electronic-edm/convergenz-cologne-koeln-7518592450161584584.html",
+      "artwork": {
+        "image": "/assets/events/event-702-poster.webp",
+        "thumbnail": "/assets/events/event-702-thumb.webp",
+        "alt": "Convergenz · MEDiQAL · 29.01.2027 · Bollwerk Köln",
+        "width": 1080,
+        "height": 1440,
+        "source_name": "Convergenz · Instagram",
+        "source_url": "https://www.instagram.com/convergenz.cgn/p/Dgva0CVAoz2/"
+      }
     },
     {
       "id": "club-calendar-2026-12-16",

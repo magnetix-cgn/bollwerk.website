@@ -4,7 +4,7 @@
 @if($event['status_label'])<p class="notice">{{ $event['status_label'] }} · {{ __('Bitte beachte die Hinweise des Veranstalters.') }}</p>@endif
 <div class="detail-columns"><div>
 @if(isset($event['artwork']) && !isset($event['trailer']))
-<figure class="event-poster"><a href="{{ $event['artwork']['image'] }}" aria-label="{{ __('Veranstaltungsmotiv in voller Größe öffnen') }}"><img src="{{ $event['artwork']['image'] }}" alt="{{ __($event['artwork']['alt']) }}" width="{{ $event['artwork']['width'] }}" height="{{ $event['artwork']['height'] }}" decoding="async"></a><figcaption>{{ __('Veranstaltungsmotiv') }} · {{ $event['source']['name'] }}</figcaption></figure>
+<figure class="event-poster"><a href="{{ $event['artwork']['image'] }}" aria-label="{{ __('Veranstaltungsmotiv in voller Größe öffnen') }}"><img src="{{ $event['artwork']['image'] }}" alt="{{ __($event['artwork']['alt']) }}" width="{{ $event['artwork']['width'] }}" height="{{ $event['artwork']['height'] }}" decoding="async"></a><figcaption>{{ __('Veranstaltungsmotiv') }} · {{ $event['artwork']['source_name'] ?? $event['source']['name'] }}@if(!empty($event['artwork']['source_url']))<br><a class="external-url" href="{{ $event['artwork']['source_url'] }}" rel="noreferrer">{{ $event['artwork']['source_url'] }}</a>@endif</figcaption></figure>
 @endif
 @if(isset($event['trailer']))
 <figure class="event-trailer{{ !empty($event['trailer']['original_format']) ? ' event-trailer-original' : '' }}">

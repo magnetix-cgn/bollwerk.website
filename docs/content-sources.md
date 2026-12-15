@@ -245,3 +245,25 @@ The original JPEG was preserved through conditional AgentUp creation and full
 byte readback (SHA-256 7af470391222cc7c1210375a3e07a7180bba6bdef3a60dcb7c6236de07c73267).
 Complete-frame WebP derivatives replace the prior poster and thumbnail only
 for this event. Its identity, dates, source and description are preserved.
+
+
+## Convergenz artist artwork, 15 December 2026
+
+The operator authorized the second carousel slide of the organizer announcement:
+https://www.instagram.com/convergenz.cgn/p/Dgva0CVAoz2/ . Published 9 December,
+it explicitly names Convergenz, MEDiQAL, 29 January 2027 and Bollwerk Köln.
+This is an artist-specific event poster, not a complete line-up announcement.
+The existing event 702, its confirmed times and partial line-up are preserved.
+
+The 1875x2500 JPEG original was preserved via the configured private AgentUp
+with conditional creation and complete byte-for-byte readback. Original SHA-256:
+`987a54b6e7aef4992b283fbdc44a379a9069a297e0f1b8bb26a248afb5ed1772`.
+ImageMagick generated separate complete-frame lossless WebP derivatives at
+1080x1440 and 360x480, without cropping or replacing the original. The detail
+page credits the image source separately from the event information source.
+No private media URL, signed CDN URL or configuration value is published.
+
+The operator explicitly authorized the three observed Instagram image hosts
+for this scoped intake. This does not change the canonical whitelist or
+authorize future unattended collection. Tusa and Rave am Ring date conflicts
+remain unresolved; no artwork from an earlier edition is assigned to them.
