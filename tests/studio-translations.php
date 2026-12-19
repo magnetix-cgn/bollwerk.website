@@ -12,8 +12,10 @@ use Illuminate\Support\Facades\Http;
 config(['studio_translations.cache_store' => 'array', 'studio_translations.enabled_in_console' => true]);
 Http::preventStrayRequests();
 Http::fake(['*' => Http::response(['project' => 'bollwerk', 'revision' => 1,
-    'fields' => [['id' => 'test.heading', 'source' => 'Bollwerk Köln']],
-    'values' => ['test.heading' => ['de' => 'Studio Köln', 'ru' => 'Студия Кёльн']],
+    'fields' => [['id' => 'test.heading', 'source' => 'Bollwerk Köln'],
+        ['id' => 'draft.heading', 'source' => 'Erzähl uns, was du vorhast.', 'draft_only' => true]],
+    'values' => ['test.heading' => ['de' => 'Studio Köln', 'ru' => 'Студия Кёльн'],
+        'draft.heading' => ['pl' => 'Unpublished draft']],
 ])]);
 $middleware = new StudioTranslations;
 foreach (['de' => 'Studio Köln', 'ru' => 'Студия Кёльн', 'en' => 'Bollwerk Köln', 'pl' => 'Bollwerk Köln', 'nl' => 'Bollwerk Keulen'] as $locale => $expected) {
@@ -33,6 +35,7 @@ $middleware->handle(Request::create('/'), function () {
     return response('ok');
 });
 Http::assertSentCount(1);
+Http::assertSent(fn ($request) => $request->url() === 'http://127.0.0.1:8046/api/translations?project=bollwerk&scope=website');
 Cache::store('array')->forget('studio-translations.bollwerk.v1');
 Http::fake(['*' => Http::response('unavailable', 503)]);
 app()->setLocale('ru');

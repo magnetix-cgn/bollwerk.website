@@ -77,3 +77,11 @@ saving. CLI release checks continue to test committed copy independently of
 editor changes; `php tests/studio-translations.php` separately checks runtime
 locale isolation, caching and outage fallback. Production public-browser checks
 remain necessary after the existing guarded deployment workflow.
+
+The Studio catalog also prepares individual passages from all pages as editorial
+working translations. The website requests the bounded `scope=website` snapshot,
+which includes only existing website-bound field IDs and saved overrides.
+Working-copy-only passages, including unapproved translated policy text, stay in
+Studio for correction. The middleware also rejects a working-copy flag if an
+older or unexpected response contains it. Existing local dictionaries and the
+last-good cache remain the fallback.

@@ -19,7 +19,7 @@ class StudioTranslations
         $overrides = $cache->remember('studio-translations.bollwerk.v1', 10, function () use ($cache) {
             try {
                 $response = Http::connectTimeout(0.2)->timeout(1)->withoutRedirecting()
-                    ->get('http://127.0.0.1:8046/api/translations?project=bollwerk');
+                    ->get('http://127.0.0.1:8046/api/translations?project=bollwerk&scope=website');
                 $data = strlen($response->body()) <= 1024 * 1024 ? $response->json() : null;
                 if (! $response->successful() || ! is_array($data)
                     || ($data['project'] ?? null) !== 'bollwerk'
@@ -29,7 +29,7 @@ class StudioTranslations
                 $texts = [];
                 foreach ($data['fields'] as $field) {
                     $source = $field['source'] ?? null;
-                    if (! is_string($source) || ! is_string($field['id'] ?? null)) {
+                    if (($field['draft_only'] ?? false) || ! is_string($source) || ! is_string($field['id'] ?? null)) {
                         continue;
                     }
                     foreach ($data['values'][$field['id']] ?? [] as $language => $text) {
